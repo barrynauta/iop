@@ -6,7 +6,7 @@ of an EIRA Architecture Building Block (ABB), with the ABB's PURI and dct:type c
 Where EIRA v7 has no fitting ABB (agents, MCP, skills, A2A, ...), the SAT adds a
 "proposed ABB" that specializes the nearest EIRA ABB. Those are the gaps.
 
-    python3 sat_ai.py model/EIRA_v7.0.0.archimate ~/knowledge-base/iop/EIRA/sat-ai/SAT_AI_v0.3.0.archimate
+    python3 sat_ai.py model/EIRA_v7.0.0.archimate ~/knowledge-base/iop/EIRA/sat-ai/SAT_AI_v0.3.1.archimate
 
 v0.2.0 (12 Dec 2026), after a check against EIRA v7 and the ITB validator rules: MCP and A2A
 interfaces specialise Machine to Machine Interface (itself a specialisation of API in EIRA v7);
@@ -21,6 +21,10 @@ registry holder are assigned to it, it realises the AI-enabled case handling cap
 requirement, accesses the case file, the AI register and the privacy framework are associated with it,
 and the front door component realises it and serves it through a Digital Solution application service.
 
+v0.3.1: the front door sits inside an Interoperable Digital Solution, which realises the service (EIRA
+defines that relation; the Single Window component has none of its own); the front-end application
+service specialises Public Administration Single Window (application service) instead of Digital Solution.
+
 Deterministic ids (uuid5 of the element key), so a re-run gives the same ids.
 """
 import sys, uuid, html
@@ -28,7 +32,7 @@ import xml.etree.ElementTree as ET
 
 XSI = '{http://www.w3.org/2001/XMLSchema-instance}type'
 NS = uuid.UUID('6f1c3a52-0d6e-4b7a-9a43-5a7c1e2f0b11')
-VERSION = '0.3.0'
+VERSION = '0.3.1'
 TITLE = f'SAT AI and Agentic Systems v{VERSION} (draft)'
 
 
@@ -264,6 +268,7 @@ el('rep_prompt', 'Representation', 'System prompts and prompt templates', 'Agent
 el('rep_c2pa', 'Representation', 'Generated content with content credentials', 'Data Representation')
 
 # ---- Technical view - application
+el('ap_ids', 'ApplicationComponent', 'AI-assisted public service solution', 'Interoperable Digital Solution')
 el('ap_pasw', 'ApplicationComponent', 'Public service front door with AI assistant', 'Public Administration Single Window')
 el('ap_agent', 'ApplicationComponent', 'AI agent runtime', 'AI Agent',
    doc='Plans, calls tools via MCP, hands tasks to other agents via A2A, loads skills; acts only within the user mandate and the scopes granted.')
@@ -294,7 +299,7 @@ el('if_oauth', 'ApplicationInterface', 'OAuth endpoints (authorize, token, metad
 el('if_rest', 'ApplicationInterface', 'Existing registry REST API (OpenAPI)', 'Machine to Machine Interface')
 el('if_chat', 'ApplicationInterface', 'Assistant chat and voice interface', 'Human Interface')
 el('sv_ai', 'ApplicationService', 'Reasoning and generation', 'Artificial Intelligence')
-el('sv_front', 'ApplicationService', 'AI-assisted public service front end', 'Digital Solution')
+el('sv_front', 'ApplicationService', 'AI-assisted public service front end', 'Public Administration Single Window')
 el('sv_tool', 'ApplicationService', 'Tools and resources for agents', 'Agent Tool Service')
 el('sv_authz', 'ApplicationService', 'Delegated authorisation of agents (scopes, token exchange)', 'Authorisation')
 el('sv_authn', 'ApplicationService', 'User and agent authentication', 'Authentication')
@@ -417,7 +422,7 @@ r('ac_citagent', 'Association', 'bi_agentch', 'uses')
 r('rl_deployer', 'Assignment', 'bs_dps'); r('rl_holder', 'Assignment', 'bs_dps')
 r('bs_dps', 'Realization', 'cap_ai'); r('bs_dps', 'Realization', 'req_expl'); r('bs_dps', 'Access', 'bo_case')
 r('bo_aireg', 'Association', 'bs_dps', 'lists'); r('bo_privfw', 'Association', 'bs_dps', 'governs')
-r('ap_pasw', 'Realization', 'bs_dps'); r('ap_pasw', 'Realization', 'sv_front'); r('sv_front', 'Serving', 'bs_dps')
+r('ap_ids', 'Composition', 'ap_pasw'); r('ap_ids', 'Realization', 'bs_dps'); r('ap_pasw', 'Realization', 'sv_front'); r('sv_front', 'Serving', 'bs_dps')
 r('sv_ai', 'Serving', 'sv_front')
 r('rl_overseer', 'Assignment', 'proc_ho'); r('proc_ho', 'Access', 'bo_case')
 r('rl_deployer', 'Assignment', 'proc_inc'); r('proc_inc', 'Association', 'st_msa', 'reports to')
@@ -561,7 +566,7 @@ VIEWS = [
          G('Knowledge for agents', ['rep_skill', 'rep_agentsmd', 'rep_prompt', 'rep_c2pa'], 4)],
     ], False),
     ('Technical view - application', 'Agent, tool servers (MCP), authorisation, retrieval, guardrails and registries.', [
-        [G('Channels', ['ap_pasw', 'sv_front', 'if_chat', 'ap_wallet', 'ap_mt', 'sv_mt', 'sv_wallet'], 6)],
+        [G('Channels', ['ap_ids', 'ap_pasw', 'sv_front', 'if_chat', 'ap_wallet', 'ap_mt', 'sv_mt', 'sv_wallet'], 6)],
         [G('Agent', ['ap_agent', 'ap_mcphost', 'ap_genai', 'if_infer', 'sv_ai', 'ap_orch', 'sv_orch', 'if_a2a', 'ap_skills'], 3),
          G('Tool servers (MCP)', ['ap_mcp_reg', 'ap_mcp_case', 'ap_mcp_kb', 'if_mcp', 'sv_tool', 'ap_case', 'if_rest'], 3),
          G('Identity and authorisation', ['ap_iam', 'if_oauth', 'sv_authz', 'sv_authn', 'ap_credver', 'sv_cred'], 2)],
