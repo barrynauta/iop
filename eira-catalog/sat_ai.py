@@ -6,7 +6,14 @@ of an EIRA Architecture Building Block (ABB), with the ABB's PURI and dct:type c
 Where EIRA v7 has no fitting ABB (agents, MCP, skills, A2A, ...), the SAT adds a
 "proposed ABB" that specializes the nearest EIRA ABB. Those are the gaps.
 
-    python3 sat_ai.py model/EIRA_v7.0.0.archimate ~/knowledge-base/iop/EIRA/sat-ai/SAT_AI_v0.1.0.archimate
+    python3 sat_ai.py model/EIRA_v7.0.0.archimate ~/knowledge-base/iop/EIRA/sat-ai/SAT_AI_v0.2.0.archimate
+
+v0.2.0 (12 Dec 2026), after a check against EIRA v7 and the ITB validator rules: MCP and A2A
+interfaces specialise Machine to Machine Interface (itself a specialisation of API in EIRA v7);
+inference and REST APIs are Machine to Machine Interfaces; a Human Interface for the assistant;
+two Interoperability Requirements; the 13 key interoperability enablers of rule EIRA-024.
+The two proposed processes keep no parent: EIRA v7 has one Business Process ABB
+(Digital-ready Policymaking), which does not fit, and a specialisation needs the same type.
 
 Deterministic ids (uuid5 of the element key), so a re-run gives the same ids.
 """
@@ -15,7 +22,7 @@ import xml.etree.ElementTree as ET
 
 XSI = '{http://www.w3.org/2001/XMLSchema-instance}type'
 NS = uuid.UUID('6f1c3a52-0d6e-4b7a-9a43-5a7c1e2f0b11')
-VERSION = '0.1.0'
+VERSION = '0.2.0'
 TITLE = f'SAT AI and Agentic Systems v{VERSION} (draft)'
 
 
@@ -44,9 +51,9 @@ PROPOSED = {
         'Agent Skill Library ABB is an Application Component that stores, versions and distributes reusable agent skills (packaged instructions, scripts and references) to agents.'),
     'AI Guardrail': ('ApplicationComponent', 'Artificial Intelligence',
         'AI Guardrail ABB is an Application Component that checks the inputs, outputs and planned actions of AI systems against safety, security, privacy and policy rules (e.g. prompt injection, data leakage, prohibited content).'),
-    'Agent Tool Interface': ('ApplicationInterface', 'API',
+    'Agent Tool Interface': ('ApplicationInterface', 'Machine to Machine Interface',
         'Agent Tool Interface ABB is an Application Interface through which agents call tools and read resources of a tool server, with machine-readable tool descriptions and schemas.'),
-    'Agent-to-Agent Interface': ('ApplicationInterface', 'API',
+    'Agent-to-Agent Interface': ('ApplicationInterface', 'Machine to Machine Interface',
         'Agent-to-Agent Interface ABB is an Application Interface through which autonomous agents of different owners discover each other, delegate tasks and exchange results.'),
     'Agent Tool Service': ('ApplicationService', 'Data Exchange',
         'Agent Tool Service ABB is an Application Service that makes system functions and data usable by AI agents as tools and resources.'),
@@ -167,6 +174,11 @@ el('rep_eli', 'Representation', 'Machine-readable legal acts (ELI, Akoma Ntoso /
    doc='Lets agents cite and reason over the exact legal text.')
 el('bo_eurlex', 'BusinessObject', 'EUR-Lex / Cellar as legislation catalogue for AI retrieval', 'Legislation Catalogue')
 
+el('ct_legiop', 'Contract', 'Legal agreement on cross-border use of AI agents (applicable law, AI Act roles)', 'Legal Interoperability Agreement')
+el('bo_datalaw', 'BusinessObject', 'Data exchange rules that apply to AI (GDPR, DGA, Data Act, HVD)', 'Legislation on Data Information and Knowledge Exchange')
+el('req_open', 'Requirement', 'Agents reach public services only through open, described interfaces (MCP, A2A, OpenAPI)', 'Interoperability Requirement')
+el('req_desc', 'Requirement', 'Tools, resources and agents are described in shared vocabularies and registered', 'Interoperability Requirement')
+
 # ---- Organisational view
 el('st_pa', 'Stakeholder', 'Public administration using AI', 'Public Administration')
 el('st_ind', 'Stakeholder', 'Citizen', 'Individual')
@@ -203,6 +215,7 @@ el('ct_dps', 'Contract', 'AI service agreement (with MCC-AI clauses)', 'Agreemen
 el('ct_priv', 'Contract', 'Controller-processor agreement for AI (GDPR Art. 26/28)', 'Agreement on Privacy')
 el('ct_sec', 'Contract', 'Agent security agreement (tool scopes, incident handling)', 'Agreement on Interoperability Security')
 el('ct_infra', 'Contract', 'Agreement on shared AI infrastructure (inference, AI Factories)', 'Agreement of the Use on Common Infrastructure')
+el('ct_orgiop', 'Contract', 'Organisational agreement on delegating tasks to agents (mandates, oversight, liability)', 'Organisational Interoperability Agreement')
 el('goal_strat', 'Goal', 'Open, interoperable AI strategy (open agent standards, no lock-in)', 'Interoperability Strategy')
 el('goal_dd', 'Goal', 'Digital Decade 2030: all key public services online', 'Digital Agenda')
 el('wp_road', 'WorkPackage', 'AI adoption roadmap', 'Digitalisation Roadmap')
@@ -234,6 +247,9 @@ el('do_base', 'DataObject', 'Base registries (population, business, land)', 'Bas
 el('do_train', 'DataObject', 'Training and fine-tuning datasets', 'Dataset')
 el('do_eval', 'DataObject', 'Evaluation and red-teaming datasets', 'Dataset')
 el('do_embed', 'DataObject', 'Vector embeddings of knowledge sources', 'Data')
+el('do_dscat', 'DataObject', 'Catalogue of AI-ready datasets (training, evaluation, retrieval)', 'Dataset Catalogue')
+el('do_ontocat', 'DataObject', 'Catalogue of vocabularies and ontologies agents may use (SEMIC)', 'Ontologies Catalogue')
+el('do_map', 'DataObject', 'Mapping between administration data models and tool schemas', 'Data Mapping')
 el('rep_skill', 'Representation', 'Agent Skill package (SKILL.md)', 'Agent Skill',
    doc='Reusable know-how for agents, e.g. "apply EIRA to a solution", "check a case against the AI Act". Portable across agent platforms that support the Agent Skills standard.')
 el('rep_agentsmd', 'Representation', 'Agent instructions (AGENTS.md)', 'Agent Instructions')
@@ -266,9 +282,10 @@ el('ap_mcpreg', 'ApplicationComponent', 'MCP registry of approved servers', 'API
 el('ap_agreg', 'ApplicationComponent', 'Agent registry (agent cards)', 'API Catalogue')
 el('if_mcp', 'ApplicationInterface', 'MCP interface (JSON-RPC 2.0, Streamable HTTP or stdio)', 'Agent Tool Interface')
 el('if_a2a', 'ApplicationInterface', 'A2A interface', 'Agent-to-Agent Interface')
-el('if_infer', 'ApplicationInterface', 'Model inference API', 'API')
+el('if_infer', 'ApplicationInterface', 'Model inference API', 'Machine to Machine Interface')
 el('if_oauth', 'ApplicationInterface', 'OAuth endpoints (authorize, token, metadata)', 'API')
-el('if_rest', 'ApplicationInterface', 'Existing registry REST API (OpenAPI)', 'API')
+el('if_rest', 'ApplicationInterface', 'Existing registry REST API (OpenAPI)', 'Machine to Machine Interface')
+el('if_chat', 'ApplicationInterface', 'Assistant chat and voice interface', 'Human Interface')
 el('sv_ai', 'ApplicationService', 'Reasoning and generation', 'Artificial Intelligence')
 el('sv_tool', 'ApplicationService', 'Tools and resources for agents', 'Agent Tool Service')
 el('sv_authz', 'ApplicationService', 'Delegated authorisation of agents (scopes, token exchange)', 'Authorisation')
@@ -279,6 +296,8 @@ el('sv_audit', 'ApplicationService', 'Audit of agent actions', 'Audit')
 el('sv_mt', 'ApplicationService', 'Machine translation', 'Machine Translation')
 el('sv_conf', 'ApplicationService', 'Conformance testing of MCP servers and agents (ITB)', 'Conformance Testing')
 el('sv_disc', 'ApplicationService', 'Discovery of MCP servers and agents', 'Service Discovery and Registry')
+el('sv_apicat', 'ApplicationService', 'Catalogue of approved MCP servers and their tools', 'API Discovery and Catalogue')
+el('ct_techiop', 'Contract', 'Agent protocol agreement (MCP, OAuth, A2A)', 'Technical Interoperability Agreement')
 el('sv_priv', 'ApplicationService', 'Privacy filtering', 'Privacy')
 el('sv_wallet', 'ApplicationService', 'Wallet identification and mandate presentation', 'Digital Identity Wallet Service')
 el('sv_cred', 'ApplicationService', 'Mandate and attestation verification', 'Credential Verification Service')
@@ -444,6 +463,18 @@ r('ti_log', 'Serving', 'ap_audit'); r('ti_trail', 'Serving', 'ap_audit'); r('ti_
 r('ti_vec', 'Serving', 'ap_rag'); r('ti_graph', 'Serving', 'ap_rag'); r('ti_ctr', 'Serving', 'ap_mcp_reg'); r('ti_ctr', 'Serving', 'ap_mcp_case'); r('ti_ctr', 'Serving', 'ap_mcp_kb')
 r('ti_art', 'Serving', 'ap_skills'); r('ti_vuln', 'Serving', 'ap_mcpreg'); r('ti_consent', 'Serving', 'ap_wallet'); r('ti_fw', 'Serving', 'ap_pasw')
 r('ti_gov', 'Serving', 'ap_eval'); r('ti_sandbox', 'Association', 'ap_agent', 'runs code for')
+# v0.2.0: interfaces, catalogues, agreements, requirements
+r('ap_pasw', 'Composition', 'if_chat'); r('if_chat', 'Assignment', 'sv_ai')
+r('ap_mcpreg', 'Realization', 'sv_apicat'); r('sv_apicat', 'Serving', 'ap_mcphost'); r('ap_mcpreg', 'Access', 'do_mcpmeta')
+r('do_dscat', 'Aggregation', 'do_dcat'); r('do_ontocat', 'Aggregation', 'do_onto'); r('do_ontocat', 'Aggregation', 'do_corevoc')
+r('do_map', 'Association', 'do_toolschema', 'maps to'); r('do_map', 'Association', 'do_corevoc', 'maps from')
+r('ct_techiop', 'Association', 'is_mcp', 'fixes version and profile of'); r('ct_techiop', 'Association', 'is_a2a', 'fixes version and profile of')
+r('ct_orgiop', 'Association', 'rl_delegate'); r('ct_orgiop', 'Association', 'rl_overseer')
+r('ct_legiop', 'Association', 'la_aiact', 'allocates roles under'); r('bo_datalaw', 'Association', 'dp_aidata', 'constrains')
+r('if_mcp', 'Realization', 'req_open'); r('if_a2a', 'Realization', 'req_open'); r('if_rest', 'Realization', 'req_open')
+r('sa_tool', 'Realization', 'req_desc'); r('ap_mcpreg', 'Realization', 'req_desc'); r('ap_agreg', 'Realization', 'req_desc')
+r('is_en301549', 'Association', 'if_chat', 'conforms to')
+
 # AI Act / legal traceability: what realises which clause
 for s, c in (('cap_lit', 'cl_art4'), ('dp_aidata', 'cl_art10'), ('ap_audit', 'cl_art12'), ('ti_trail', 'cl_art12'),
              ('proc_ho', 'cl_art14'), ('proc_ho', 'cl_gdpr22'), ('ap_eval', 'cl_art15'), ('ap_guard', 'cl_art15'),
@@ -494,6 +525,7 @@ VIEWS = [
         [G('European legal acts (binding)', legal_acts, 6)],
         [G('Non-binding instruments and agreements', keys_of('nb_') + ['ag_coe', 'ag_mcc', 'na_impl'], 3),
          G('Assessments and machine-readable law', ['as_fria', 'as_dpia', 'as_ieaa', 'as_risk', 'as_deleg', 'rep_eli', 'bo_eurlex'], 2)],
+        [G('Legal interoperability', ['ct_legiop', 'bo_datalaw'], 2)],
     ], False),
     ('Legal view - clauses', 'The clauses of the AI Act, GDPR, IEA, NIS2, CRA and WAD that shape the design.', [
         [G('Acts', ['la_aiact', 'la_gdpr', 'la_iea', 'la_nis2', 'la_cra', 'la_wad', 'la_omni', 'nb_defg', 'nb_prohg', 'nb_gpai'], 5)],
@@ -505,22 +537,22 @@ VIEWS = [
         [G('Actors and roles', ['ac_human', 'ac_agent', 'ac_citagent', 'rl_deployer', 'rl_provider', 'rl_overseer', 'rl_delegate', 'rl_consumer', 'rl_holder'], 5),
          G('Service', ['bs_dps', 'bf_prov', 'bc_model', 'bi_chat', 'bi_agentch', 'proc_ho', 'proc_inc', 'bo_case'], 2)],
         [G('Strategy and governance', ['goal_strat', 'goal_dd', 'wp_road', 'cap_ai', 'cap_lit', 'bo_aireg', 'bo_govplan', 'bo_secfw', 'bo_privfw', 'bo_iopfw'], 5),
-         G('Organisational agreements', keys_of('ct_'), 2)],
+         G('Organisational agreements', [k for k in keys_of('ct_') if k not in ('ct_legiop', 'ct_techiop')], 2)],
     ], False),
     ('Semantic view', 'Vocabularies, metadata, policies and knowledge that agents and models use. Agent Skills and AGENTS.md are modelled as knowledge representations.', [
         [G('Data policies and agreements', ['dp_aidata', 'dp_priv', 'dp_open', 'dp_sec', 'sa_tool'], 5)],
         [G('Vocabularies and models', ['do_corevoc', 'do_cpsv', 'do_eurovoc', 'do_aitax', 'do_onto', 'do_odrl', 'do_toolschema'], 4),
          G('Metadata', ['do_dcat', 'do_croissant', 'do_modelcard', 'do_aibom', 'do_agentcard', 'do_mcpmeta', 'do_prov'], 3)],
-        [G('Data', ['do_base', 'do_train', 'do_eval', 'do_embed'], 4),
+        [G('Data and catalogues', ['do_base', 'do_train', 'do_eval', 'do_embed', 'do_dscat', 'do_ontocat', 'do_map'], 4),
          G('Knowledge for agents', ['rep_skill', 'rep_agentsmd', 'rep_prompt', 'rep_c2pa'], 4)],
     ], False),
     ('Technical view - application', 'Agent, tool servers (MCP), authorisation, retrieval, guardrails and registries.', [
-        [G('Channels', ['ap_pasw', 'ap_wallet', 'ap_mt', 'sv_mt', 'sv_wallet'], 5)],
+        [G('Channels', ['ap_pasw', 'if_chat', 'ap_wallet', 'ap_mt', 'sv_mt', 'sv_wallet'], 6)],
         [G('Agent', ['ap_agent', 'ap_mcphost', 'ap_genai', 'if_infer', 'sv_ai', 'ap_orch', 'sv_orch', 'if_a2a', 'ap_skills'], 3),
          G('Tool servers (MCP)', ['ap_mcp_reg', 'ap_mcp_case', 'ap_mcp_kb', 'if_mcp', 'sv_tool', 'ap_case', 'if_rest'], 3),
          G('Identity and authorisation', ['ap_iam', 'if_oauth', 'sv_authz', 'sv_authn', 'ap_credver', 'sv_cred'], 2)],
         [G('Trust, safety and knowledge', ['ap_guard', 'ap_privacy', 'sv_priv', 'ap_rag', 'sv_kd', 'ap_audit', 'sv_audit', 'ap_obs', 'ap_eval', 'sv_conf'], 5),
-         G('Registries', ['ap_mcpreg', 'ap_agreg', 'sv_disc'], 3)],
+         G('Registries and agreements', ['ap_mcpreg', 'ap_agreg', 'sv_disc', 'sv_apicat', 'ct_techiop'], 3)],
     ], False),
     ('Technical view - infrastructure', 'Model lifecycle (EIRA v7 AI enablers), gateway, identity, logging and hosting.', [
         [G('AI infrastructure enablers (EIRA v7)', ['ti_infer', 'ti_reg', 'ti_lcm', 'ti_ft', 'ti_train', 'ti_feat', 'ti_mon', 'ti_gov'], 4),
@@ -532,6 +564,7 @@ VIEWS = [
     ('Interoperability specifications', 'Open specifications the SAT relies on. Property camss:assessment marks candidates for a CAMSS assessment.', [
         [G('Agent protocols and formats', [k for k, *_, g, _ in SPECS if g == 'agent'], 4),
          G('Identity and authorisation (OAuth family)', [k for k, *_, g, _ in SPECS if g == 'auth'], 3)],
+        [G('Interoperability requirements', ['req_open', 'req_desc'], 2)],
         [G('Data and metadata', [k for k, *_, g, _ in SPECS if g == 'data'], 4),
          G('Trust and observability', [k for k, *_, g, _ in SPECS if g == 'trust'], 3),
          G('Management and harmonised standards', [k for k, *_, g, _ in SPECS if g == 'mgmt'], 2)],
@@ -540,7 +573,7 @@ VIEWS = [
         [G('Clauses', ['cl_art4', 'cl_art10', 'cl_art12', 'cl_art14', 'cl_art15', 'cl_art26', 'cl_art49', 'cl_art50', 'cl_art53', 'cl_art73', 'cl_gdpr22', 'cl_gdpr25', 'cl_nis21', 'cl_cra', 'cl_wad4'], 8)],
         [G('Realised by', ['cap_lit', 'dp_aidata', 'ap_audit', 'ti_trail', 'proc_ho', 'ap_eval', 'ap_guard', 'rl_deployer', 'bo_govplan', 'bo_aireg', 'ap_pasw', 'rep_c2pa', 'do_modelcard', 'proc_inc', 'ap_privacy', 'ti_vuln', 'do_aibom', 'bi_chat'], 9)],
     ], False),
-    ('Proposed ABBs (gaps in EIRA v7.0.0)', 'New ABBs this SAT needs, each specialising the nearest EIRA v7.0.0 ABB (grey).', None, True),
+    ('Proposed ABBs (gaps in EIRA v7.0.0)', 'New ABBs this SAT needs, each specialising the nearest EIRA v7.0.0 ABB of the same type (grey). The two processes have none: the only Business Process ABB in EIRA v7.0.0 does not fit.', None, True),
 ]
 
 
@@ -608,7 +641,8 @@ def main(src, out):
         f = FOLDER[typ]
         i = sid('proposed:' + name); prop_ids[name] = i
         pr = props_xml({'eira:concept': 'eira:ArchitectureBuildingBlock', 'sat:status': 'proposed ABB, not in EIRA v7.0.0',
-                        'skos:definition': d, 'skos:broader': par or '', 'eira:PURI': 'to be assigned'})
+                        'skos:definition': d, 'skos:broader': par or '', 'eira:PURI': 'to be assigned',
+                        **({} if par else {'sat:parentNote': 'No parent: EIRA v7.0.0 has one Business Process ABB (Digital-ready Policymaking), which does not fit.'})})
         prop_xml[f].append(f'<element xsi:type="archimate:{typ}" name="{q(name)}" id="{i}" profiles="{profiles[(name, typ)]}"><documentation>{q(d)}</documentation>{pr}</element>')
 
     VIEWNAME = {'Requirement': 'Legal view', 'CourseOfAction': 'Legal view', 'Assessment': 'Legal view'}
