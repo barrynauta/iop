@@ -105,11 +105,11 @@ def is_abb(e: dict) -> bool:
 
 
 def find(m: dict, key: str) -> dict | None:
-    """By PURI (full or its last part), id, exact name, then name ignoring case and punctuation."""
+    """By PURI (full or its last part), id, dct:type (eira:...), exact name, then name ignoring case and punctuation."""
     key = key.strip().rstrip("/")
     els = m["elements"].values()
     simple = lambda s: re.sub(r"[^a-z0-9]", "", s.lower())
-    for test in (lambda e: e["puri"] == key, lambda e: e["id"] == key,
+    for test in (lambda e: e["puri"] == key, lambda e: e["id"] == key, lambda e: e["props"].get("dct:type") == key,
                  lambda e: e["puri"] and e["puri"].rsplit("/", 1)[-1] == key,
                  lambda e: e["name"] == key, lambda e: simple(e["name"]) == simple(key)):
         hits = [e for e in els if test(e)]
@@ -290,7 +290,7 @@ def serve() -> None:
 
     @mcp.tool()
     def eira_get(name_or_puri: str, version: str = "latest") -> dict:
-        """Everything EIRA says about one building block, by exact name or PURI: definition, example, view,
+        """Everything EIRA says about one building block, by exact name, PURI or dct:type (eira:...): definition, example, view,
         viewpoint, EIF layer, interoperability saliency, synonyms, source, relations, diagrams and (for the latest
         version) since when it exists and how it changed."""
         return get_building_block(name_or_puri, version)

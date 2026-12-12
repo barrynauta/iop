@@ -586,6 +586,16 @@ def main(src, out):
         if p.get('eira:concept') == 'eira:ArchitectureBuildingBlock':
             abbs[((e.get('name') or '').strip(), e.get(XSI).replace('archimate:', ''))] = e
 
+    # every standard EIRA view of each ABB (some ABBs, e.g. Interoperability Specification, sit in several views);
+    # the ITB rules EIRA-011 to 017 want each one as an eira:view value on the SBB
+    STD_VIEWS = ('Legal view', 'Organisational view', 'Semantic view', 'Technical view - application', 'Technical view - infrastructure')
+    views_by_type = {}
+    for e in eira.iter('element'):
+        t = [q.get('value') for q in e.findall('property') if q.get('key') == 'dct:type' and q.get('value')]
+        v = [q.get('value').strip() for q in e.findall('property') if q.get('key') == 'eira:view' and q.get('value')]
+        for tt in t:
+            views_by_type.setdefault(tt.strip(), set()).update(x for x in v if x in STD_VIEWS)
+
     byk = {e['key']: e for e in E}
     # resolve ABBs
     used_abbs = {}   # (name,type) -> ET element (EIRA)
@@ -651,13 +661,25 @@ def main(src, out):
         k = (e['abb'], e['type'])
         a = used_abbs.get(k)
         ap = {q2.get('key'): (q2.get('value') or '') for q2 in a.findall('property')} if a is not None else {}
-        p = {'sat:status': 'proposed ABB specialisation' if e['abb'] in PROPOSED else 'EIRA ABB specialisation',
-             'eira:ABB': ap.get('eira:PURI', 'proposed: ' + e['abb']), 'dct:type': ap.get('dct:type', 'proposed'),
+        # ITB EIRA validator convention: an SBB has eira:concept = eira:SolutionBuildingBlock and eira:ABB = the
+        # ABB's dct:type (e.g. eira:InteroperabilitySpecificationContract); the PURI is kept in sat:abbPURI.
+        # Elements on proposed ABBs are not EIRA SBBs (yet), so the validator does not treat them as such.
+        prop_abb = e['abb'] in PROPOSED
+        p = {'eira:concept': 'sat:ProposedSpecialisation' if prop_abb else 'eira:SolutionBuildingBlock',
+             'sat:status': 'proposed ABB specialisation' if prop_abb else 'EIRA ABB specialisation',
+             'eira:ABB': 'proposed: ' + e['abb'] if prop_abb else ap['dct:type'],
+             'sat:abbPURI': ap.get('eira:PURI', ''), 'dct:type': ap.get('dct:type', 'proposed'),
              'eira:eifLayer': ap.get('eira:eifLayer', '')}
+        sbb_views = [] if prop_abb else [v for v in STD_VIEWS if v in views_by_type.get(ap.get('dct:type', ''), set())]
+        if not sbb_views and not prop_abb and ap.get('eira:view'):
+            sbb_views = [ap['eira:view']]
+        if not p['sat:abbPURI']:
+            del p['sat:abbPURI']
         if e['url']:
             p['dct:source'] = e['url']
         p.update(e['props'])
-        sat_xml[f].append(f'<element xsi:type="archimate:{e["type"]}" name="{q(e["name"])}" id="{sid(e["key"])}" profiles="{profiles[k]}"><documentation>{q(e["doc"])}</documentation>{props_xml(p)}</element>')
+        views_xml = ''.join(f'<property key="eira:view" value="{q(v)}"/>' for v in sbb_views)   # one value per EIRA view
+        sat_xml[f].append(f'<element xsi:type="archimate:{e["type"]}" name="{q(e["name"])}" id="{sid(e["key"])}" profiles="{profiles[k]}"><documentation>{q(e["doc"])}</documentation>{props_xml(p)}{views_xml}</element>')
 
     for f, label in FNAME.items():
         w(f'<folder name="{q(label)}" id="{sid("folder:"+f)}" type="{f}">')
