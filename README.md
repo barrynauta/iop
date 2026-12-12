@@ -12,6 +12,6 @@ The scripts and the MCP server read `eira-catalog/model/EIRA_v<version>.archimat
 
 EIRA is Copyright (c) European Union, licensed under the ISA Product License v1.4 (https://interoperable-europe.ec.europa.eu/licence/isa-product-license-v14), which is not an open source licence: read it before you use the models. The models are left out of this repository for that reason.
 
-## Affiliation
+## Licence and affiliation
 
-The code in this repository is Barry Nauta's own work. It is not affiliated with or endorsed by the European Commission.
+The code in this repository is released under the MIT License (see `LICENSE`). That covers the code only, not EIRA or any other content it reads. The repository is not affiliated with or endorsed by the European Commission.
