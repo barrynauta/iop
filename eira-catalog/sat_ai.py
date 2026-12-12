@@ -6,7 +6,7 @@ of an EIRA Architecture Building Block (ABB), with the ABB's PURI and dct:type c
 Where EIRA v7 has no fitting ABB (agents, MCP, skills, A2A, ...), the SAT adds a
 "proposed ABB" that specializes the nearest EIRA ABB. Those are the gaps.
 
-    python3 sat_ai.py model/EIRA_v7.0.0.archimate ~/knowledge-base/iop/EIRA/sat-ai/SAT_AI_v0.2.0.archimate
+    python3 sat_ai.py model/EIRA_v7.0.0.archimate ~/knowledge-base/iop/EIRA/sat-ai/SAT_AI_v0.3.0.archimate
 
 v0.2.0 (12 Dec 2026), after a check against EIRA v7 and the ITB validator rules: MCP and A2A
 interfaces specialise Machine to Machine Interface (itself a specialisation of API in EIRA v7);
@@ -15,6 +15,12 @@ two Interoperability Requirements; the 13 key interoperability enablers of rule 
 The two proposed processes keep no parent: EIRA v7 has one Business Process ABB
 (Digital-ready Policymaking), which does not fit, and a specialisation needs the same type.
 
+v0.3.0 (12 Dec 2026): the AI-assisted digital public service gets the relations EIRA v7 defines for a
+Digital Public Service (asked through the eira MCP server): the deployer (provider role) and the base
+registry holder are assigned to it, it realises the AI-enabled case handling capability and a functional
+requirement, accesses the case file, the AI register and the privacy framework are associated with it,
+and the front door component realises it and serves it through a Digital Solution application service.
+
 Deterministic ids (uuid5 of the element key), so a re-run gives the same ids.
 """
 import sys, uuid, html
@@ -22,7 +28,7 @@ import xml.etree.ElementTree as ET
 
 XSI = '{http://www.w3.org/2001/XMLSchema-instance}type'
 NS = uuid.UUID('6f1c3a52-0d6e-4b7a-9a43-5a7c1e2f0b11')
-VERSION = '0.2.0'
+VERSION = '0.3.0'
 TITLE = f'SAT AI and Agentic Systems v{VERSION} (draft)'
 
 
@@ -177,6 +183,7 @@ el('bo_eurlex', 'BusinessObject', 'EUR-Lex / Cellar as legislation catalogue for
 el('ct_legiop', 'Contract', 'Legal agreement on cross-border use of AI agents (applicable law, AI Act roles)', 'Legal Interoperability Agreement')
 el('bo_datalaw', 'BusinessObject', 'Data exchange rules that apply to AI (GDPR, DGA, Data Act, HVD)', 'Legislation on Data Information and Knowledge Exchange')
 el('req_open', 'Requirement', 'Agents reach public services only through open, described interfaces (MCP, A2A, OpenAPI)', 'Interoperability Requirement')
+el('req_expl', 'Requirement', 'Users get an explanation of any AI-assisted outcome and can ask for human review', 'Digital Solution Functional Requirement')
 el('req_desc', 'Requirement', 'Tools, resources and agents are described in shared vocabularies and registered', 'Interoperability Requirement')
 
 # ---- Organisational view
@@ -287,6 +294,7 @@ el('if_oauth', 'ApplicationInterface', 'OAuth endpoints (authorize, token, metad
 el('if_rest', 'ApplicationInterface', 'Existing registry REST API (OpenAPI)', 'Machine to Machine Interface')
 el('if_chat', 'ApplicationInterface', 'Assistant chat and voice interface', 'Human Interface')
 el('sv_ai', 'ApplicationService', 'Reasoning and generation', 'Artificial Intelligence')
+el('sv_front', 'ApplicationService', 'AI-assisted public service front end', 'Digital Solution')
 el('sv_tool', 'ApplicationService', 'Tools and resources for agents', 'Agent Tool Service')
 el('sv_authz', 'ApplicationService', 'Delegated authorisation of agents (scopes, token exchange)', 'Authorisation')
 el('sv_authn', 'ApplicationService', 'User and agent authentication', 'Authentication')
@@ -405,6 +413,12 @@ r('st_pa', 'Association', 'rl_deployer', 'acts as')
 r('rl_deployer', 'Assignment', 'bf_prov'); r('bf_prov', 'Realization', 'bs_dps'); r('bs_dps', 'Serving', 'rl_consumer')
 r('bi_chat', 'Assignment', 'bs_dps'); r('bi_agentch', 'Assignment', 'bs_dps')
 r('ac_citagent', 'Association', 'bi_agentch', 'uses')
+# v0.3.0: Digital Public Service relations as EIRA v7 defines them
+r('rl_deployer', 'Assignment', 'bs_dps'); r('rl_holder', 'Assignment', 'bs_dps')
+r('bs_dps', 'Realization', 'cap_ai'); r('bs_dps', 'Realization', 'req_expl'); r('bs_dps', 'Access', 'bo_case')
+r('bo_aireg', 'Association', 'bs_dps', 'lists'); r('bo_privfw', 'Association', 'bs_dps', 'governs')
+r('ap_pasw', 'Realization', 'bs_dps'); r('ap_pasw', 'Realization', 'sv_front'); r('sv_front', 'Serving', 'bs_dps')
+r('sv_ai', 'Serving', 'sv_front')
 r('rl_overseer', 'Assignment', 'proc_ho'); r('proc_ho', 'Access', 'bo_case')
 r('rl_deployer', 'Assignment', 'proc_inc'); r('proc_inc', 'Association', 'st_msa', 'reports to')
 r('rl_provider', 'Association', 'st_aio', 'supervised by (GPAI)')
@@ -535,7 +549,7 @@ VIEWS = [
     ('Organisational view', 'Who provides, deploys, oversees and uses the AI-assisted service, and the agreements between them.', [
         [G('Stakeholders', keys_of('st_'), 7)],
         [G('Actors and roles', ['ac_human', 'ac_agent', 'ac_citagent', 'rl_deployer', 'rl_provider', 'rl_overseer', 'rl_delegate', 'rl_consumer', 'rl_holder'], 5),
-         G('Service', ['bs_dps', 'bf_prov', 'bc_model', 'bi_chat', 'bi_agentch', 'proc_ho', 'proc_inc', 'bo_case'], 2)],
+         G('Service', ['bs_dps', 'bf_prov', 'bc_model', 'bi_chat', 'bi_agentch', 'proc_ho', 'proc_inc', 'bo_case', 'req_expl'], 2)],
         [G('Strategy and governance', ['goal_strat', 'goal_dd', 'wp_road', 'cap_ai', 'cap_lit', 'bo_aireg', 'bo_govplan', 'bo_secfw', 'bo_privfw', 'bo_iopfw'], 5),
          G('Organisational agreements', [k for k in keys_of('ct_') if k not in ('ct_legiop', 'ct_techiop')], 2)],
     ], False),
@@ -547,7 +561,7 @@ VIEWS = [
          G('Knowledge for agents', ['rep_skill', 'rep_agentsmd', 'rep_prompt', 'rep_c2pa'], 4)],
     ], False),
     ('Technical view - application', 'Agent, tool servers (MCP), authorisation, retrieval, guardrails and registries.', [
-        [G('Channels', ['ap_pasw', 'if_chat', 'ap_wallet', 'ap_mt', 'sv_mt', 'sv_wallet'], 6)],
+        [G('Channels', ['ap_pasw', 'sv_front', 'if_chat', 'ap_wallet', 'ap_mt', 'sv_mt', 'sv_wallet'], 6)],
         [G('Agent', ['ap_agent', 'ap_mcphost', 'ap_genai', 'if_infer', 'sv_ai', 'ap_orch', 'sv_orch', 'if_a2a', 'ap_skills'], 3),
          G('Tool servers (MCP)', ['ap_mcp_reg', 'ap_mcp_case', 'ap_mcp_kb', 'if_mcp', 'sv_tool', 'ap_case', 'if_rest'], 3),
          G('Identity and authorisation', ['ap_iam', 'if_oauth', 'sv_authz', 'sv_authn', 'ap_credver', 'sv_cred'], 2)],
