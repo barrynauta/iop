@@ -22,7 +22,7 @@ Needs `uv` (it installs the `mcp` library itself; works with mcp 1.x and 2.x). F
 
 ## Version history
 
-`model/` holds all 13 release models (v1.0.0 to v7.0.0; sources: old Trasys archive, ~/src, Interoperable Europe downloads on 29 Nov 2026).
+`model/` holds the EIRA release models (v1.0.0 to v7.0.0). They are not in this repository: see the top-level README for where to download them.
 
     python3 diff.py model ~/knowledge-base/iop/EIRA/history     # changelogs + lineage.json
     python3 generate.py model/EIRA_v7.0.0.archimate ~/knowledge-base/iop/EIRA/model-catalog lineage.json
