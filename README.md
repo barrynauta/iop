@@ -2,7 +2,7 @@
 
 Barry's own tooling for the European interoperability landscape (EIRA, eGovERA, CAMSS, EIF, ITB, Interoperable Europe Act).
 
-- `eira-catalog/`: scripts that turn the EIRA models and related sources into knowledge base notes (catalogue, version history, CAMSS, EIF, ITB, IEA), the draft SAT for AI and agentic systems (`sat_ai.py`), and `eira_mcp.py`, a local, read-only MCP server that gives an AI client the official EIRA model (search, get by PURI, views, version comparison). See `eira-catalog/README.md`.
+- `eira-catalog/`: scripts that turn the EIRA models and related sources into knowledge base notes (catalogue, version history, CAMSS, EIF, ITB, IEA), and `eira_mcp.py`, a local, read-only MCP server that gives an AI client the official EIRA model (search, get by PURI, views, version comparison). See `eira-catalog/README.md`.
 
 Only own code and the version-history files (`lineage.json`, element ids and change labels, no EIRA text) are tracked. The EIRA models and other downloaded third-party material (repository clones, release zips, PDFs, crawled pages) are not in this repository.
 

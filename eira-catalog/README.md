@@ -37,12 +37,6 @@ Matching between versions: Archi id, then PURI, then type + name, then unique na
 
 Missing: v3.0.0 and v4.0.0 documents (legacy Joinup pages, rate-limited).
 
-## SATs and TES
-
-Recovered from the Trasys ISA archive to `~/knowledge-base/_raw/eira/trasys-isa/` (29 Nov 2026).
-
-    python3 extras.py ~/knowledge-base/_raw/eira/trasys-isa ~/knowledge-base/iop/EIRA/sats
-
 ## eGovERA
 
 Repos cloned from code.europa.eu/eira into `repos/` (egovera-ba, -health, -tax, -custom, eira). Models per architecture and version in `egovera/models/<ra>/`, release notes in `egovera/docs/<ra>/<version>/`.
