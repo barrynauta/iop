@@ -6,7 +6,7 @@ of an EIRA Architecture Building Block (ABB), with the ABB's PURI and dct:type c
 Where EIRA v7 has no fitting ABB (agents, MCP, skills, A2A, ...), the SAT adds a
 "proposed ABB" that specializes the nearest EIRA ABB. Those are the gaps.
 
-    python3 sat_ai.py model/EIRA_v7.0.0.archimate ~/knowledge-base/iop/EIRA/sat-ai/SAT_AI_v0.3.1.archimate
+    python3 sat_ai.py model/EIRA_v7.0.0.archimate ~/knowledge-base/iop/EIRA/sat-ai/SAT_AI_v0.3.2.archimate
 
 v0.2.0 (12 Dec 2026), after a check against EIRA v7 and the ITB validator rules: MCP and A2A
 interfaces specialise Machine to Machine Interface (itself a specialisation of API in EIRA v7);
@@ -25,6 +25,10 @@ v0.3.1: the front door sits inside an Interoperable Digital Solution, which real
 defines that relation; the Single Window component has none of its own); the front-end application
 service specialises Public Administration Single Window (application service) instead of Digital Solution.
 
+v0.3.2: the high level overview is rebuilt on the EIRA v7 High Level viewpoint: its building blocks per
+EIRA grouping, each grey EIRA ABB with the SAT elements that specialise it (directly, through a more
+specific EIRA ABB, or through a proposed ABB), at most three per ABB. Empty grey boxes are gaps.
+
 Deterministic ids (uuid5 of the element key), so a re-run gives the same ids.
 """
 import sys, uuid, html
@@ -32,7 +36,7 @@ import xml.etree.ElementTree as ET
 
 XSI = '{http://www.w3.org/2001/XMLSchema-instance}type'
 NS = uuid.UUID('6f1c3a52-0d6e-4b7a-9a43-5a7c1e2f0b11')
-VERSION = '0.3.1'
+VERSION = '0.3.2'
 TITLE = f'SAT AI and Agentic Systems v{VERSION} (draft)'
 
 
@@ -633,6 +637,59 @@ def main(src, out):
             used_abbs[k] = abbs[k]
         profiles[k] = sid('profile:' + '|'.join(k))
 
+    # ---- EIRA High Level viewpoint: its ABBs, grouped by the EIRA grouping that holds them, and the SAT
+    # elements that specialise each one (directly, via a more specific EIRA ABB, or via a proposed ABB)
+    eid = {e.get('id'): e for e in eira.iter('element')}
+    key_of = {a.get('id'): k for k, a in abbs.items()}
+    # walk specialisations over all EIRA elements (a chain can pass through a non-ABB, e.g. European Legal Act ->
+    # Jurisdiction -> Legal Act), keyed by (name, type)
+    ekey = lambda i: key_of.get(i) or ((eid[i].get('name') or '').strip(), eid[i].get(XSI).replace('archimate:', ''))
+    children = {}
+    for e in eira.iter('element'):
+        if e.get(XSI) == 'archimate:SpecializationRelationship' and e.get('source') in eid and e.get('target') in eid:
+            children.setdefault(ekey(e.get('target')), set()).add(ekey(e.get('source')))
+    def below(k):   # {descendant ABB: distance} along EIRA specialisations
+        dist, todo = {k: 0}, [k]
+        while todo:
+            n = todo.pop(0)
+            for c in children.get(n, ()):
+                if c not in dist:
+                    dist[c] = dist[n] + 1; todo.append(c)
+        return dist
+    hl = next(e for e in eira.iter('element') if e.get(XSI) == 'archimate:ArchimateDiagramModel' and e.get('name') == 'High Level viewpoint')
+    hl_cells = []   # (grouping, y, x, abb key)
+    def walk(node, grp, ox, oy):
+        for c in node.findall('child'):
+            b = c.find('bounds'); x, y = ox + int(b.get('x', 0)), oy + int(b.get('y', 0))
+            el = eid.get(c.get('archimateElement'))
+            g = grp
+            if el is not None:
+                t = el.get(XSI).replace('archimate:', '')
+                if t == 'Grouping':
+                    g = el.get('name') if el.get('name', '').endswith(' content') else grp   # keep the outer EIRA content grouping
+                elif t != 'Junction' and el.get('id') in key_of:
+                    hl_cells.append((grp, y, x, key_of[el.get('id')]))
+            walk(c, g, x, y)
+    walk(hl, 'Other', 0, 0)
+    hl_keys = {k for *_, k in hl_cells}
+    hl_map = {k: [] for k in hl_keys}
+    for e in E:
+        k = (e['abb'], e['type'])
+        if e['abb'] in PROPOSED:
+            par = PROPOSED[e['abb']][1]
+            k = (par, e['type']) if par else None
+        if k is None:
+            continue
+        cand = sorted((below(h)[k], h) for h in hl_keys if k in below(h))   # the most specific HL ABB wins
+        if cand:
+            h = cand[0][1]
+            hl_map[h].append((e['key'], cand[0][0] == 0 and k == (e['abb'], e['type'])))
+    for h in hl_keys:
+        hl_map[h].sort(key=lambda kv: not kv[1])   # direct specialisations first
+    for h in hl_keys:
+        used_abbs.setdefault(h, abbs[h])
+        profiles.setdefault(h, sid('profile:' + '|'.join(h)))
+
     X = []
     w = X.append
     q = lambda s: html.escape(s or '', quote=True)
@@ -648,6 +705,7 @@ def main(src, out):
         'Facility': 'technology', 'CommunicationNetwork': 'technology',
         'Requirement': 'motivation', 'Goal': 'motivation', 'Assessment': 'motivation', 'Stakeholder': 'motivation',
         'Capability': 'strategy', 'CourseOfAction': 'strategy', 'WorkPackage': 'implementation_migration',
+        'Location': 'other', 'Constraint': 'motivation', 'Principle': 'motivation', 'DataObject': 'application', 'Artifact': 'technology',
     }
     FNAME = {'strategy': 'Strategy', 'business': 'Business', 'application': 'Application', 'technology': 'Technology & Physical',
              'motivation': 'Motivation', 'implementation_migration': 'Implementation & Migration', 'other': 'Other'}
@@ -850,14 +908,77 @@ def main(src, out):
         ('is_jsonrpc', col(2), 800), ('is_mcpauth', col(3), 800), ('is_oauth21', col(4), 800), ('is_ri', col(5), 800),
         ('is_dcr', col(3), 960), ('is_asm', col(4), 960), ('is_prm', col(5), 960),
     ], lambda i, t: i in flow_ids or t in ('Aggregation', 'Association', 'Assignment', 'Access', 'Serving') and i not in ())
-    manual_view('High level overview', 'One element or two per EIRA view, from law to infrastructure.', [
-        ('la_aiact', col(0), 80), ('la_gdpr', col(1), 80), ('la_iea', col(2), 80), ('la_eidas', col(3), 80), ('cl_art14', col(4), 80), ('cl_art50', col(5), 80),
-        ('rl_deployer', col(0), 200), ('rl_overseer', col(1), 200), ('ac_agent', col(2), 200), ('bs_dps', col(3), 200), ('rl_consumer', col(4), 200), ('proc_ho', col(5), 200),
-        ('do_corevoc', col(0), 320), ('do_cpsv', col(1), 320), ('rep_skill', col(2), 320), ('do_toolschema', col(3), 320), ('do_base', col(4), 320), ('do_modelcard', col(5), 320),
-        ('ap_pasw', col(0), 440), ('ap_agent', col(1), 440), ('ap_mcphost', col(2), 440), ('if_mcp', col(3), 440), ('ap_mcp_reg', col(4), 440), ('ap_iam', col(5), 440),
-        ('ti_infer', col(0), 560), ('ti_gw', col(1), 560), ('ti_trail', col(2), 560), ('ti_node', col(3), 560), ('ti_gpu', col(4), 560), ('ti_cloud', col(5), 560),
-        ('is_mcp', col(2), 680), ('is_oauth21', col(3), 680), ('is_a2a', col(4), 680), ('is_skills', col(5), 680),
-    ], lambda i, t: i not in flow_ids)
+    # ---- High level overview on the EIRA v7 High Level viewpoint
+    vname = 'High level overview'
+    vdoc = ('The EIRA v7.0.0 High Level viewpoint, filled in: each grey box is an EIRA ABB of that viewpoint, with below it '
+            'the SAT elements that specialise it (at most three). Arrow = direct specialisation; no arrow = through a more '
+            'specific EIRA ABB or a proposed ABB (orange), named in the label. An empty grey box is a gap in the SAT. Only relations inside one EIRA grouping are drawn.')
+    body = [f'<child xsi:type="archimate:Note" id="{sid("note:"+vname)}" textAlignment="1"><bounds x="12" y="12" width="1300" height="80"/><content>{q(TITLE + " - " + vname + chr(10) + vdoc)}</content></child>']
+    placed = {}
+    MAXN, NOTEH = 3, 36
+    LAYOUT = [['Legal Governance content', 'Legal Functional content'],
+              ['Organisational Governance content', 'Organisational Functional content'],
+              ['Semantic Governance content', 'Semantic Functional content'],
+              ['Technical Governance content', 'Technical Application Functional content', 'Technical Infrastructure Functional content', 'Other']]
+    groups = {}
+    for g, y_, x_, k in sorted(hl_cells, key=lambda c: (c[1], c[2])):
+        groups.setdefault(g, []).append(k)
+    assert set(groups) <= {g for row in LAYOUT for g in row}, set(groups)
+    y = 110
+    for row in LAYOUT:
+        x, rowh = 12, 0
+        for title in row:
+            ks = groups.get(title, [])
+            if not ks:
+                continue
+            cols = min(len(ks), 4)
+            rws = (len(ks) + cols - 1) // cols
+            def cell_h(k):
+                n = len(hl_map[k])
+                return H + (GY + min(n, MAXN) * (H + 8) if n else 0) + (NOTEH if n > MAXN else 0)
+            rowhs = [max(cell_h(k) for k in ks[r * cols:(r + 1) * cols]) for r in range(rws)]
+            rowys = [HEAD + sum(rowhs[:r]) + r * GY for r in range(rws)]
+            gw = PAD * 2 + cols * W + (cols - 1) * (GX + 20)
+            gh = HEAD + PAD + sum(rowhs) + (rws - 1) * GY + PAD
+            gid = sid(f'group:{vname}:{title}')
+            body.append(f'<child xsi:type="archimate:Group" id="{gid}" name="{q(title)}"><bounds x="{x}" y="{y}" width="{gw}" height="{gh}"/>')
+            for i, k in enumerate(ks):
+                cx, cy = PAD + (i % cols) * (W + GX + 20), rowys[i // cols]
+                aid = eira_ids[k]
+                oid = sid(f'do:{vname}:abb:{k[0]}|{k[1]}')
+                body += obj(oid, aid, cx, cy, fill='#e6e6e6')
+                placed[aid] = oid
+                sats = hl_map[k]
+                for j, (kk, _) in enumerate(sats[:MAXN]):
+                    soid = sid(f'do:{vname}:{kk}')
+                    body += obj(soid, sid(kk), cx, cy + H + GY + j * (H + 8), fill=PROPFILL if kk in proposed_keys else None)
+                    placed[sid(kk)] = soid
+                if len(sats) > MAXN:
+                    more = ', '.join(byk[kk]['name'] for kk, _ in sats[MAXN:])
+                    body.append(f'<child xsi:type="archimate:Note" id="{sid(f"note:{vname}:{k}")}" textAlignment="1"><bounds x="{cx}" y="{cy + H + GY + MAXN * (H + 8)}" width="{W}" height="{NOTEH}"/><content>{q(f"and {len(sats) - MAXN} more: {more}")[:300]}</content></child>')
+            body.append('</child>')
+            x += gw + 30
+            rowh = max(rowh, gh)
+        y += rowh + 30
+    grp_of = {}
+    for g, ks in groups.items():
+        for k in ks:
+            grp_of[eira_ids[k]] = g
+            for kk, _ in hl_map[k][:MAXN]:
+                grp_of[sid(kk)] = g
+    sc, tc = {}, {}
+    direct = {sid(kk) for h in hl_keys for kk, d in hl_map[h][:MAXN] if d}
+    for i, t, s_, d, n, *_ in rel + spec:
+        if s_ in placed and d in placed and i not in flow_ids and (t != 'Specialization' or s_ in direct) and grp_of.get(s_) == grp_of.get(d):
+            cid = sid(f'conn:{vname}:{i}')
+            sc.setdefault(placed[s_], []).append(f'<sourceConnection xsi:type="archimate:Connection" id="{cid}" source="{placed[s_]}" target="{placed[d]}" archimateRelationship="{i}"/>')
+            tc.setdefault(placed[d], []).append(cid)
+    txt = '\n'.join(body)
+    for oid in placed.values():
+        txt = txt.replace(f'__SC_{oid}__', ''.join(sc.get(oid, [])))
+        t_ = ' '.join(tc.get(oid, []))
+        txt = txt.replace(f' targetConnections="__TC_{oid}__"', f' targetConnections="{t_}"' if t_ else '')
+    w(f'<element xsi:type="archimate:ArchimateDiagramModel" name="{q(vname)}" id="{sid("view:" + vname)}"><documentation>{q(vdoc)}</documentation>' + txt + '</element>')
     w('</folder>')
 
     # profiles (Archi specializations)
