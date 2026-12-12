@@ -1,0 +1,5304 @@
+{
+ "latest": "7.0.0",
+ "versions": [
+  "6.0.0",
+  "6.0.1",
+  "6.1.0",
+  "7.0.0"
+ ],
+ "elements": {
+  "id-0686a2e0fdc341529fb19d916c4edad8": {
+   "since": "6.0.0",
+   "changes": [
+    "v6.1.0: definition changed"
+   ]
+  },
+  "id-0ca8d0a3f20943a5b0b854f8e6bf46e9": {
+   "since": "6.0.0",
+   "changes": [
+    "v6.1.0: definition changed"
+   ]
+  },
+  "id-0f97b875ae78486ab6f051d14f198590": {
+   "since": "6.0.0",
+   "changes": [
+    "v6.1.0: definition changed"
+   ]
+  },
+  "id-1e1c074324744e0c8c11e809fd770ca7": {
+   "since": "6.0.0",
+   "changes": [
+    "v6.1.0: definition changed"
+   ]
+  },
+  "id-2c0c9c40db1f4ec691775f6b0388836d": {
+   "since": "6.0.0",
+   "changes": [
+    "v6.1.0: definition changed"
+   ]
+  },
+  "id-34bc3528d3d84ece8e48e17dee41bd4d": {
+   "since": "6.0.0",
+   "changes": [
+    "v6.1.0: definition changed"
+   ]
+  },
+  "id-45d6b5f230a74810b5e7d8db0a4eb1fa": {
+   "since": "6.0.0",
+   "changes": [
+    "v6.1.0: definition changed"
+   ]
+  },
+  "id-592ad0865992490796dbc5c58b589d3e": {
+   "since": "6.0.0",
+   "changes": [
+    "v6.1.0: definition changed"
+   ]
+  },
+  "id-5f1b607b5eee4bb5a8a6e3965141a448": {
+   "since": "6.0.0",
+   "changes": [
+    "v6.1.0: definition changed"
+   ]
+  },
+  "id-6d02ca3e2cf24d0893675f67f083cfa6": {
+   "since": "6.0.0",
+   "changes": [
+    "v6.1.0: definition changed"
+   ]
+  },
+  "id-74e2831bba4c4619882a006f3f514210": {
+   "since": "6.0.0",
+   "changes": [
+    "v6.1.0: definition changed"
+   ]
+  },
+  "id-74e52806098a4462a8e648ac246791b1": {
+   "since": "6.0.0",
+   "changes": []
+  },
+  "id-80c1f33afce94540ab518fc5b7ac1df9": {
+   "since": "6.0.0",
+   "changes": [
+    "v6.1.0: definition changed"
+   ]
+  },
+  "id-8172db75c6c9463395a1c016edf91a5e": {
+   "since": "6.0.0",
+   "changes": [
+    "v6.1.0: definition changed"
+   ]
+  },
+  "id-93359df554eb4e528ac1feb680479ef3": {
+   "since": "6.0.0",
+   "changes": [
+    "v6.1.0: definition changed"
+   ]
+  },
+  "id-95c5757fa6a84bf4a20d05fb368b3f32": {
+   "since": "6.0.0",
+   "changes": [
+    "v6.1.0: definition changed"
+   ]
+  },
+  "id-965a3905e22649459330ee9366f3a78b": {
+   "since": "6.0.0",
+   "changes": [
+    "v6.1.0: definition changed"
+   ]
+  },
+  "id-a32c72133d244db48e1286f77af78520": {
+   "since": "6.0.0",
+   "changes": [
+    "v6.1.0: definition changed"
+   ]
+  },
+  "id-af63efa21f0f419f9b2d6474ff217e9a": {
+   "since": "6.0.0",
+   "changes": [
+    "v6.1.0: definition changed"
+   ]
+  },
+  "id-c9125b82a1064d6391c7dae29504ff4d": {
+   "since": "6.0.0",
+   "changes": [
+    "v6.1.0: definition changed"
+   ]
+  },
+  "id-d2b2bbe43fdc4d94a391cc4a4e330cd3": {
+   "since": "6.0.0",
+   "changes": [
+    "v6.1.0: definition changed"
+   ]
+  },
+  "id-e5ec32c4db3d4541bbb14be3412338ad": {
+   "since": "6.0.0",
+   "changes": [
+    "v6.1.0: definition changed"
+   ]
+  },
+  "id-eb71c828b34e408cb828307c9113c630": {
+   "since": "6.0.0",
+   "changes": [
+    "v6.1.0: definition changed"
+   ]
+  },
+  "id-ee99cfb9b35e4ceba67458ad9e82bca8": {
+   "since": "6.0.0",
+   "changes": [
+    "v6.1.0: definition changed"
+   ]
+  },
+  "id-f992894f117e4547b643392e12cde072": {
+   "since": "6.0.0",
+   "changes": [
+    "v6.1.0: definition changed"
+   ]
+  },
+  "id-bb885ea6833041179fe500886a7954e1": {
+   "since": "6.0.0",
+   "changes": []
+  },
+  "id-83a4514f98e7411d8d999c9936e49609": {
+   "since": "6.0.0",
+   "changes": []
+  },
+  "id-bf4306899fe74dd89f856f4dbb96b941": {
+   "since": "6.0.0",
+   "changes": []
+  },
+  "id-dd0074b4c0784e429357f6819e425597": {
+   "since": "6.0.0",
+   "changes": []
+  },
+  "id-1b7b94bc9c61417fbb0b614c3cc7bdb1": {
+   "since": "6.0.0",
+   "changes": []
+  },
+  "id-36581d331451412cbd098fc6fd976381": {
+   "since": "6.0.0",
+   "changes": []
+  },
+  "id-3fd40d1e6a4a4afd967ff5bf52254dbb": {
+   "since": "6.0.0",
+   "changes": []
+  },
+  "id-a927e70e3ceb4c2391805faaf7742b00": {
+   "since": "6.0.0",
+   "changes": []
+  },
+  "id-bb3f61f7277a44428d19c82b01b293d9": {
+   "since": "6.0.0",
+   "changes": []
+  },
+  "id-c41e7b5c7ade4bd5b8c29d2e2bf1b104": {
+   "since": "6.0.0",
+   "changes": []
+  },
+  "id-ce8efecc1544443f8fa1ec490c568f07": {
+   "since": "6.0.0",
+   "changes": []
+  },
+  "id-23efd3deaf9a454996c26932798a1f22": {
+   "since": "6.0.0",
+   "changes": []
+  },
+  "id-4cb7b086a5874f58b30ba03a6fbc60eb": {
+   "since": "6.0.0",
+   "changes": []
+  },
+  "id-d0535713481d43dda1557c5bbe7214b1": {
+   "since": "6.0.0",
+   "changes": []
+  },
+  "id-d569a603457d47c1946fd9585c8a8ccf": {
+   "since": "6.0.0",
+   "changes": []
+  },
+  "id-e604663f50d6455da2510c1108aede8d": {
+   "since": "6.0.0",
+   "changes": []
+  },
+  "id-f86b84152e304c87a18644e9b0a9f58b": {
+   "since": "6.0.0",
+   "changes": []
+  },
+  "aa3f8c7e-5642-42a4-88d0-a4835d717bbe": {
+   "since": "6.0.0",
+   "changes": []
+  },
+  "b151b174-b5bd-44fb-b3ca-2a686c58d338": {
+   "since": "6.0.0",
+   "changes": []
+  },
+  "c073c753-1472-4e29-a4f1-d9d1ce5c083e": {
+   "since": "6.0.0",
+   "changes": []
+  },
+  "c83122fc-4b27-40e2-94ad-b03f02e43c3f": {
+   "since": "6.0.0",
+   "changes": []
+  },
+  "d43d5a66-233c-4613-908b-cc2c6b7ea5f5": {
+   "since": "6.0.0",
+   "changes": []
+  },
+  "de351e7f-a944-49c4-b452-4b9e0571491f": {
+   "since": "6.0.0",
+   "changes": []
+  },
+  "id-0025b073-5858-4618-9641-dbef7bc40ae5": {
+   "since": "6.0.0",
+   "changes": []
+  },
+  "id-00bc3c11dd93474eb265d045f7cb7d8f": {
+   "since": "6.0.0",
+   "changes": []
+  },
+  "id-04de5eeca33048e5bb39536ea7d03cf7": {
+   "since": "6.0.0",
+   "changes": []
+  },
+  "id-0cca36c9f1d944c3b9f6a736d03138cd": {
+   "since": "6.0.0",
+   "changes": []
+  },
+  "id-1a75f526df474bfa93105d5f3d8b3112": {
+   "since": "6.0.0",
+   "changes": []
+  },
+  "id-2109451e2b1e4e78b26c3f93f4708e29": {
+   "since": "6.0.0",
+   "changes": []
+  },
+  "id-21ffabcdcb8149c6979c56d323423bcb": {
+   "since": "6.0.0",
+   "changes": []
+  },
+  "id-2ac72a40-ff12-4d5d-8d81-43fd70c364d4": {
+   "since": "6.0.0",
+   "changes": []
+  },
+  "id-339e54bf-e4fa-4c8a-8c40-8cca507f387b": {
+   "since": "6.0.0",
+   "changes": []
+  },
+  "id-38be49ae16524bcd8f5b552e97ca1991": {
+   "since": "6.0.0",
+   "changes": []
+  },
+  "id-3d5fafb3-8116-4d9a-856d-199c910bbf28": {
+   "since": "6.0.0",
+   "changes": []
+  },
+  "id-3e58bf21affb4e95aa24a86c8f5e7360": {
+   "since": "6.0.0",
+   "changes": []
+  },
+  "id-4afab44446d44bc3b30cc6a23fc954e3": {
+   "since": "6.0.0",
+   "changes": []
+  },
+  "id-4c8a2d6354564eb08a04562b423a15ae": {
+   "since": "6.0.0",
+   "changes": []
+  },
+  "id-4c8e2c0bf50e4193a0c70f1bc3af1ccb": {
+   "since": "6.0.0",
+   "changes": []
+  },
+  "id-53ab06ce-e343-4bd2-bf60-a1e5f3f076fe": {
+   "since": "6.0.0",
+   "changes": []
+  },
+  "id-5889ca3810d44e36876623b13fcfc7ae": {
+   "since": "6.0.0",
+   "changes": []
+  },
+  "id-683fa38b-2fde-4644-a7e3-bdd18070bf6a": {
+   "since": "6.0.0",
+   "changes": []
+  },
+  "id-6c7b2a9c-cee7-4815-9dc3-76db9b99e066": {
+   "since": "6.0.0",
+   "changes": []
+  },
+  "id-6d8af733-e7ab-429d-b16e-69e09b19cb75": {
+   "since": "6.0.0",
+   "changes": []
+  },
+  "id-70e64e98d0364c57b2d005aa3d12855c": {
+   "since": "6.0.0",
+   "changes": []
+  },
+  "id-76727a0d-5f7d-426e-a9dc-20cf4e6c344e": {
+   "since": "6.0.0",
+   "changes": []
+  },
+  "id-81bef72c74b341b086b50008c45b6367": {
+   "since": "6.0.0",
+   "changes": []
+  },
+  "id-92c08a922322464a81cfe36d97915333": {
+   "since": "6.0.0",
+   "changes": []
+  },
+  "id-9480481a764347d0bd39e4b0b9d6c575": {
+   "since": "6.0.0",
+   "changes": []
+  },
+  "id-9e1d5d0e768d453086739d1b73d8aebd": {
+   "since": "6.0.0",
+   "changes": []
+  },
+  "id-b0870e5dfeea40c08b45025448c7e313": {
+   "since": "6.0.0",
+   "changes": []
+  },
+  "id-b78d301d95794abfa27cce26e0dc88d5": {
+   "since": "6.0.0",
+   "changes": [
+    "v6.1.0: definition changed",
+    "v7.0.0: definition changed"
+   ]
+  },
+  "id-d1844597158c40ba9f1157cc00b37303": {
+   "since": "6.0.0",
+   "changes": []
+  },
+  "id-d1d7651898de45ff9b6475f16d32649a": {
+   "since": "6.0.0",
+   "changes": []
+  },
+  "id-d74070f86ae44c9e899c30ad4da13b06": {
+   "since": "6.0.0",
+   "changes": []
+  },
+  "id-d9d8e52f159a4ba79a06a554fad4e97a": {
+   "since": "6.0.0",
+   "changes": []
+  },
+  "id-da626a6abac740299c3242d50135068d": {
+   "since": "6.0.0",
+   "changes": []
+  },
+  "id-dd925d948c684db39133688b326fd414": {
+   "since": "6.0.0",
+   "changes": []
+  },
+  "id-e362f75f0c9b46b5be05eaf7ecc188ea": {
+   "since": "6.0.0",
+   "changes": []
+  },
+  "id-e5eecc13fb574977b4b395f02a6cc19e": {
+   "since": "6.0.0",
+   "changes": []
+  },
+  "id-e7aabcb0682f4483aa2630972a25ea7a": {
+   "since": "6.0.0",
+   "changes": []
+  },
+  "id-ec459d670d964ab79030a5fabc431f35": {
+   "since": "6.0.0",
+   "changes": []
+  },
+  "id-f0f66a01071c4b70a43c531bc4f6060b": {
+   "since": "6.0.0",
+   "changes": []
+  },
+  "id-f34fc867749544b98e9f647541f3040b": {
+   "since": "6.0.0",
+   "changes": []
+  },
+  "id-f51f685b0c224277aa93b4e4c76de377": {
+   "since": "6.0.0",
+   "changes": []
+  },
+  "id-0a53c6839ba64416866498671af869fc": {
+   "since": "6.0.0",
+   "changes": []
+  },
+  "id-20dc844399054841b341b4cdb0e881f2": {
+   "since": "6.0.0",
+   "changes": []
+  },
+  "id-5212706b3b574de6a9d27fa370977271": {
+   "since": "6.0.0",
+   "changes": []
+  },
+  "id-7d9377cbfd1748e1aede6fc8c47eb114": {
+   "since": "6.0.0",
+   "changes": []
+  },
+  "id-bcb74ed151c141ff9e0b9a5803834125": {
+   "since": "6.0.0",
+   "changes": []
+  },
+  "id-c5e99275d7ca4fc88f9dc2c8184ad009": {
+   "since": "6.0.0",
+   "changes": []
+  },
+  "id-e7b0bb0a82bc4dfc8ac44eea1def6f62": {
+   "since": "6.0.0",
+   "changes": []
+  },
+  "id-fd2beea78cde48d5a38669861f41dcff": {
+   "since": "6.0.0",
+   "changes": []
+  },
+  "id-1f61f95ae11e4c21a792d9926d0e60b3": {
+   "since": "6.0.0",
+   "changes": []
+  },
+  "id-3d52df2e51a24808876aa9626271ea35": {
+   "since": "6.0.0",
+   "changes": []
+  },
+  "id-5ec2efbf207345f993580c8c0bff17aa": {
+   "since": "6.0.0",
+   "changes": []
+  },
+  "id-6abb220435d8420f8a0363f8a19add12": {
+   "since": "6.0.0",
+   "changes": []
+  },
+  "id-6c00853a3dff4bf087874a53a70911fc": {
+   "since": "6.0.0",
+   "changes": []
+  },
+  "id-6c632453d13241e6b8f2dcfea86c24aa": {
+   "since": "6.0.0",
+   "changes": []
+  },
+  "id-9696cd6690344ff9b9c4379fefe7800a": {
+   "since": "6.0.0",
+   "changes": []
+  },
+  "id-a8ddd419df4d45b58f36796302391677": {
+   "since": "6.0.0",
+   "changes": []
+  },
+  "id-bd9007bf7fcd4d5f9da48526779ca6db": {
+   "since": "6.0.0",
+   "changes": []
+  },
+  "id-c70368b54eac467e8f19d5aed5fa6511": {
+   "since": "6.0.0",
+   "changes": []
+  },
+  "id-ce4a8b7556734f8ea596e2473999de09": {
+   "since": "6.0.0",
+   "changes": []
+  },
+  "id-ed611a3ee1cc469682c27fe00c96af05": {
+   "since": "6.0.0",
+   "changes": []
+  },
+  "id-f34a572f7afa4afa8e9202a901e8fdc7": {
+   "since": "6.1.0",
+   "changes": []
+  },
+  "id-040f1c5d80b94b188b94d1fbb94c602a": {
+   "since": "6.0.0",
+   "changes": []
+  },
+  "id-069ce8640f224c7f86791aaf6905231a": {
+   "since": "6.0.0",
+   "changes": []
+  },
+  "id-0a9739e460df4599a25ed5f6f68d98fc": {
+   "since": "6.1.0",
+   "changes": []
+  },
+  "id-1f0d19e57ea74e05aa427a1e3b5fca85": {
+   "since": "6.0.0",
+   "changes": []
+  },
+  "id-2042138269f443debb811d7830eea2ba": {
+   "since": "6.0.0",
+   "changes": []
+  },
+  "id-224bd7a8623549468fce2da1a7b293ce": {
+   "since": "6.0.0",
+   "changes": []
+  },
+  "id-2be5eb5382054619922ba9d71324f48b": {
+   "since": "6.0.0",
+   "changes": []
+  },
+  "id-38f710998f1643e0874165297255d047": {
+   "since": "6.0.0",
+   "changes": []
+  },
+  "id-3994136175764deca83172aba59082d9": {
+   "since": "6.0.0",
+   "changes": []
+  },
+  "id-3c0c652408284bab91e4c46af96cee14": {
+   "since": "6.0.0",
+   "changes": []
+  },
+  "id-3db195224b094f879fe657d7bea27dde": {
+   "since": "6.0.0",
+   "changes": []
+  },
+  "id-405c209ade324a1fb404e022a251de36": {
+   "since": "6.0.0",
+   "changes": []
+  },
+  "id-4977ee29fc50404aa299656f90a0eba7": {
+   "since": "6.0.0",
+   "changes": []
+  },
+  "id-542bffd72c1f405d96dff33f5a39c916": {
+   "since": "6.0.0",
+   "changes": []
+  },
+  "id-5922f5d5bb544bdb97f8524ecf01b027": {
+   "since": "6.0.0",
+   "changes": []
+  },
+  "id-6278c6414fee4427a50b82f0264b5f90": {
+   "since": "6.0.0",
+   "changes": []
+  },
+  "id-653e5e712ff4455e81e6f1ad4274014d": {
+   "since": "6.0.0",
+   "changes": []
+  },
+  "id-7569cca69048477a9a31400c92691977": {
+   "since": "6.0.0",
+   "changes": [
+    "v6.0.1: definition changed"
+   ]
+  },
+  "id-85577d24b968425ca76eee83fc7de93f": {
+   "since": "6.0.0",
+   "changes": []
+  },
+  "id-865d367d94df43a6b18d6e6cdb0dd0e4": {
+   "since": "6.0.0",
+   "changes": []
+  },
+  "id-8adeed6de2bc48bb8882810d14e31a26": {
+   "since": "6.0.0",
+   "changes": []
+  },
+  "id-95a23f9ae7cb47dfa162a2dd9d476e6a": {
+   "since": "6.0.0",
+   "changes": []
+  },
+  "id-9e9af4354ced4bab98e90ee315cd56e0": {
+   "since": "6.0.0",
+   "changes": []
+  },
+  "id-a02fd72e70004c9f911cf97af77b8bce": {
+   "since": "6.0.0",
+   "changes": []
+  },
+  "id-a3d8335390c54f079a0ea862b7acca9c": {
+   "since": "6.0.0",
+   "changes": []
+  },
+  "id-afecb044fb804bab989517bac7e9f320": {
+   "since": "6.0.0",
+   "changes": []
+  },
+  "id-bed18439807e45c3a449ab9d4ef57237": {
+   "since": "6.0.0",
+   "changes": []
+  },
+  "id-c38d28c689254e0e8737ea338beff5d3": {
+   "since": "6.0.0",
+   "changes": []
+  },
+  "id-d6f8f780cb374cc79c1aa4ccf3bd4b29": {
+   "since": "6.0.0",
+   "changes": []
+  },
+  "id-e69813dc0c5b4296a526703f26ccbbe5": {
+   "since": "6.0.0",
+   "changes": []
+  },
+  "id-e9d9a86485854b0b892383dd41980094": {
+   "since": "6.0.0",
+   "changes": []
+  },
+  "id-eeafe407a598495d934c0ef54173d17b": {
+   "since": "6.0.0",
+   "changes": []
+  },
+  "id-efa0da168db34261bebe318e236c39a4": {
+   "since": "6.0.0",
+   "changes": []
+  },
+  "id-f832d16752684180a2f5f578a6e74325": {
+   "since": "6.0.0",
+   "changes": []
+  },
+  "id-ff108d5a524c47cb855aba850043af62": {
+   "since": "6.0.0",
+   "changes": []
+  },
+  "id-00c93f4855e347a1a8b75274379586bd": {
+   "since": "6.0.0",
+   "changes": [
+    "v6.0.1: definition changed"
+   ]
+  },
+  "id-0a7f2dd02d824621a199fe7bf2b6d26e": {
+   "since": "6.0.0",
+   "changes": []
+  },
+  "id-1ddd20f6b380485796d28eb609019d57": {
+   "since": "6.0.0",
+   "changes": []
+  },
+  "id-24bf47ca5e524b6fb3f3462da492ef97": {
+   "since": "6.0.0",
+   "changes": [
+    "v6.1.0: definition changed"
+   ]
+  },
+  "id-260cb538b16745fe8b48d5c62225e8ff": {
+   "since": "6.0.0",
+   "changes": []
+  },
+  "id-34ba16fe60b34e80b32088c192023ca3": {
+   "since": "6.0.0",
+   "changes": [
+    "v6.1.0: definition changed"
+   ]
+  },
+  "id-3e9ea5551d074d52ae297e3e535c440e": {
+   "since": "6.0.0",
+   "changes": []
+  },
+  "id-43d257e0e36d4471ab4fd2d8acc47434": {
+   "since": "6.0.0",
+   "changes": []
+  },
+  "id-45ef8b1384f14ab2bde2dc8d608af566": {
+   "since": "6.0.0",
+   "changes": [
+    "v6.1.0: definition changed"
+   ]
+  },
+  "id-4795dd73732442d8b368cdbeada5af68": {
+   "since": "6.0.0",
+   "changes": [
+    "v6.1.0: definition changed"
+   ]
+  },
+  "id-493f8aa96b5347ce884e04bef6313057": {
+   "since": "6.1.0",
+   "changes": []
+  },
+  "id-4eb698298bcb42b98b8ce5f3f572c2aa": {
+   "since": "6.0.0",
+   "changes": [
+    "v6.1.0: definition changed"
+   ]
+  },
+  "id-4f1918bb7bd34131960a4968c5d73bf9": {
+   "since": "6.0.0",
+   "changes": []
+  },
+  "id-521ebc1717934898848ddc1c747c86e9": {
+   "since": "6.0.0",
+   "changes": [
+    "v6.1.0: definition changed",
+    "v7.0.0: definition changed"
+   ]
+  },
+  "id-531b1863391446f69bf4230bcda6e4ec": {
+   "since": "6.0.0",
+   "changes": []
+  },
+  "id-54856c536d5d47b1b3d94f61e8ada131": {
+   "since": "6.0.0",
+   "changes": [
+    "v6.1.0: definition changed"
+   ]
+  },
+  "id-570571cbe0ad4458944e833d8d5ca5fb": {
+   "since": "6.0.0",
+   "changes": [
+    "v6.1.0: definition changed"
+   ]
+  },
+  "id-63a3f570273f49cb8b979ba0e0bff262": {
+   "since": "6.0.0",
+   "changes": []
+  },
+  "id-73f1b778eaa843aaaa39b439f9b266a9": {
+   "since": "6.0.0",
+   "changes": [
+    "v6.1.0: definition changed",
+    "v7.0.0: definition changed"
+   ]
+  },
+  "id-77caac0b6671424fa3dbb0750c8507a4": {
+   "since": "6.0.0",
+   "changes": []
+  },
+  "id-77f5621fcfa0414bb7b63b81cb93eb0e": {
+   "since": "6.0.0",
+   "changes": []
+  },
+  "id-818a6d8f3b3d47d68f2f6813c64c4661": {
+   "since": "6.0.0",
+   "changes": [
+    "v6.1.0: definition changed"
+   ]
+  },
+  "id-831cf12982c949ba8ad4a778b2c2e011": {
+   "since": "6.0.0",
+   "changes": []
+  },
+  "id-89ca47070fae4502a5e51e77dd17aa80": {
+   "since": "6.0.0",
+   "changes": [
+    "v6.1.0: definition changed",
+    "v7.0.0: definition changed"
+   ]
+  },
+  "id-900517d1bcfe4359b932b9861263d552": {
+   "since": "6.0.0",
+   "changes": [
+    "v6.1.0: definition changed"
+   ]
+  },
+  "id-97a004c6cebe4956a9f698fc03e9f778": {
+   "since": "6.0.0",
+   "changes": [
+    "v6.1.0: definition changed"
+   ]
+  },
+  "id-a376d399b91040b2b38a878bab1407c8": {
+   "since": "6.0.0",
+   "changes": []
+  },
+  "id-a8c2377df1ed45b38bd3c3f0d3a7c869": {
+   "since": "6.1.0",
+   "changes": []
+  },
+  "id-ac06c342c05642f6bd6126435047a91d": {
+   "since": "6.0.0",
+   "changes": [
+    "v6.1.0: definition changed"
+   ]
+  },
+  "id-af917d92ec524bc187ccfdb45cbabb7b": {
+   "since": "6.0.0",
+   "changes": []
+  },
+  "id-b34c11b8195c453b9d29414a392fee9b": {
+   "since": "6.0.0",
+   "changes": []
+  },
+  "id-b4796fde5f0e456695981b62420f9d14": {
+   "since": "6.0.0",
+   "changes": []
+  },
+  "id-cf75b40e970d4175894d107afedd5922": {
+   "since": "6.0.0",
+   "changes": []
+  },
+  "id-d3ccf20d3cf74a059663e981cff7dd86": {
+   "since": "6.0.0",
+   "changes": [
+    "v6.1.0: definition changed"
+   ]
+  },
+  "id-d621f7eb518a48f5950d535ca93bd80e": {
+   "since": "6.0.0",
+   "changes": [
+    "v6.1.0: definition changed"
+   ]
+  },
+  "id-ddd696f5c5e74bb9965345ec5e88dd17": {
+   "since": "6.0.0",
+   "changes": [
+    "v6.1.0: definition changed"
+   ]
+  },
+  "id-defd24cd1c944a7ca9d5fdc7de16ae3d": {
+   "since": "6.0.0",
+   "changes": []
+  },
+  "id-e5eb63d0dcd04046baecf6e7f8c197e6": {
+   "since": "6.1.0",
+   "changes": []
+  },
+  "id-ee2ae66d0b124ed38ce53dbfd42f3cda": {
+   "since": "6.0.0",
+   "changes": [
+    "v6.1.0: definition changed"
+   ]
+  },
+  "id-f044895bbad64de082f6eb03135b26f8": {
+   "since": "6.0.0",
+   "changes": []
+  },
+  "id-f55d8be30d24435d80909b34e6ae80bf": {
+   "since": "6.0.0",
+   "changes": []
+  },
+  "id-f6b70d5d94de4588a73d8d454256ce24": {
+   "since": "6.0.0",
+   "changes": [
+    "v6.1.0: definition changed"
+   ]
+  },
+  "id-f7e033a901a54aa08df2be8a7e99c0ac": {
+   "since": "6.0.0",
+   "changes": []
+  },
+  "id-130510dfef80437b832f5e752ea1e670": {
+   "since": "6.0.0",
+   "changes": [
+    "v6.1.0: definition changed"
+   ]
+  },
+  "id-18fee26959c9496cabccf77e54e4f4b5": {
+   "since": "6.0.0",
+   "changes": []
+  },
+  "id-21a639478f07492ab9294b431728f5d1": {
+   "since": "7.0.0",
+   "changes": []
+  },
+  "id-292b2d0bf11149b3a285c2015d0d4849": {
+   "since": "6.0.0",
+   "changes": []
+  },
+  "id-2b1cf667191e405ca56a950d04c6e0a4": {
+   "since": "6.0.0",
+   "changes": [
+    "v6.1.0: definition changed"
+   ]
+  },
+  "id-2da53d981b644141a70b24968c23bbd3": {
+   "since": "6.0.0",
+   "changes": [
+    "v6.1.0: definition changed"
+   ]
+  },
+  "id-31d402b4e57d4871aa5c0ec1caa28ca3": {
+   "since": "6.0.0",
+   "changes": [
+    "v6.1.0: definition changed"
+   ]
+  },
+  "id-3695cbf579bb426bbfde533df062d9ec": {
+   "since": "6.0.0",
+   "changes": [
+    "v6.1.0: definition changed"
+   ]
+  },
+  "id-39208caf97914de39182dbefdbc53894": {
+   "since": "6.0.0",
+   "changes": [
+    "v6.0.1: definition changed"
+   ]
+  },
+  "id-3c876bb54e2a45ab93acf657377eed15": {
+   "since": "6.0.0",
+   "changes": [
+    "v6.1.0: definition changed"
+   ]
+  },
+  "id-3db1b4f829e74f3bba688d78780c815c": {
+   "since": "6.0.0",
+   "changes": [
+    "v6.1.0: definition changed"
+   ]
+  },
+  "id-434fd0bf39a84ff3b86a7910a4c820b9": {
+   "since": "6.0.0",
+   "changes": []
+  },
+  "id-4e0ab941648b4858895d56fb8b3c024a": {
+   "since": "6.0.0",
+   "changes": [
+    "v6.1.0: definition changed"
+   ]
+  },
+  "id-5045226442764b2aaf6136057ccc3fc7": {
+   "since": "6.0.0",
+   "changes": [
+    "v6.1.0: definition changed"
+   ]
+  },
+  "id-6f0a25641a6241b281f4977cdeb053e6": {
+   "since": "6.0.0",
+   "changes": [
+    "v6.1.0: definition changed"
+   ]
+  },
+  "id-8020cf6606f9411abd318068b0334e94": {
+   "since": "6.0.0",
+   "changes": [
+    "v6.1.0: definition changed",
+    "v7.0.0: renamed from NQads",
+    "v7.0.0: definition changed"
+   ]
+  },
+  "id-839ac5c3cc8c4db8a3b108a66be2eac9": {
+   "since": "6.0.0",
+   "changes": [
+    "v6.1.0: definition changed"
+   ]
+  },
+  "id-a17113150d3c4dd0abe19c5a28acb69d": {
+   "since": "6.0.0",
+   "changes": [
+    "v6.1.0: definition changed"
+   ]
+  },
+  "id-aad2bccb34fd49eabda5421ce7c207e8": {
+   "since": "6.0.0",
+   "changes": []
+  },
+  "id-b7b5faeb52d14562be1f8eea0a2b0de4": {
+   "since": "6.0.0",
+   "changes": [
+    "v6.1.0: definition changed",
+    "v7.0.0: definition changed"
+   ]
+  },
+  "id-c749a8ec439b4b9aa55788c3c520e0f2": {
+   "since": "6.0.0",
+   "changes": []
+  },
+  "id-d21664c66e2c431b9aa4913224e41080": {
+   "since": "6.0.0",
+   "changes": []
+  },
+  "id-d7e8c2e0dfc94cd9be474a00ca4c11dc": {
+   "since": "6.0.0",
+   "changes": [
+    "v6.1.0: definition changed"
+   ]
+  },
+  "id-e90aa17456494b6e9caffba7dba84e69": {
+   "since": "6.0.0",
+   "changes": []
+  },
+  "id-ed16e7be53f3442b8f640905d6ff56f0": {
+   "since": "6.0.0",
+   "changes": [
+    "v6.1.0: definition changed"
+   ]
+  },
+  "id-f6345db8d4ad49ff90a08d36ded267c6": {
+   "since": "6.0.0",
+   "changes": [
+    "v6.1.0: definition changed"
+   ]
+  },
+  "id-04ab7c93177446a2956bafbbe915a616": {
+   "since": "6.0.0",
+   "changes": []
+  },
+  "id-06948025695649e0b196c227ef468f8a": {
+   "since": "6.0.0",
+   "changes": []
+  },
+  "id-08899007401e4053a91387b9d52beaaf": {
+   "since": "6.0.0",
+   "changes": []
+  },
+  "id-0cef956dfbb14678993b9823e0229599": {
+   "since": "6.0.0",
+   "changes": [
+    "v6.0.1: definition changed"
+   ]
+  },
+  "id-1340f87c600e44c0821275d8f1367822": {
+   "since": "6.0.0",
+   "changes": []
+  },
+  "id-14346e1706d947639acf0a84fea04287": {
+   "since": "6.0.0",
+   "changes": []
+  },
+  "id-17ff5a56b5b54eb588e39102532b0f94": {
+   "since": "7.0.0",
+   "changes": []
+  },
+  "id-1a8274dac115441d9d2a771e82b6b340": {
+   "since": "6.0.0",
+   "changes": []
+  },
+  "id-1ac30d14d99c471ebf55f03d45726625": {
+   "since": "6.0.0",
+   "changes": []
+  },
+  "id-1e047893b4494f59a054665caf4f7510": {
+   "since": "6.0.0",
+   "changes": []
+  },
+  "id-4fff9ec3157c47458ee343bc12cf1ed6": {
+   "since": "6.1.0",
+   "changes": []
+  },
+  "id-55f286af3d1c42d1899bf20d341c616d": {
+   "since": "6.0.0",
+   "changes": []
+  },
+  "id-5c929001ec0349b897e1b1a92ad2dbe4": {
+   "since": "6.0.0",
+   "changes": []
+  },
+  "id-6a58fff9c29d43b6b5d57229a8c80c6d": {
+   "since": "6.0.0",
+   "changes": []
+  },
+  "id-72f9f8c2918b400fbd461a09cc914fac": {
+   "since": "6.0.0",
+   "changes": []
+  },
+  "id-773bbc8bb206459fb2f61c465c561ae9": {
+   "since": "6.0.0",
+   "changes": []
+  },
+  "id-84cefe3c6e3449a1b8d3601afbf724ef": {
+   "since": "7.0.0",
+   "changes": []
+  },
+  "id-8d64a7722d84459a9fe0e092f6aa9417": {
+   "since": "6.0.0",
+   "changes": []
+  },
+  "id-8fa937a4994a4bed84771eea41178a9a": {
+   "since": "6.0.0",
+   "changes": []
+  },
+  "id-9bf560ada5d842b582e6969e89208a07": {
+   "since": "6.0.0",
+   "changes": []
+  },
+  "id-9ec9269b4a1d4476861dce7887efeab9": {
+   "since": "6.0.0",
+   "changes": []
+  },
+  "id-a371a965089849de91f76fa4a174b10f": {
+   "since": "7.0.0",
+   "changes": []
+  },
+  "id-a8337d638c52444a98f19d6a67b813ae": {
+   "since": "7.0.0",
+   "changes": []
+  },
+  "id-af0100d1814847d18c8ca687a3b5414d": {
+   "since": "6.0.0",
+   "changes": []
+  },
+  "id-bd1972fc3be74e5291c85252764b3600": {
+   "since": "6.0.0",
+   "changes": []
+  },
+  "id-c08c56fe19ad40d2b3dbbf3e87bc7951": {
+   "since": "7.0.0",
+   "changes": []
+  },
+  "id-c300da087c624ee2b573bca6289aa62f": {
+   "since": "6.0.0",
+   "changes": []
+  },
+  "id-c81ac504a370481182953c3cb59ce4c8": {
+   "since": "7.0.0",
+   "changes": []
+  },
+  "id-cd95297a0a8040be990a993dcf397d16": {
+   "since": "6.0.0",
+   "changes": []
+  },
+  "id-d0092b2844ab4209a190c58c7edc366f": {
+   "since": "6.0.0",
+   "changes": []
+  },
+  "id-da4f5de90efd493fba26ea896bcb3f57": {
+   "since": "6.0.0",
+   "changes": []
+  },
+  "id-dc08ce19bb2f43b7af8ceec8b5140753": {
+   "since": "6.0.0",
+   "changes": []
+  },
+  "id-dce436fbd19042f89ee819715d74ac3c": {
+   "since": "6.0.0",
+   "changes": []
+  },
+  "id-eb0109114cc6406b8f7ca6be9f736baf": {
+   "since": "6.0.0",
+   "changes": []
+  },
+  "id-edd319b3a8694b08ba4fee152ed5021c": {
+   "since": "6.0.0",
+   "changes": []
+  },
+  "id-ef8744b1a48e456eab2210a9d24da307": {
+   "since": "7.0.0",
+   "changes": []
+  },
+  "id-f01f07656e764f84b69487afbe87ec5b": {
+   "since": "6.0.0",
+   "changes": []
+  },
+  "id-fbfbe375317e40beb245e37eaf074602": {
+   "since": "6.0.0",
+   "changes": []
+  },
+  "id-0289bd07a79143a0928dfdc1453757b8": {
+   "since": "6.0.0",
+   "changes": []
+  },
+  "id-1c6680aa83b84ca89c51893a040e1a8c": {
+   "since": "6.0.0",
+   "changes": []
+  },
+  "id-3606aa3b7eee421cbd67d1c6964ea39b": {
+   "since": "6.0.0",
+   "changes": []
+  },
+  "id-50a3683cea7f4ae8b5cc564cae188405": {
+   "since": "6.0.0",
+   "changes": []
+  },
+  "id-5b0d7110667c4b4d87eda142da4ea914": {
+   "since": "6.0.0",
+   "changes": []
+  },
+  "id-5fe8ebea4675445087aa89f76bd0985d": {
+   "since": "6.0.0",
+   "changes": []
+  },
+  "id-6da43d6eefaa48e48950b6ef591347af": {
+   "since": "6.0.0",
+   "changes": []
+  },
+  "id-8af4a97318df4fe591a63ea941235d26": {
+   "since": "6.0.0",
+   "changes": []
+  },
+  "id-97401a0dbea54b1e913a81e5f8ff4cb1": {
+   "since": "6.0.0",
+   "changes": []
+  },
+  "id-ab1ba1cc6074450cab12b31dc2cca7ad": {
+   "since": "6.0.0",
+   "changes": []
+  },
+  "id-b9a67e7ea7fe480388b6c2b2c482f3b8": {
+   "since": "6.0.0",
+   "changes": []
+  },
+  "id-d5092e21fe7a4950bbe07bb406ee6c78": {
+   "since": "6.0.0",
+   "changes": []
+  },
+  "id-edef61e5442a477e8a73f654c3af8939": {
+   "since": "6.0.0",
+   "changes": []
+  },
+  "id-f3c7429ea322483a85a22f56a7a66178": {
+   "since": "6.0.0",
+   "changes": []
+  },
+  "id-f504f6a700dc4cb9aadec8369b0326a8": {
+   "since": "6.0.0",
+   "changes": []
+  },
+  "id-f97b8768b1df46859d917f6a644336b9": {
+   "since": "6.0.0",
+   "changes": []
+  },
+  "id-01f47c40c8e540b4a9bd2fb82affa4e2": {
+   "since": "6.0.0",
+   "changes": [
+    "v7.0.0: renamed from Authorisation"
+   ]
+  },
+  "id-028761f5e53a4c79aad3deeb397ee8ab": {
+   "since": "6.0.0",
+   "changes": []
+  },
+  "id-087739e013f248d7a8c2feaee196f207": {
+   "since": "6.0.0",
+   "changes": []
+  },
+  "id-0a7b77cc35e840fabf206e128da71a17": {
+   "since": "6.0.0",
+   "changes": [
+    "v6.1.0: definition changed"
+   ]
+  },
+  "id-0ce343caab194805a0dcbaa1e190da85": {
+   "since": "6.0.0",
+   "changes": [
+    "v6.1.0: definition changed"
+   ]
+  },
+  "id-1049119dd663496aa009637c089daf41": {
+   "since": "7.0.0",
+   "changes": []
+  },
+  "id-11ce68c0d5b44befb46ec4c0780d8dd4": {
+   "since": "6.0.0",
+   "changes": []
+  },
+  "id-1354853cd0c5454cb1f101eadc0beec8": {
+   "since": "6.0.0",
+   "changes": [
+    "v6.1.0: definition changed",
+    "v7.0.0: definition changed"
+   ]
+  },
+  "id-16a531fedf0a416e9c3a3f791e9599b7": {
+   "since": "6.0.0",
+   "changes": [
+    "v6.1.0: definition changed",
+    "v7.0.0: definition changed"
+   ]
+  },
+  "id-16ba8b9f19f84352bf0dd35068728937": {
+   "since": "6.1.0",
+   "changes": []
+  },
+  "id-187651215397465c9ad08b7fa93d9e8d": {
+   "since": "7.0.0",
+   "changes": []
+  },
+  "id-1e1280607c114f0f8be58e74abce0047": {
+   "since": "6.0.0",
+   "changes": [
+    "v6.1.0: definition changed",
+    "v7.0.0: definition changed"
+   ]
+  },
+  "id-1e8dfb0a661c4d8ca109b01e75e9a765": {
+   "since": "6.0.0",
+   "changes": [
+    "v6.1.0: definition changed",
+    "v7.0.0: definition changed"
+   ]
+  },
+  "id-2182709c4ecc47f6aef2756164017aba": {
+   "since": "6.0.0",
+   "changes": [
+    "v6.1.0: definition changed",
+    "v7.0.0: definition changed"
+   ]
+  },
+  "id-223976a3f978457995723081c1dc99d4": {
+   "since": "6.0.1",
+   "changes": [
+    "v6.1.0: definition changed",
+    "v7.0.0: definition changed"
+   ]
+  },
+  "id-22de4e3cee404b4dbe1a1c631e88b401": {
+   "since": "6.0.0",
+   "changes": [
+    "v6.0.1: renamed from Artificial Intelligence Engine",
+    "v6.0.1: definition changed"
+   ]
+  },
+  "id-23c847cc50c0413ca4cd44aaa85c6bd1": {
+   "since": "6.0.0",
+   "changes": [
+    "v6.1.0: definition changed",
+    "v7.0.0: definition changed"
+   ]
+  },
+  "id-2610dd980d42471f8b962cafda6c2448": {
+   "since": "6.0.0",
+   "changes": []
+  },
+  "id-2742d28250fd410bbd4634cb8af4e854": {
+   "since": "6.0.0",
+   "changes": []
+  },
+  "id-27672a5e648a48a7a27bed2cbe08e432": {
+   "since": "6.0.0",
+   "changes": [
+    "v6.1.0: definition changed"
+   ]
+  },
+  "id-27bfc832ae70470d923cfaff572373c2": {
+   "since": "6.0.0",
+   "changes": [
+    "v6.1.0: definition changed",
+    "v7.0.0: definition changed"
+   ]
+  },
+  "id-2a48dde7533f428cb1b7fee2334fa297": {
+   "since": "6.0.0",
+   "changes": [
+    "v6.1.0: definition changed"
+   ]
+  },
+  "id-310e6940b6164f28a6c9637fc2393e01": {
+   "since": "6.0.0",
+   "changes": []
+  },
+  "id-31eb0b474a684aa79efcfd4f74ba6313": {
+   "since": "6.0.0",
+   "changes": [
+    "v6.1.0: definition changed",
+    "v7.0.0: definition changed"
+   ]
+  },
+  "id-328255dd1b8c44a29620666f38e8f019": {
+   "since": "6.0.0",
+   "changes": [
+    "v6.0.1: definition changed"
+   ]
+  },
+  "id-32b2b5db5fea4d96999e2fef96503304": {
+   "since": "6.0.0",
+   "changes": []
+  },
+  "id-33fdd46d576545c9907c2e80062b49c2": {
+   "since": "6.0.0",
+   "changes": []
+  },
+  "id-36ab528098ff44c598e7729ec9114eb7": {
+   "since": "6.0.0",
+   "changes": []
+  },
+  "id-3793a82f2d2b4f4d902c7b5ae3a7bc43": {
+   "since": "7.0.0",
+   "changes": []
+  },
+  "id-39dc68978a1c4d098bf1ae0259c750b9": {
+   "since": "6.0.0",
+   "changes": []
+  },
+  "id-3a7c475d1b044d488d81aa45eabeac8c": {
+   "since": "6.0.0",
+   "changes": []
+  },
+  "id-3accedf150bd4ab5ac4997630689e7e3": {
+   "since": "6.0.0",
+   "changes": []
+  },
+  "id-3b64239e866c46529b282bd13a862c08": {
+   "since": "6.1.0",
+   "changes": []
+  },
+  "id-3ba8b6ef64b245e18397fd7b6952be11": {
+   "since": "6.0.0",
+   "changes": []
+  },
+  "id-3c3aabe21ba5474b9b2fcf2752d3ade4": {
+   "since": "6.0.0",
+   "changes": [
+    "v6.1.0: definition changed"
+   ]
+  },
+  "id-3cb286b5181f4858aeb48acde5be80a6": {
+   "since": "6.0.0",
+   "changes": []
+  },
+  "id-3dac25a1213f4d7ea0dd74e251db25f2": {
+   "since": "6.0.0",
+   "changes": []
+  },
+  "id-4013895fe2b34118ad7b7454cc82dc28": {
+   "since": "6.0.0",
+   "changes": []
+  },
+  "id-4194232618944e12a44c4b5e09f67868": {
+   "since": "7.0.0",
+   "changes": []
+  },
+  "id-45f5fca068b545b68a9707d0e0788330": {
+   "since": "7.0.0",
+   "changes": []
+  },
+  "id-47b46fb8332f4bb784e9de1402a10a8d": {
+   "since": "6.0.0",
+   "changes": []
+  },
+  "id-485f21d84b4746e38ff2c7d8d223536b": {
+   "since": "6.0.0",
+   "changes": [
+    "v6.1.0: definition changed",
+    "v7.0.0: definition changed"
+   ]
+  },
+  "id-4bca43e833344424a80aa7798c07384d": {
+   "since": "7.0.0",
+   "changes": []
+  },
+  "id-4cb83b99b8ce4e56b5093677f83645a6": {
+   "since": "6.0.0",
+   "changes": []
+  },
+  "id-4dcce286e7da49e494aae91d1daff938": {
+   "since": "6.0.0",
+   "changes": []
+  },
+  "id-5066af9c07514b45867011d834856a35": {
+   "since": "6.0.0",
+   "changes": [
+    "v6.1.0: definition changed"
+   ]
+  },
+  "id-529d4744f2b24e05986b37158e2e2d7a": {
+   "since": "6.0.0",
+   "changes": [
+    "v6.1.0: definition changed"
+   ]
+  },
+  "id-53a79aeb97e94a81be4974a696ea5dc8": {
+   "since": "7.0.0",
+   "changes": []
+  },
+  "id-55a5c9eb678c478a88e38c5594cd4e13": {
+   "since": "7.0.0",
+   "changes": []
+  },
+  "id-55a94fda3d494ccfaa5d599a6a27f63e": {
+   "since": "6.0.0",
+   "changes": []
+  },
+  "id-55eab4850917472abec2dd936c865ec9": {
+   "since": "6.0.0",
+   "changes": []
+  },
+  "id-560cd787b883400886bacc775e48ab52": {
+   "since": "7.0.0",
+   "changes": []
+  },
+  "id-5723d4022a34477cb2dab106a9505031": {
+   "since": "6.0.0",
+   "changes": [
+    "v6.1.0: definition changed"
+   ]
+  },
+  "id-573fb878be7b4dfbb893041c498901c9": {
+   "since": "6.0.0",
+   "changes": []
+  },
+  "id-5b6cf4fb9de7415c9c4592d86ead2805": {
+   "since": "6.1.0",
+   "changes": []
+  },
+  "id-60b6aeb88a1a4b8b99053ac694257be0": {
+   "since": "6.0.0",
+   "changes": []
+  },
+  "id-615c9fbd5f4446f8bdbda4d8c5351706": {
+   "since": "7.0.0",
+   "changes": []
+  },
+  "id-616be6380adc401a8a712f1d255c5838": {
+   "since": "6.0.0",
+   "changes": []
+  },
+  "id-61f9a0571ca147ed806b53e94d30ddf1": {
+   "since": "6.0.0",
+   "changes": []
+  },
+  "id-643828f92a7b4f2d96f197661319d04c": {
+   "since": "6.0.0",
+   "changes": []
+  },
+  "id-64b94ccb45554760ab2dbd88b7bae137": {
+   "since": "6.0.0",
+   "changes": []
+  },
+  "id-66e701de302b4d218ff3a0ccdf3106ce": {
+   "since": "6.0.0",
+   "changes": [
+    "v6.1.0: definition changed",
+    "v7.0.0: definition changed"
+   ]
+  },
+  "id-67a0c1e83a974b3c95c8b9b6dee3796d": {
+   "since": "7.0.0",
+   "changes": []
+  },
+  "id-6a6e721346ea4382afef893ee9e51122": {
+   "since": "6.0.0",
+   "changes": []
+  },
+  "id-6ddc5e7204dc41248e20fce155e0aa11": {
+   "since": "6.0.0",
+   "changes": []
+  },
+  "id-6f0465ba77114da0a7258f252b112fa7": {
+   "since": "7.0.0",
+   "changes": []
+  },
+  "id-6f29f9cf148e4f69aa21ff9c88d1ae6d": {
+   "since": "6.0.0",
+   "changes": []
+  },
+  "id-70d5c3d752474593b4df7ea84344a09b": {
+   "since": "6.0.0",
+   "changes": [
+    "v6.1.0: definition changed",
+    "v7.0.0: definition changed"
+   ]
+  },
+  "id-71cc3a9d6bde4f7a99274ee78afd955e": {
+   "since": "6.1.0",
+   "changes": []
+  },
+  "id-722db2a99a884a0d8ae89f010abdafdb": {
+   "since": "6.0.0",
+   "changes": []
+  },
+  "id-729400b830ed4d7292df97decbd144a8": {
+   "since": "6.0.0",
+   "changes": []
+  },
+  "id-72c0b3190e1347a5a43aec34064b5c46": {
+   "since": "6.0.0",
+   "changes": [
+    "v6.0.1: definition changed"
+   ]
+  },
+  "id-74220658e3a64b819a770baa4df22f4e": {
+   "since": "6.0.0",
+   "changes": [
+    "v6.0.1: definition changed"
+   ]
+  },
+  "id-7594cb341d66490c9f8c138121951d6d": {
+   "since": "6.0.0",
+   "changes": []
+  },
+  "id-77ad5ce9b5e04954ac027557dd679574": {
+   "since": "6.1.0",
+   "changes": [
+    "v7.0.0: definition changed"
+   ]
+  },
+  "id-7ced12a444794720a347a2b40dd8d45b": {
+   "since": "6.0.0",
+   "changes": [
+    "v6.1.0: definition changed"
+   ]
+  },
+  "id-7e80cbf35e24425abe91f1608888443d": {
+   "since": "6.1.0",
+   "changes": []
+  },
+  "id-7e98fd68d7b14cd29bea615079c9e32c": {
+   "since": "7.0.0",
+   "changes": []
+  },
+  "id-7fabb5bcc0404882b3bbc36f36329c10": {
+   "since": "6.0.0",
+   "changes": []
+  },
+  "id-807989c9afec4c83bbcad8f8c7c34fb3": {
+   "since": "6.0.0",
+   "changes": []
+  },
+  "id-80e06596453f4664800ceffecc507e59": {
+   "since": "6.0.0",
+   "changes": [
+    "v6.1.0: definition changed",
+    "v7.0.0: definition changed"
+   ]
+  },
+  "id-81cac965568f4d2ababf86aae31cc754": {
+   "since": "6.0.0",
+   "changes": [
+    "v6.1.0: definition changed",
+    "v7.0.0: definition changed"
+   ]
+  },
+  "id-85e0d29b27ce42e4b57628b25af811c1": {
+   "since": "6.0.0",
+   "changes": []
+  },
+  "id-8630095ceadc45c7b7cc662197c95158": {
+   "since": "6.0.0",
+   "changes": []
+  },
+  "id-873d5c007b2f48d7a7648f51e3734de4": {
+   "since": "6.0.0",
+   "changes": []
+  },
+  "id-87d4d4ae0d664004b5b41c7b2f51e0c3": {
+   "since": "6.0.0",
+   "changes": []
+  },
+  "id-8a9e83419fed45c4898f42302c9bd13c": {
+   "since": "6.0.0",
+   "changes": []
+  },
+  "id-8c2a510adf66450a963c4556cbc7425b": {
+   "since": "7.0.0",
+   "changes": []
+  },
+  "id-8cba1e337fee4b9cac19f9137558bab1": {
+   "since": "6.0.0",
+   "changes": []
+  },
+  "id-8dd0e86023f44c09b37b403e52c243b7": {
+   "since": "6.0.0",
+   "changes": [
+    "v6.1.0: definition changed"
+   ]
+  },
+  "id-8ed12676e8e840ba905057efd7d22a3f": {
+   "since": "6.0.0",
+   "changes": [
+    "v6.1.0: definition changed"
+   ]
+  },
+  "id-91f85fcede8642bc90b62a5d416b8954": {
+   "since": "6.0.0",
+   "changes": []
+  },
+  "id-93514d2c4e3b459b99e65920bd891a6d": {
+   "since": "7.0.0",
+   "changes": []
+  },
+  "id-93599cf994fa454bb4b82eafd5f9f08d": {
+   "since": "6.0.0",
+   "changes": []
+  },
+  "id-93ba5a8715fb44edab4280ad1db903ff": {
+   "since": "6.0.0",
+   "changes": []
+  },
+  "id-9727881fe7e940d18c853b09f60957cf": {
+   "since": "6.0.0",
+   "changes": []
+  },
+  "id-98eb00f81bc44889b2ee33cd685706d1": {
+   "since": "7.0.0",
+   "changes": []
+  },
+  "id-9a1c946200fe4439899648a1985c7cdf": {
+   "since": "6.0.0",
+   "changes": [
+    "v6.1.0: definition changed",
+    "v7.0.0: definition changed"
+   ]
+  },
+  "id-9a37ca36fcbd4ace91f2aa7574bd0623": {
+   "since": "6.0.0",
+   "changes": []
+  },
+  "id-9b44a0a3739f486eb8b9641b71223118": {
+   "since": "6.0.0",
+   "changes": [
+    "v6.1.0: definition changed"
+   ]
+  },
+  "id-9b5f006033224b8c8656005c34b2ae4f": {
+   "since": "6.0.0",
+   "changes": [
+    "v6.1.0: definition changed"
+   ]
+  },
+  "id-9be800a4b2c047f48b3e7d06866234a9": {
+   "since": "6.0.0",
+   "changes": []
+  },
+  "id-9db57371f11a4c1689c82e732ecc8e85": {
+   "since": "6.0.0",
+   "changes": [
+    "v6.1.0: definition changed",
+    "v7.0.0: definition changed"
+   ]
+  },
+  "id-9e0d502df1274683b327d98b295543dc": {
+   "since": "6.0.0",
+   "changes": []
+  },
+  "id-9f920ef955bc4dcf85a7d500cdbc4607": {
+   "since": "6.0.0",
+   "changes": []
+  },
+  "id-9fe5eda257574eb7b9f16880bb622ccf": {
+   "since": "6.0.0",
+   "changes": [
+    "v6.1.0: definition changed",
+    "v7.0.0: definition changed"
+   ]
+  },
+  "id-a17c33eaea4e40198bd0c1cbadd9b29d": {
+   "since": "6.0.0",
+   "changes": []
+  },
+  "id-a23c0e3accb34d8eaaacbbd792f8f21e": {
+   "since": "6.0.0",
+   "changes": [
+    "v6.1.0: definition changed"
+   ]
+  },
+  "id-a4be387767d543d8811520b6c7977a5c": {
+   "since": "6.0.0",
+   "changes": []
+  },
+  "id-a5842827fb2c4631904614ad330e6d50": {
+   "since": "6.0.0",
+   "changes": [
+    "v6.1.0: definition changed",
+    "v7.0.0: definition changed"
+   ]
+  },
+  "id-a67894e529ad440b8ea33c6d636d9402": {
+   "since": "6.0.0",
+   "changes": []
+  },
+  "id-a679c058b63144959af8966c20733f67": {
+   "since": "6.0.0",
+   "changes": [
+    "v6.1.0: definition changed",
+    "v7.0.0: definition changed"
+   ]
+  },
+  "id-a79120ffdef94ff9965abfedfa42757e": {
+   "since": "6.0.0",
+   "changes": []
+  },
+  "id-a7d59a68b7014041a97046720bf10436": {
+   "since": "6.0.0",
+   "changes": []
+  },
+  "id-af20868fc8a24e26bf3e54d49ff3cb7a": {
+   "since": "7.0.0",
+   "changes": []
+  },
+  "id-af4d17309215463da49cd2cc40ced4af": {
+   "since": "6.0.0",
+   "changes": []
+  },
+  "id-afb0ffbe9ebe4dbfbf6d327fe15c7b7f": {
+   "since": "6.0.0",
+   "changes": []
+  },
+  "id-afb5c7a3633645a1899c5f0bca78f1d0": {
+   "since": "6.0.0",
+   "changes": [
+    "v6.0.1: definition changed"
+   ]
+  },
+  "id-b06179ce048744979c81b4df2afaa187": {
+   "since": "6.0.0",
+   "changes": []
+  },
+  "id-b0bd743f61bf4d74a273d3f67bf3003b": {
+   "since": "7.0.0",
+   "changes": []
+  },
+  "id-b87de36a0fe74ed685ef2ffbe63e770d": {
+   "since": "6.0.0",
+   "changes": [
+    "v6.1.0: definition changed"
+   ]
+  },
+  "id-bac4e0a301114f01a47d2744ac063b35": {
+   "since": "6.1.0",
+   "changes": []
+  },
+  "id-bb0bc1207c72434681c1096cebf7c838": {
+   "since": "6.0.0",
+   "changes": []
+  },
+  "id-bb63a2c26e264ea0a8ea0e689a6ae9c4": {
+   "since": "6.1.0",
+   "changes": []
+  },
+  "id-bc3cf69568024610aee3b48e985956c9": {
+   "since": "7.0.0",
+   "changes": []
+  },
+  "id-bf79dfec538847d893cbfbee919ce898": {
+   "since": "6.0.0",
+   "changes": [
+    "v6.0.1: definition changed"
+   ]
+  },
+  "id-bfaca0664eef441bb82b6c809e4e5ed1": {
+   "since": "6.0.0",
+   "changes": []
+  },
+  "id-c2451d7edb9c4cbfade64361cc34ef73": {
+   "since": "6.0.0",
+   "changes": []
+  },
+  "id-c3c5980a11d84be69d901b15d0903323": {
+   "since": "6.0.0",
+   "changes": [
+    "v6.0.1: definition changed"
+   ]
+  },
+  "id-c4f511135457400d85265b4d2ceacda3": {
+   "since": "6.0.0",
+   "changes": []
+  },
+  "id-c63a13113a22481183f3e33aec661456": {
+   "since": "6.0.0",
+   "changes": []
+  },
+  "id-c7bc914cc9fe4e96806a18dc6ff712d7": {
+   "since": "7.0.0",
+   "changes": []
+  },
+  "id-c858a296c0d4413c8f4499cfaa67044c": {
+   "since": "6.0.0",
+   "changes": []
+  },
+  "id-cdfca818f5194b939a5fab01bb922762": {
+   "since": "6.0.0",
+   "changes": [
+    "v6.0.1: definition changed"
+   ]
+  },
+  "id-d054fb78c5224b7f94658768cdefe273": {
+   "since": "6.0.0",
+   "changes": []
+  },
+  "id-d1a567a17df84524ac2d8a8a1a1167fa": {
+   "since": "7.0.0",
+   "changes": []
+  },
+  "id-d21b03f6c79445979f19289d7b38ef69": {
+   "since": "6.0.0",
+   "changes": []
+  },
+  "id-d23314e941c246e08171cfb057083b43": {
+   "since": "6.0.0",
+   "changes": []
+  },
+  "id-d2f56a56955f472eaafc670eb8569217": {
+   "since": "6.0.0",
+   "changes": []
+  },
+  "id-d5f38ad4ba334459b6d5533487b7d3a0": {
+   "since": "6.0.0",
+   "changes": [
+    "v6.1.0: definition changed",
+    "v7.0.0: definition changed"
+   ]
+  },
+  "id-da84ac1927bb4d1997a012f3fbd75829": {
+   "since": "6.0.0",
+   "changes": []
+  },
+  "id-e0c6878fbb714dceb2d2fd4cd21b6277": {
+   "since": "6.0.0",
+   "changes": []
+  },
+  "id-e0fb9113808849bfa721b6958ccbabc1": {
+   "since": "6.0.0",
+   "changes": [
+    "v6.1.0: definition changed"
+   ]
+  },
+  "id-e1c102e34d3d48d19c0ddb7a49ccc7af": {
+   "since": "6.0.0",
+   "changes": [
+    "v6.1.0: definition changed"
+   ]
+  },
+  "id-e29a8b78b542436d8ffae683e23286b5": {
+   "since": "6.0.0",
+   "changes": []
+  },
+  "id-e2dbf5098f534aa1a1ec2dc5b0ea0ca7": {
+   "since": "7.0.0",
+   "changes": []
+  },
+  "id-e6e6d6cb59d24827b95a8dec7f653280": {
+   "since": "6.1.0",
+   "changes": []
+  },
+  "id-e9cd014823ca4f798533d43acca9df75": {
+   "since": "6.1.0",
+   "changes": []
+  },
+  "id-ec908c13bdfc46439b1f5e6607347acc": {
+   "since": "6.0.0",
+   "changes": []
+  },
+  "id-eed01414b4ee4c0c96f74274bdeeeb0c": {
+   "since": "6.0.0",
+   "changes": []
+  },
+  "id-f2ffb711fcee46a48488d65c6f7c7f53": {
+   "since": "6.0.0",
+   "changes": [
+    "v6.1.0: definition changed"
+   ]
+  },
+  "id-f476256ded864773891f6b36dc857b6f": {
+   "since": "6.0.0",
+   "changes": []
+  },
+  "id-f668ece175f042f7ab635978e4a063d4": {
+   "since": "6.0.0",
+   "changes": [
+    "v6.0.1: definition changed"
+   ]
+  },
+  "id-f6efbafc11864e179a63229560775558": {
+   "since": "6.0.0",
+   "changes": [
+    "v6.1.0: definition changed"
+   ]
+  },
+  "id-f8a7f51bbc8e4b7bbb57fa0040c0be30": {
+   "since": "6.0.0",
+   "changes": [
+    "v6.1.0: definition changed"
+   ]
+  },
+  "id-fb17e068d30046e787a340a3ec68c83d": {
+   "since": "6.0.0",
+   "changes": []
+  },
+  "id-fc796e3bfee44e498bc941c2829d1042": {
+   "since": "6.0.0",
+   "changes": []
+  },
+  "id-fdb063997e984c86b0ad42d4ac75c481": {
+   "since": "6.0.0",
+   "changes": []
+  },
+  "id-fdd6efa044204a2081f4bc184c8a452a": {
+   "since": "6.0.0",
+   "changes": [
+    "v6.1.0: definition changed",
+    "v7.0.0: definition changed"
+   ]
+  },
+  "id-fdf0dc9ed001449988e7809af27181bd": {
+   "since": "6.0.0",
+   "changes": []
+  },
+  "id-093d12f925bf48e39c6099ab899f18ea": {
+   "since": "6.0.0",
+   "changes": [
+    "v6.1.0: definition changed",
+    "v7.0.0: definition changed"
+   ]
+  },
+  "id-0999ee6adac8486d8cf9c75a82525b46": {
+   "since": "6.0.0",
+   "changes": []
+  },
+  "id-09f7827357f94cdaa2d8ce9edf479268": {
+   "since": "6.0.0",
+   "changes": [
+    "v6.1.0: definition changed",
+    "v7.0.0: definition changed"
+   ]
+  },
+  "id-0a0c68e5a94a465aab78b5b693e824fc": {
+   "since": "6.0.0",
+   "changes": [
+    "v6.0.1: definition changed"
+   ]
+  },
+  "id-0cab82c7850a4c5b93669b3ad009ddcb": {
+   "since": "6.0.0",
+   "changes": [
+    "v6.1.0: definition changed",
+    "v7.0.0: definition changed"
+   ]
+  },
+  "id-13ea86e936f84316bd1935708b8167ec": {
+   "since": "6.0.0",
+   "changes": []
+  },
+  "id-15e9aa9c61484f60a19595b41254a19b": {
+   "since": "6.0.0",
+   "changes": []
+  },
+  "id-18d018a67e2341deb919d14f4c30aab7": {
+   "since": "6.0.0",
+   "changes": [
+    "v6.1.0: definition changed",
+    "v7.0.0: renamed from JRC Data Catalogue",
+    "v7.0.0: definition changed"
+   ]
+  },
+  "id-19605fc8524847d2aa7634c6c48338c3": {
+   "since": "6.0.0",
+   "changes": [
+    "v6.1.0: definition changed",
+    "v7.0.0: definition changed"
+   ]
+  },
+  "id-1ab62be809b74369859152cf63368652": {
+   "since": "6.0.0",
+   "changes": []
+  },
+  "id-1c483b3db60e437da5e8c72ff86c8d42": {
+   "since": "6.0.0",
+   "changes": [
+    "v6.1.0: definition changed",
+    "v7.0.0: definition changed"
+   ]
+  },
+  "id-1ce20b0f63484f1f909bf3fe6890f094": {
+   "since": "6.1.0",
+   "changes": []
+  },
+  "id-1f0e9ffef9404e7294090d4bd5d3de88": {
+   "since": "6.0.0",
+   "changes": []
+  },
+  "id-1f2529684f7f48f8a69daa07c7c18501": {
+   "since": "6.0.0",
+   "changes": [
+    "v6.1.0: definition changed"
+   ]
+  },
+  "id-20c013e690f04328a7ae64df8d534e12": {
+   "since": "6.0.0",
+   "changes": [
+    "v6.1.0: definition changed",
+    "v7.0.0: type Representation to DataObject",
+    "v7.0.0: definition changed"
+   ]
+  },
+  "id-230d8b708f534005b1050a35d8cf5126": {
+   "since": "6.0.0",
+   "changes": [
+    "v6.1.0: definition changed",
+    "v7.0.0: definition changed"
+   ]
+  },
+  "id-23ee5e9ee8ff4057a13d2a18c19a001d": {
+   "since": "6.0.0",
+   "changes": [
+    "v6.1.0: definition changed",
+    "v7.0.0: definition changed"
+   ]
+  },
+  "id-2420bbba8f16478a92bd7142cb54dce1": {
+   "since": "6.0.0",
+   "changes": [
+    "v6.1.0: definition changed"
+   ]
+  },
+  "id-2751081c5075454caad7e805893f2928": {
+   "since": "6.0.0",
+   "changes": [
+    "v6.1.0: definition changed",
+    "v7.0.0: definition changed"
+   ]
+  },
+  "id-2f62a053e7c641a1a676d735e8453129": {
+   "since": "6.0.0",
+   "changes": [
+    "v6.1.0: definition changed",
+    "v7.0.0: definition changed"
+   ]
+  },
+  "id-309456d1f0b543e49dc18fcad6199c0c": {
+   "since": "7.0.0",
+   "changes": []
+  },
+  "id-362d22a16fbd47f7860ab11bd41cd374": {
+   "since": "7.0.0",
+   "changes": []
+  },
+  "id-367de6067d7b4247b9b9217823d363ce": {
+   "since": "7.0.0",
+   "changes": []
+  },
+  "id-392ecd79a0a540819458a43b2b2aa79d": {
+   "since": "6.0.0",
+   "changes": [
+    "v6.1.0: definition changed"
+   ]
+  },
+  "id-3d500e79beb24e148f54dcd987746cc7": {
+   "since": "6.0.0",
+   "changes": []
+  },
+  "id-40ba68507d5e4bd0ad750a740742de6a": {
+   "since": "6.0.0",
+   "changes": [
+    "v6.1.0: definition changed",
+    "v7.0.0: definition changed"
+   ]
+  },
+  "id-4312e0c930684ecebf02b97642156b55": {
+   "since": "6.0.0",
+   "changes": [
+    "v6.1.0: definition changed",
+    "v7.0.0: definition changed"
+   ]
+  },
+  "id-437feac3499a47ccac1e2c19a7de2584": {
+   "since": "6.0.0",
+   "changes": [
+    "v6.1.0: definition changed",
+    "v7.0.0: definition changed"
+   ]
+  },
+  "id-44c1f09eca4b44b5b5629b4a4a7f53a3": {
+   "since": "6.0.0",
+   "changes": [
+    "v6.0.1: definition changed"
+   ]
+  },
+  "id-47d4198e1eb54ad9b740c44253851cf3": {
+   "since": "6.0.0",
+   "changes": []
+  },
+  "id-4a4d5a99c0d242b2bb2f444ec9cd424d": {
+   "since": "6.0.0",
+   "changes": [
+    "v6.0.1: definition changed"
+   ]
+  },
+  "id-4af2439c284842e5a8ec98e766097090": {
+   "since": "6.0.0",
+   "changes": [
+    "v6.1.0: definition changed",
+    "v7.0.0: definition changed"
+   ]
+  },
+  "id-4e49b66805514665a94f940217e091d4": {
+   "since": "7.0.0",
+   "changes": []
+  },
+  "id-5315387c51114118858b31275f5bb311": {
+   "since": "6.0.0",
+   "changes": [
+    "v6.0.1: definition changed"
+   ]
+  },
+  "id-568ecdfee74849f4af00a82d83632516": {
+   "since": "6.0.0",
+   "changes": []
+  },
+  "id-5897ce63f992468b9a2801cf911b75b2": {
+   "since": "6.0.0",
+   "changes": [
+    "v6.1.0: definition changed",
+    "v7.0.0: type Representation to DataObject",
+    "v7.0.0: definition changed"
+   ]
+  },
+  "id-5c0dadf660ae494cb8d58cc975f50f76": {
+   "since": "6.0.0",
+   "changes": [
+    "v6.1.0: definition changed",
+    "v7.0.0: definition changed"
+   ]
+  },
+  "id-5d506668311b422c836dea5830d5860e": {
+   "since": "6.0.0",
+   "changes": [
+    "v6.1.0: definition changed",
+    "v7.0.0: definition changed"
+   ]
+  },
+  "id-638029d26b9943b1aa7725d855e64bbd": {
+   "since": "7.0.0",
+   "changes": []
+  },
+  "id-657d5cbdd6e0463d97bc4030772a04b7": {
+   "since": "6.0.0",
+   "changes": [
+    "v6.1.0: definition changed",
+    "v7.0.0: definition changed"
+   ]
+  },
+  "id-67f09b3e0f404ee18bda10ee6045e29c": {
+   "since": "6.0.0",
+   "changes": []
+  },
+  "id-6984879aa17f46b8b22ba57b2329337f": {
+   "since": "6.0.0",
+   "changes": [
+    "v6.1.0: definition changed",
+    "v7.0.0: definition changed"
+   ]
+  },
+  "id-69f3ed15661c42cfbdd9a4afa1d31792": {
+   "since": "6.0.0",
+   "changes": []
+  },
+  "id-6a1f58b5f7c44ec382909a5f5a2be489": {
+   "since": "6.0.0",
+   "changes": []
+  },
+  "id-76f3db5d3b9244e99aefa3851f5bb71b": {
+   "since": "6.0.0",
+   "changes": []
+  },
+  "id-7834adfecfc44ad8aa97f3c797775fbd": {
+   "since": "6.0.0",
+   "changes": [
+    "v6.1.0: definition changed",
+    "v7.0.0: definition changed"
+   ]
+  },
+  "id-7d80ae7a2f634a0fb6b50eee3453e4a3": {
+   "since": "6.0.0",
+   "changes": [
+    "v6.1.0: definition changed",
+    "v7.0.0: definition changed"
+   ]
+  },
+  "id-80419569ccc2442f9e18fce645a48de5": {
+   "since": "6.0.0",
+   "changes": [
+    "v6.1.0: definition changed",
+    "v7.0.0: definition changed"
+   ]
+  },
+  "id-85800cb72ff2454c85a19a7e755fe33d": {
+   "since": "6.0.0",
+   "changes": [
+    "v6.1.0: definition changed",
+    "v7.0.0: type Representation to DataObject",
+    "v7.0.0: definition changed"
+   ]
+  },
+  "id-85f35a4bd0404dbd9fd296ac51de486d": {
+   "since": "7.0.0",
+   "changes": []
+  },
+  "id-86fbd8fb2c734b0aa66bb366165a44b2": {
+   "since": "6.0.0",
+   "changes": []
+  },
+  "id-8953e0bce85d4831a99bd29397d1034a": {
+   "since": "6.0.0",
+   "changes": [
+    "v6.1.0: definition changed",
+    "v7.0.0: definition changed"
+   ]
+  },
+  "id-8aa6857fdb1f46ee904f934b1e2e8acd": {
+   "since": "6.0.0",
+   "changes": [
+    "v6.1.0: definition changed",
+    "v7.0.0: type Representation to DataObject",
+    "v7.0.0: definition changed"
+   ]
+  },
+  "id-8e6987df284a453e8c7943f5850fabc5": {
+   "since": "6.0.0",
+   "changes": [
+    "v6.1.0: definition changed"
+   ]
+  },
+  "id-9289f144bf4048569b37d048037ba50a": {
+   "since": "6.0.0",
+   "changes": [
+    "v6.1.0: definition changed",
+    "v7.0.0: definition changed"
+   ]
+  },
+  "id-965b23aba5024421a559a0c086f14325": {
+   "since": "6.0.0",
+   "changes": [
+    "v6.1.0: definition changed"
+   ]
+  },
+  "id-9b0aa471a9ef4376ae42b9124b084597": {
+   "since": "6.0.0",
+   "changes": []
+  },
+  "id-9cc135e9c82149e98a1eb02fdccd2b5a": {
+   "since": "6.0.0",
+   "changes": [
+    "v6.0.1: definition changed"
+   ]
+  },
+  "id-9ee85a3adebc41a1afcbb6286cb29171": {
+   "since": "6.0.0",
+   "changes": []
+  },
+  "id-9fec22e6672747689750437eaa82680e": {
+   "since": "6.0.0",
+   "changes": []
+  },
+  "id-9ff9362ea79847a9bbd1bc8032ab32c1": {
+   "since": "6.0.0",
+   "changes": [
+    "v6.0.1: definition changed"
+   ]
+  },
+  "id-a1c6e03da9874192bb69312c8e039aff": {
+   "since": "7.0.0",
+   "changes": []
+  },
+  "id-a44a9e4131244acbbbd9687c9b17dbae": {
+   "since": "6.0.0",
+   "changes": [
+    "v6.1.0: definition changed"
+   ]
+  },
+  "id-a5495fa242ab45ba9eab1d219d66d92b": {
+   "since": "6.0.0",
+   "changes": [
+    "v6.1.0: definition changed",
+    "v7.0.0: definition changed"
+   ]
+  },
+  "id-a86ce3face88461a9680e7c7129b9f90": {
+   "since": "6.0.0",
+   "changes": []
+  },
+  "id-a9386c3ab1644411a0295c66bf49223a": {
+   "since": "6.0.0",
+   "changes": [
+    "v6.1.0: definition changed",
+    "v7.0.0: type Representation to DataObject",
+    "v7.0.0: definition changed"
+   ]
+  },
+  "id-b017dfa9d8e045459dd350201feb2171": {
+   "since": "6.0.0",
+   "changes": []
+  },
+  "id-b15992c34a724ba99722129d88964849": {
+   "since": "6.0.0",
+   "changes": []
+  },
+  "id-b7c17afc52e643eeb72fb1cf92441f21": {
+   "since": "6.0.0",
+   "changes": []
+  },
+  "id-b97580fdbd764aa7901964ad10d0456d": {
+   "since": "6.0.0",
+   "changes": []
+  },
+  "id-bc3d50f4c8694eab84aef35de8928981": {
+   "since": "6.0.0",
+   "changes": []
+  },
+  "id-bd32cd7fc56943d4bd8d7972bc7c6742": {
+   "since": "6.0.0",
+   "changes": [
+    "v6.1.0: definition changed",
+    "v7.0.0: definition changed"
+   ]
+  },
+  "id-c38e586615cd45b6aa54dfd5225b3eee": {
+   "since": "6.0.0",
+   "changes": [
+    "v6.0.1: definition changed"
+   ]
+  },
+  "id-c66cd4a50ada4357b7bb23da5d4ec019": {
+   "since": "6.0.0",
+   "changes": [
+    "v6.0.1: definition changed"
+   ]
+  },
+  "id-c9e572fb41e848179df7cd96dfed2f8a": {
+   "since": "7.0.0",
+   "changes": []
+  },
+  "id-cc64ad848a6a459aaee391fa142a5a3f": {
+   "since": "7.0.0",
+   "changes": []
+  },
+  "id-cf3a24ae8a8b4d948bb0152cb2d8dc5f": {
+   "since": "7.0.0",
+   "changes": []
+  },
+  "id-d33bf0dc4c8e4fd1bd2d9aaea9e33bd3": {
+   "since": "6.0.0",
+   "changes": []
+  },
+  "id-d9031115f6ca4f3ea77220f3f805fcd3": {
+   "since": "6.0.0",
+   "changes": []
+  },
+  "id-d91514f493c34284803fcc9f3f30e450": {
+   "since": "6.0.0",
+   "changes": []
+  },
+  "id-da29674662804d5489b944d3ba0f87e6": {
+   "since": "6.0.0",
+   "changes": []
+  },
+  "id-e3baf3314ec9477a9e2f900a58d71877": {
+   "since": "6.0.0",
+   "changes": []
+  },
+  "id-e44335909b1d4bee9918a2468c5fb54e": {
+   "since": "6.0.0",
+   "changes": []
+  },
+  "id-e8ade15f9145402c8baa7ed553b92cce": {
+   "since": "6.0.0",
+   "changes": []
+  },
+  "id-e8ecc58072884002911a6d898a5c600e": {
+   "since": "6.0.0",
+   "changes": [
+    "v6.1.0: definition changed"
+   ]
+  },
+  "id-e97a8d8e27a24232a0b4020f79902a0e": {
+   "since": "7.0.0",
+   "changes": []
+  },
+  "id-ed8dcf41314149bfb3cc6a25abacb1ce": {
+   "since": "6.0.0",
+   "changes": [
+    "v6.1.0: definition changed",
+    "v7.0.0: definition changed"
+   ]
+  },
+  "id-eed2189b893a448394c80c647e10fa3a": {
+   "since": "6.0.0",
+   "changes": [
+    "v6.0.1: definition changed"
+   ]
+  },
+  "id-ef194b3d3b0845dc984eed483afa69fa": {
+   "since": "6.0.0",
+   "changes": []
+  },
+  "id-ef5779f80a84492c98d72bd23f1f3dc5": {
+   "since": "7.0.0",
+   "changes": []
+  },
+  "id-f5a140d3bef3402ba0f70467e7ff52c6": {
+   "since": "6.0.0",
+   "changes": []
+  },
+  "id-f79ae7aa8b42481f8285ef402c8b9772": {
+   "since": "6.0.0",
+   "changes": [
+    "v6.1.0: definition changed"
+   ]
+  },
+  "id-fa01416b34224bf79aac69a394a31e89": {
+   "since": "6.0.0",
+   "changes": [
+    "v6.1.0: definition changed",
+    "v7.0.0: definition changed"
+   ]
+  },
+  "id-2fd4545b6a104e878ae16a1d584770b9": {
+   "since": "6.0.0",
+   "changes": []
+  },
+  "id-47ab00a7fe7747a3b705d07b3a724a8d": {
+   "since": "6.0.1",
+   "changes": [
+    "v6.1.0: definition changed",
+    "v7.0.0: definition changed"
+   ]
+  },
+  "id-5e593d0fab4f471d999465f59cbf07e3": {
+   "since": "6.0.1",
+   "changes": [
+    "v6.1.0: definition changed",
+    "v7.0.0: definition changed"
+   ]
+  },
+  "id-61a50d46c04b4a469c2a09d716b99f9d": {
+   "since": "6.0.0",
+   "changes": []
+  },
+  "id-6dd5804b749546bc8cc44c7ef012cc4d": {
+   "since": "6.0.0",
+   "changes": []
+  },
+  "id-6e7974013fb24b829a01e1fc1c7f8ffc": {
+   "since": "6.0.0",
+   "changes": []
+  },
+  "id-a512b05f640a44a695fd131c7fc5c423": {
+   "since": "6.0.0",
+   "changes": []
+  },
+  "id-cb58cd44ea6b4b2d81e3dc51d527688e": {
+   "since": "6.0.0",
+   "changes": []
+  },
+  "id-d69085b35eec46e4916599713c91e9fe": {
+   "since": "6.0.0",
+   "changes": []
+  },
+  "id-6ed1af22c5f54e73a1b81964822925c6": {
+   "since": "6.0.0",
+   "changes": []
+  },
+  "id-9a80a9e332594ac9b7dd03ddb786a8c6": {
+   "since": "6.0.0",
+   "changes": []
+  },
+  "id-9d0e00a5170947caabeebfd75db544ff": {
+   "since": "6.0.0",
+   "changes": []
+  },
+  "id-a2389b83eb9b4754b445eafd7314194c": {
+   "since": "6.0.0",
+   "changes": []
+  },
+  "id-197736694cec4d14821db8f431f69db0": {
+   "since": "6.0.0",
+   "changes": []
+  },
+  "id-7c9c2e916b7842338d48d7ee91cbf375": {
+   "since": "6.0.0",
+   "changes": []
+  },
+  "id-cf9422294a224a469dcf8c4428aeb12d": {
+   "since": "6.0.0",
+   "changes": []
+  },
+  "id-f6717aec056f409db97964bf04f5c5dd": {
+   "since": "6.0.0",
+   "changes": []
+  },
+  "id-fa704b5da7534f4dbd92bdf2986fa848": {
+   "since": "6.0.0",
+   "changes": []
+  },
+  "id-1f474e9a16594f4187aa0d72ac17815f": {
+   "since": "6.0.0",
+   "changes": []
+  },
+  "id-2d6397d0778848079a42239c843dde62": {
+   "since": "6.0.0",
+   "changes": []
+  },
+  "id-3ac903aa60a8455ab8ad9bdd14f766f9": {
+   "since": "6.0.0",
+   "changes": []
+  },
+  "id-4c67c6ab5a7e46e4911be1dfb896982f": {
+   "since": "6.0.0",
+   "changes": []
+  },
+  "id-5391eb73ae5b4494bf05974c95f419f2": {
+   "since": "6.0.0",
+   "changes": []
+  },
+  "id-5da7dceaaad74e168bcae1eb454d26e9": {
+   "since": "6.0.0",
+   "changes": []
+  },
+  "id-d5e203303ce44352b8110253b1cead94": {
+   "since": "6.0.0",
+   "changes": []
+  },
+  "id-6861176249584a858f794875bc97ae46": {
+   "since": "7.0.0",
+   "changes": []
+  },
+  "id-ed7ff62f7f1741eeb87720883bb56a3f": {
+   "since": "6.0.0",
+   "changes": []
+  },
+  "id-f44b6f129a254e58916b9a82e30a6287": {
+   "since": "6.0.0",
+   "changes": []
+  },
+  "id-4ab9ef3982154ace914875d84c5245aa": {
+   "since": "7.0.0",
+   "changes": []
+  },
+  "id-d6da45d21547483fbb08c55e18eef1d6": {
+   "since": "7.0.0",
+   "changes": []
+  },
+  "id-d976cb1307734cc98c32be2ce45b7714": {
+   "since": "7.0.0",
+   "changes": []
+  },
+  "id-e68a689420764241ad7140beef7dbec9": {
+   "since": "6.0.0",
+   "changes": []
+  },
+  "id-6771d8a932fb4b4f8162c29ddf13a2a3": {
+   "since": "6.0.0",
+   "changes": []
+  },
+  "id-b59c8daac6154cb4afb0a9274dfe227a": {
+   "since": "6.0.0",
+   "changes": [
+    "v6.0.1: definition changed"
+   ]
+  },
+  "id-011a714e394b4c6084f4f192be71dcf0": {
+   "since": "6.0.0",
+   "changes": []
+  },
+  "id-0243fc74bd564f89b83c570cdc540013": {
+   "since": "6.0.0",
+   "changes": []
+  },
+  "id-04f98619f5b4482baa065a301b93114d": {
+   "since": "7.0.0",
+   "changes": []
+  },
+  "id-07aa066ce9ae4f308d0faa2e3173199f": {
+   "since": "7.0.0",
+   "changes": []
+  },
+  "id-0b860443a51b4138b1ec3f9ec3dec9f9": {
+   "since": "7.0.0",
+   "changes": []
+  },
+  "id-124fc8b0f75646e8b57c762681608534": {
+   "since": "7.0.0",
+   "changes": []
+  },
+  "id-12ac7ba3b9344b88a961d12850e3eeee": {
+   "since": "6.0.0",
+   "changes": []
+  },
+  "id-142866eb2be844649128823e41d18c7e": {
+   "since": "7.0.0",
+   "changes": []
+  },
+  "id-151846ec24cf42d48e97ecd45652769b": {
+   "since": "6.0.0",
+   "changes": []
+  },
+  "id-18e8008148e3436aa4eeb531c0ac55d0": {
+   "since": "7.0.0",
+   "changes": []
+  },
+  "id-1c5783d785cb4c1faa2832d1a52f29ce": {
+   "since": "6.0.0",
+   "changes": []
+  },
+  "id-1ca5a6d40d3e4843874a107499fd7936": {
+   "since": "6.0.0",
+   "changes": []
+  },
+  "id-225d180d8d69434980de3f251eafd748": {
+   "since": "6.0.0",
+   "changes": []
+  },
+  "id-252e755c72d24db7867774c3ca2ed5d2": {
+   "since": "7.0.0",
+   "changes": []
+  },
+  "id-2a2bc59610dc44cfb18a491b1d0102e9": {
+   "since": "7.0.0",
+   "changes": []
+  },
+  "id-2de12fbcbffd4e0ba4abfa1ad1576fa6": {
+   "since": "7.0.0",
+   "changes": []
+  },
+  "id-2df283350b374a348c407798108761be": {
+   "since": "7.0.0",
+   "changes": []
+  },
+  "id-2ec448ba22a94e8e95425ceee58c7966": {
+   "since": "6.0.0",
+   "changes": []
+  },
+  "id-39d20564974e4bfb81df74ee030106d4": {
+   "since": "6.0.0",
+   "changes": []
+  },
+  "id-3a04df167d7647a282294b1d3984135f": {
+   "since": "6.0.0",
+   "changes": []
+  },
+  "id-3ae163a57c44456daa6322d50d2d486e": {
+   "since": "7.0.0",
+   "changes": []
+  },
+  "id-3da271c730b34a01997d586e13f853a9": {
+   "since": "7.0.0",
+   "changes": []
+  },
+  "id-41c2633d43024aebad69b584d18a36bc": {
+   "since": "6.0.0",
+   "changes": [
+    "v7.0.0: type ApplicationService to TechnologyService",
+    "v7.0.0: definition changed"
+   ]
+  },
+  "id-43bf1e8936b84e3bb3c580a831f95595": {
+   "since": "7.0.0",
+   "changes": []
+  },
+  "id-45b01ba68c1e480eb90d369a94253aac": {
+   "since": "7.0.0",
+   "changes": []
+  },
+  "id-4847740df83840019f7e3ebc9228a6eb": {
+   "since": "7.0.0",
+   "changes": []
+  },
+  "id-486f2ecbde3448f0a911e4de9dec9149": {
+   "since": "7.0.0",
+   "changes": []
+  },
+  "id-49e563712dbf41f4a2ae877b1e433212": {
+   "since": "6.0.0",
+   "changes": []
+  },
+  "id-49fb45d000524f76bd3c2e9ac972c14c": {
+   "since": "7.0.0",
+   "changes": []
+  },
+  "id-4a9c893a69394dfd913f668162c73a45": {
+   "since": "7.0.0",
+   "changes": []
+  },
+  "id-4b324860aa8d4f4dbb5b3282dbbf3f4f": {
+   "since": "6.0.0",
+   "changes": []
+  },
+  "id-4b570d5206ea472a98e05be264062c39": {
+   "since": "6.0.0",
+   "changes": []
+  },
+  "id-4d79915d00bb429196c7a398a4509b3c": {
+   "since": "7.0.0",
+   "changes": []
+  },
+  "id-4d8db9ddac3e4de8ab5fb7b4e62e3138": {
+   "since": "7.0.0",
+   "changes": []
+  },
+  "id-4f461d05b0414b5ea6a8135431290801": {
+   "since": "6.0.0",
+   "changes": []
+  },
+  "id-519f7060164e420e8c1ff541848e47e4": {
+   "since": "6.0.0",
+   "changes": []
+  },
+  "id-576dbcf214ff40b19b0c2d208edb6063": {
+   "since": "6.0.0",
+   "changes": []
+  },
+  "id-5a119aa9c5cc4d68ba1a4fa656d6333d": {
+   "since": "7.0.0",
+   "changes": []
+  },
+  "id-5a7003b6f6064b15b618be77ccc6aeee": {
+   "since": "6.0.0",
+   "changes": []
+  },
+  "id-5e31f6aecfdc493dbea77b5fe20f2f1d": {
+   "since": "6.0.0",
+   "changes": []
+  },
+  "id-5ee7dffb460b4951b4d4faedf84a56f7": {
+   "since": "7.0.0",
+   "changes": []
+  },
+  "id-600c741a080e4ca78082b3821f2dbc0e": {
+   "since": "7.0.0",
+   "changes": []
+  },
+  "id-60cfe7fb8d2c441c920a8ff2dd894c8a": {
+   "since": "6.0.0",
+   "changes": []
+  },
+  "id-62f158fca4524ec087b62ba91c778b89": {
+   "since": "7.0.0",
+   "changes": []
+  },
+  "id-63537c303cb84c67bb10fdc202d6e6ef": {
+   "since": "7.0.0",
+   "changes": []
+  },
+  "id-648bfbbba1dd443fa2bdb05b0fd6831f": {
+   "since": "6.0.0",
+   "changes": []
+  },
+  "id-67c1e8cb6beb45b78520c0471f6996b8": {
+   "since": "7.0.0",
+   "changes": []
+  },
+  "id-6a287ec11a2a4614abaccc5621242d97": {
+   "since": "7.0.0",
+   "changes": []
+  },
+  "id-6ee2690ddd3b4a518be54edaefbecf40": {
+   "since": "7.0.0",
+   "changes": []
+  },
+  "id-75ba48819b8847a5af91840bb0d4c3d9": {
+   "since": "7.0.0",
+   "changes": []
+  },
+  "id-7a4188ccfae64d42bf3cb0762597e5c2": {
+   "since": "7.0.0",
+   "changes": []
+  },
+  "id-7c3d20456a854425ae9e5d34b9531802": {
+   "since": "6.0.0",
+   "changes": []
+  },
+  "id-7e825cc3357848f99176bbfe4fb6a5b4": {
+   "since": "6.0.0",
+   "changes": []
+  },
+  "id-7ff394045b3e43fab02f4123e3abc525": {
+   "since": "7.0.0",
+   "changes": []
+  },
+  "id-80993d3be86840ada2ad636f0bf994b1": {
+   "since": "6.0.0",
+   "changes": []
+  },
+  "id-8167fca18c784994b1031d64550b286b": {
+   "since": "6.0.0",
+   "changes": []
+  },
+  "id-820faa524f5e4090aeb91c4c6aa1da1f": {
+   "since": "6.0.0",
+   "changes": []
+  },
+  "id-822a4607087d499eb3e3e991ac16a939": {
+   "since": "6.0.0",
+   "changes": []
+  },
+  "id-8544d6a86fc4464b895322762c9752a6": {
+   "since": "6.0.0",
+   "changes": []
+  },
+  "id-876d592cfd7e455fb64f459e6ef5121b": {
+   "since": "6.0.0",
+   "changes": []
+  },
+  "id-898c74f3c5634ad992ee69efa0f18012": {
+   "since": "6.0.0",
+   "changes": []
+  },
+  "id-8dd0f880b19e49e4b207755e6a677c41": {
+   "since": "7.0.0",
+   "changes": []
+  },
+  "id-915c9c6389fc4fd7a81d1a9762da88bf": {
+   "since": "7.0.0",
+   "changes": []
+  },
+  "id-92e47e7138fd401da88b7a564fe2c2bd": {
+   "since": "7.0.0",
+   "changes": []
+  },
+  "id-9305c5b779524e8b806f0cb788154529": {
+   "since": "6.0.0",
+   "changes": []
+  },
+  "id-93a2016d6bc3452798a80dc23e077e79": {
+   "since": "6.0.0",
+   "changes": []
+  },
+  "id-9687a7cb97614373b4528cebcac7aac9": {
+   "since": "7.0.0",
+   "changes": []
+  },
+  "id-9c3b65edcf0b495ea1e2c52851a5e711": {
+   "since": "6.0.0",
+   "changes": []
+  },
+  "id-a0e926835772480b9503b2de8741e3e3": {
+   "since": "7.0.0",
+   "changes": []
+  },
+  "id-a175267378c9424fb8198c8db1297c37": {
+   "since": "6.0.0",
+   "changes": []
+  },
+  "id-a20c38eae12f4daa859bf12259ffe2c7": {
+   "since": "6.0.0",
+   "changes": []
+  },
+  "id-a4f81e6ae13f43f28697cd02db536fb3": {
+   "since": "6.0.0",
+   "changes": []
+  },
+  "id-a56d45913bea4005ac05847cb288c388": {
+   "since": "6.0.0",
+   "changes": []
+  },
+  "id-aa053475c19446ca9bb30ab7240b0845": {
+   "since": "7.0.0",
+   "changes": []
+  },
+  "id-ab6ae56c707844e7b859e81ec84d5434": {
+   "since": "6.0.0",
+   "changes": []
+  },
+  "id-ace043ecf5954e3e9f550ab4f2639182": {
+   "since": "6.0.0",
+   "changes": [
+    "v6.1.0: renamed from Computing Hosting, Networking, and Data Hosting Infrastructure",
+    "v6.1.0: definition changed"
+   ]
+  },
+  "id-af49220be1fc496b82f7c9501e359eb2": {
+   "since": "7.0.0",
+   "changes": []
+  },
+  "id-b0650556b39242cfa7277880f1089f18": {
+   "since": "7.0.0",
+   "changes": []
+  },
+  "id-b2e389e40aad4e97913824326c1aada0": {
+   "since": "6.0.0",
+   "changes": []
+  },
+  "id-b4a6030367b9479eacb1ca72a6931732": {
+   "since": "7.0.0",
+   "changes": []
+  },
+  "id-b4b7f68c4bc0464a81edbcb78646e86f": {
+   "since": "7.0.0",
+   "changes": []
+  },
+  "id-b62d5fa422b34e05b3c7a48760e5fcf8": {
+   "since": "7.0.0",
+   "changes": []
+  },
+  "id-b8e87890975f4d8b99633f808967296b": {
+   "since": "7.0.0",
+   "changes": []
+  },
+  "id-bbac9bf2ccdb4baebaf99239e38693d8": {
+   "since": "7.0.0",
+   "changes": []
+  },
+  "id-bbed8c2f45a747059ab59ee6818ed19f": {
+   "since": "7.0.0",
+   "changes": []
+  },
+  "id-bc10ffd08ee241c6bd6ca805174e6f3d": {
+   "since": "6.0.0",
+   "changes": []
+  },
+  "id-bee0263a36754dbe8907bf09f0b5fcc5": {
+   "since": "7.0.0",
+   "changes": []
+  },
+  "id-c059f975d986475c8c8ae99e1936dc93": {
+   "since": "7.0.0",
+   "changes": []
+  },
+  "id-c2743d50937443ea82c7df51e1258bdb": {
+   "since": "7.0.0",
+   "changes": []
+  },
+  "id-c47b634bfc164cb5944d166274101b35": {
+   "since": "6.0.0",
+   "changes": []
+  },
+  "id-c4c95f765a5a48a5a669839b479c926f": {
+   "since": "7.0.0",
+   "changes": []
+  },
+  "id-d2dfff4621cc4c4c99898c4024dfea2c": {
+   "since": "7.0.0",
+   "changes": []
+  },
+  "id-d5e2f3079c534485801bc468413bcc62": {
+   "since": "6.0.0",
+   "changes": []
+  },
+  "id-d6fe627d2d444806846a0f45628655f1": {
+   "since": "7.0.0",
+   "changes": []
+  },
+  "id-d72b9593de884ad1909300aba0dd8c57": {
+   "since": "6.0.0",
+   "changes": [
+    "v6.0.1: definition changed"
+   ]
+  },
+  "id-dbbbe0d40a6e4a16ad1cf3419e1a2606": {
+   "since": "6.0.0",
+   "changes": []
+  },
+  "id-dcf4306732c249bc8036f2d7761e0e4f": {
+   "since": "7.0.0",
+   "changes": []
+  },
+  "id-e14a4128837d4e48a9809068ef43d3cc": {
+   "since": "7.0.0",
+   "changes": []
+  },
+  "id-e25100a19b1e41e68d3886fe72013473": {
+   "since": "7.0.0",
+   "changes": []
+  },
+  "id-e3936a6d481643ac9199de806c37edef": {
+   "since": "6.0.0",
+   "changes": []
+  },
+  "id-e3f06f14a8ca4167bdd77139d2a6a0f7": {
+   "since": "7.0.0",
+   "changes": []
+  },
+  "id-e5dd78145771439199b6ed77268d29bd": {
+   "since": "7.0.0",
+   "changes": []
+  },
+  "id-e9296435c0834bc291435d721f9b0bce": {
+   "since": "7.0.0",
+   "changes": []
+  },
+  "id-ed20c2c6b8ca4abda3fea53daee73da6": {
+   "since": "6.0.0",
+   "changes": []
+  },
+  "id-f0ac29ce4abb4d86ab33aa2af6206af3": {
+   "since": "7.0.0",
+   "changes": []
+  },
+  "id-f1c0d5035798429e961d1fecd47ef42a": {
+   "since": "6.0.0",
+   "changes": []
+  },
+  "id-f279255c7c304b21811fb0ce7c1a525b": {
+   "since": "6.0.0",
+   "changes": []
+  },
+  "id-f4972965112143b185671160e290ea53": {
+   "since": "7.0.0",
+   "changes": []
+  },
+  "id-f4feebd8f88140f6bc9ca4ec73e57e4e": {
+   "since": "7.0.0",
+   "changes": []
+  },
+  "id-f6377489b8b843b993061dfb0ce53a86": {
+   "since": "7.0.0",
+   "changes": []
+  },
+  "id-f78017ede18b47f6b0edcc200af92222": {
+   "since": "7.0.0",
+   "changes": []
+  },
+  "id-fe8f2cfc61cd428ab3088e8a6801721a": {
+   "since": "6.0.0",
+   "changes": []
+  },
+  "id-ff07e096f5af49a3baa28a9c7677f5ac": {
+   "since": "7.0.0",
+   "changes": []
+  },
+  "id-203d6d148fa94253b22b475bddaef883": {
+   "since": "6.0.0",
+   "changes": []
+  },
+  "id-4b75e1cf8dd5485fa5e2f89a1eb555b7": {
+   "since": "6.0.0",
+   "changes": []
+  },
+  "id-4f681942c4654537baaa02232c50a883": {
+   "since": "6.0.0",
+   "changes": []
+  },
+  "id-69f1d76374974ce8b155b1ad6792b2db": {
+   "since": "6.0.0",
+   "changes": []
+  },
+  "id-6ba779992d2f4cda8c2ed2288b05a8c7": {
+   "since": "6.0.0",
+   "changes": []
+  },
+  "id-7437f50796b743ddad821b585836673b": {
+   "since": "6.0.0",
+   "changes": []
+  },
+  "id-87cbca210e784af194a84773100de7cf": {
+   "since": "6.0.0",
+   "changes": []
+  },
+  "id-92b8e984a7ea49c0ab2d57ce54bfa20b": {
+   "since": "6.0.0",
+   "changes": []
+  },
+  "id-95db7b9f785b4c40a57af3251183eeef": {
+   "since": "6.0.0",
+   "changes": []
+  },
+  "id-c95c29ac514a40e0b1a675d00994314b": {
+   "since": "6.0.0",
+   "changes": [
+    "v6.0.1: definition changed"
+   ]
+  },
+  "id-d14485f0b8f544c6be203d7ee97f0d17": {
+   "since": "6.0.0",
+   "changes": []
+  },
+  "id-fdee9cfdc52b4bc8a655bc6eeba7ad70": {
+   "since": "6.0.0",
+   "changes": []
+  },
+  "id-0ea2c64ab42447fb961b0722d56a2206": {
+   "since": "6.0.0",
+   "changes": []
+  },
+  "id-1fa5751196d7432887fa0bcdee6e8a63": {
+   "since": "6.0.0",
+   "changes": []
+  },
+  "id-3366714fcafa40ebb3066464dbfe79af": {
+   "since": "6.1.0",
+   "changes": []
+  },
+  "id-3f5377de916848fdb1670b9f79331035": {
+   "since": "6.0.0",
+   "changes": []
+  },
+  "id-77ee02615881438d929b42eb35553be9": {
+   "since": "6.0.0",
+   "changes": []
+  },
+  "id-9f5cfcaea31747b89005799dbb7c3291": {
+   "since": "6.0.0",
+   "changes": []
+  },
+  "id-ac25c835ea9442f9b9dd4ec18818a009": {
+   "since": "6.1.0",
+   "changes": []
+  },
+  "id-b9b12235fd304327ba3bc46f192b08c0": {
+   "since": "6.0.0",
+   "changes": []
+  },
+  "id-cdfed5e4831a47b8adbe3138b8f43da6": {
+   "since": "6.1.0",
+   "changes": []
+  },
+  "id-1c57eac9fdc3431b8f0edfb82b2034f4": {
+   "since": "6.0.0",
+   "changes": []
+  },
+  "id-019d217dcaa14f74be23b1b215096963": {
+   "since": "6.0.0",
+   "changes": []
+  },
+  "id-0521bc40d760459c92582b83972e8e65": {
+   "since": "6.0.0",
+   "changes": []
+  },
+  "id-0620e5898c2f4124ac7e3005d4a83571": {
+   "since": "6.0.0",
+   "changes": []
+  },
+  "id-09d716cef6df42ff9719616b8ef36925": {
+   "since": "6.0.0",
+   "changes": []
+  },
+  "id-0ea2f17822084ea8bc9ffa39d994faff": {
+   "since": "6.0.0",
+   "changes": []
+  },
+  "id-19e61c70cfd04c34838a432462a60e98": {
+   "since": "6.0.0",
+   "changes": []
+  },
+  "id-1a85746643fb4fa6b942bf31eff2594e": {
+   "since": "6.0.0",
+   "changes": []
+  },
+  "id-1b218e37ad3642a59b34f7951bdd6afd": {
+   "since": "6.0.0",
+   "changes": []
+  },
+  "id-2248462e7f5e478c88224107eb8641e5": {
+   "since": "6.0.0",
+   "changes": []
+  },
+  "id-25d736795af14f23a695c9b70a9e6b54": {
+   "since": "6.0.0",
+   "changes": []
+  },
+  "id-2b4a3ba49f8547d8a982f5a4917b8938": {
+   "since": "6.0.0",
+   "changes": []
+  },
+  "id-2d9532490a964e0cad66ae02e8224980": {
+   "since": "6.0.0",
+   "changes": []
+  },
+  "id-2e559c2b0218495fad02f3e458529174": {
+   "since": "6.1.0",
+   "changes": []
+  },
+  "id-2f0406f225574f1c8066f81f827682e9": {
+   "since": "6.0.0",
+   "changes": []
+  },
+  "id-2fd497ff34964d7b870478392d845a37": {
+   "since": "6.0.0",
+   "changes": []
+  },
+  "id-322a5cd15fba430aa73599972c10da3d": {
+   "since": "6.0.0",
+   "changes": []
+  },
+  "id-331f9edbbabf4e50ba37df9c2f55265f": {
+   "since": "6.0.0",
+   "changes": []
+  },
+  "id-33950fc5361d4c3084d3bb8f72f009c3": {
+   "since": "6.0.0",
+   "changes": []
+  },
+  "id-37239019db5e4bc4b43f8b0558b8b679": {
+   "since": "6.0.0",
+   "changes": []
+  },
+  "id-37a58d1f5f234f8f96945ee13e01c626": {
+   "since": "6.0.0",
+   "changes": []
+  },
+  "id-3d286f97adaa462f8cad432c6a3ead7d": {
+   "since": "6.0.0",
+   "changes": []
+  },
+  "id-40b34a2555c04fdaa8304857b11700f0": {
+   "since": "6.0.0",
+   "changes": []
+  },
+  "id-40ee0c765f334b9f99456363671b1d8f": {
+   "since": "6.0.0",
+   "changes": []
+  },
+  "id-426a834faeec4a6ca6d56d4e4e60e0b8": {
+   "since": "6.0.0",
+   "changes": [
+    "v6.0.1: definition changed"
+   ]
+  },
+  "id-4b668032c0ac42dcab18ea423d6ce8e4": {
+   "since": "6.0.0",
+   "changes": []
+  },
+  "id-4bb3c9a097094c0297101cbf8e8b8fa9": {
+   "since": "6.0.0",
+   "changes": []
+  },
+  "id-52d3a8d206414f9f86c5357c37166b81": {
+   "since": "6.0.0",
+   "changes": []
+  },
+  "id-552158128a2a475ab2c36376167ea50c": {
+   "since": "6.0.0",
+   "changes": []
+  },
+  "id-5553422da5884579a7eda3008dfe7de3": {
+   "since": "6.0.0",
+   "changes": []
+  },
+  "id-5ca69bb15e324c22b7e7b49bd1467a85": {
+   "since": "6.0.0",
+   "changes": []
+  },
+  "id-617b0e5989d943518af192af19a167a6": {
+   "since": "6.0.0",
+   "changes": []
+  },
+  "id-63fbe44829de43baa421f241ba917b8d": {
+   "since": "6.0.0",
+   "changes": []
+  },
+  "id-6ab84cbb5e91434ca62455bfb38afaa3": {
+   "since": "6.0.0",
+   "changes": []
+  },
+  "id-756ded21d74e4bf2b618b3ec993aea67": {
+   "since": "6.0.0",
+   "changes": []
+  },
+  "id-7572a6b6313246ae9b9dd0285cb73cf4": {
+   "since": "6.0.0",
+   "changes": []
+  },
+  "id-7cce479257fd493399778b56abc410af": {
+   "since": "6.0.0",
+   "changes": []
+  },
+  "id-7e8ab6fec63a455384d603bcee788963": {
+   "since": "6.0.0",
+   "changes": []
+  },
+  "id-808346246d024b91a4e63c329d89022a": {
+   "since": "6.0.0",
+   "changes": []
+  },
+  "id-814b3bad6ea64511b480f488da9948b0": {
+   "since": "6.0.0",
+   "changes": []
+  },
+  "id-82de35e8465746029a5236462dffa0de": {
+   "since": "6.0.0",
+   "changes": []
+  },
+  "id-88d9ca0fd3504d9daba76c2e39a2ce27": {
+   "since": "6.0.0",
+   "changes": []
+  },
+  "id-8980a8432ff44beaa226e528a13dba8d": {
+   "since": "6.0.0",
+   "changes": []
+  },
+  "id-94ba992fc64040ec9c178e9f311d22dd": {
+   "since": "6.0.0",
+   "changes": []
+  },
+  "id-9b068326e7ca48c7a605363d4156cf89": {
+   "since": "6.0.0",
+   "changes": []
+  },
+  "id-a13b64133e2740c283d422e0b07c8045": {
+   "since": "6.0.0",
+   "changes": []
+  },
+  "id-a37f689544d049e2a4f0879de66bc601": {
+   "since": "6.0.0",
+   "changes": []
+  },
+  "id-a3da053f8d844d75b0a37c395897e5e8": {
+   "since": "6.0.0",
+   "changes": []
+  },
+  "id-a4619c8523824aada38422452e73c8e9": {
+   "since": "6.0.0",
+   "changes": []
+  },
+  "id-a5600d48231145e58d8a8570e0e04090": {
+   "since": "6.0.0",
+   "changes": []
+  },
+  "id-a8b341eca63b4dcca4735ab64e646d24": {
+   "since": "6.0.0",
+   "changes": []
+  },
+  "id-aa9ac09518fa42f6b446cf210dff7250": {
+   "since": "6.0.0",
+   "changes": []
+  },
+  "id-ba7ad7241ea54f6ca86edc187d484d20": {
+   "since": "6.0.0",
+   "changes": []
+  },
+  "id-be0e48d348b64e7586ca2df415cb6d89": {
+   "since": "6.0.0",
+   "changes": []
+  },
+  "id-c202efce5cbf447d90a597524cb62bd9": {
+   "since": "6.0.0",
+   "changes": []
+  },
+  "id-c2d4bbadf705407a88ef8c809e8e6c40": {
+   "since": "6.0.0",
+   "changes": []
+  },
+  "id-c4f18f72b1244ec1b3534fe7a1e31790": {
+   "since": "6.0.0",
+   "changes": []
+  },
+  "id-c663cc2d2a984b4b86df7347a2496c64": {
+   "since": "6.0.0",
+   "changes": []
+  },
+  "id-c8866770f2724c1ea5a321bef6f716c1": {
+   "since": "6.0.0",
+   "changes": []
+  },
+  "id-c88bd1143fcb41cf84778a89fd41915c": {
+   "since": "6.0.0",
+   "changes": []
+  },
+  "id-cc4135a02ff047d390e2f6c7f6bb118b": {
+   "since": "6.0.0",
+   "changes": []
+  },
+  "id-ce3b29537bc742859788db2b5e1cdd94": {
+   "since": "6.0.0",
+   "changes": []
+  },
+  "id-d58b9aba197d4d389f41b48a62d0ad51": {
+   "since": "6.0.0",
+   "changes": []
+  },
+  "id-d63982affbce43de95810dfd0b165bd9": {
+   "since": "6.0.0",
+   "changes": []
+  },
+  "id-d88985647a5849aabfe4758a4174ed7a": {
+   "since": "6.0.0",
+   "changes": []
+  },
+  "id-d8afb6905ec741d48a0322362aafdcd2": {
+   "since": "6.0.0",
+   "changes": []
+  },
+  "id-da97291d09074d0f9c31f04a49d028bc": {
+   "since": "6.0.0",
+   "changes": []
+  },
+  "id-dbbcc10c0c4541f6830fd59180a5c938": {
+   "since": "6.0.0",
+   "changes": []
+  },
+  "id-e0b00a42e2e64cdb9592af34fd8c3015": {
+   "since": "6.0.0",
+   "changes": []
+  },
+  "id-e15e5acd539740738984db81df7209a7": {
+   "since": "6.0.0",
+   "changes": []
+  },
+  "id-e2439eb4cc7d4ab98e8f34b6d72eaddb": {
+   "since": "6.0.0",
+   "changes": []
+  },
+  "id-e848ccf80ba14e459576cb61b8e00451": {
+   "since": "6.0.0",
+   "changes": []
+  },
+  "id-ebca8650b307445eb5bab05a1c1eaa84": {
+   "since": "6.0.0",
+   "changes": []
+  },
+  "id-ecee0e363b484b768eb26424ca70ca3b": {
+   "since": "6.0.0",
+   "changes": []
+  },
+  "id-f1d00834f8a04535b205fb1f39107a4c": {
+   "since": "6.0.0",
+   "changes": []
+  },
+  "id-f41c3160933e477b9a093cff1440c8c9": {
+   "since": "6.0.0",
+   "changes": []
+  },
+  "id-f58336fb31674dd5ba944f9e70a794cc": {
+   "since": "6.0.0",
+   "changes": []
+  },
+  "id-f9c9d916a4a94a3a8b9879ea150e5e0a": {
+   "since": "6.0.0",
+   "changes": []
+  },
+  "id-de18f23aaf2b4e42a3137416ca2fdb9b": {
+   "since": "6.0.0",
+   "changes": [
+    "v6.0.1: definition changed"
+   ]
+  },
+  "id-5520574b9500474e8b0e35eb4581db96": {
+   "since": "6.0.0",
+   "changes": []
+  },
+  "id-0140d704987d48a2b400b21f76c92f75": {
+   "since": "7.0.0",
+   "changes": []
+  },
+  "id-0586b12fed714134906aef22c1d48c95": {
+   "since": "6.0.0",
+   "changes": [
+    "v6.0.1: definition changed",
+    "v6.1.0: definition changed",
+    "v7.0.0: renamed from Subsidiarity and proportionality",
+    "v7.0.0: definition changed"
+   ]
+  },
+  "id-106b2697d349423197e3bc38b3f2e357": {
+   "since": "7.0.0",
+   "changes": []
+  },
+  "id-166d506ce5aa4277afa462812e0c6da0": {
+   "since": "7.0.0",
+   "changes": []
+  },
+  "id-244bf4725c1548b9afb2fb9a6d9eec8d": {
+   "since": "6.0.0",
+   "changes": [
+    "v6.1.0: definition changed",
+    "v7.0.0: renamed from Security by Design",
+    "v7.0.0: definition changed"
+   ]
+  },
+  "id-247a2d20279b48369775c1021e86df06": {
+   "since": "7.0.0",
+   "changes": []
+  },
+  "id-2e9ded6443e748e3b66910ae4b1c1a15": {
+   "since": "6.0.0",
+   "changes": [
+    "v6.1.0: definition changed"
+   ]
+  },
+  "id-2fb5ad5007704bffae08a97aad3b3540": {
+   "since": "7.0.0",
+   "changes": []
+  },
+  "id-30b69dffba714e2a88982826f23f872d": {
+   "since": "7.0.0",
+   "changes": []
+  },
+  "id-3ddec75976c44712801e23cc2620a641": {
+   "since": "6.0.0",
+   "changes": []
+  },
+  "id-3e1837ddb56d45f4936e7a4ed9c98587": {
+   "since": "7.0.0",
+   "changes": []
+  },
+  "id-3e5302a7445440c1a7b440cea8f87525": {
+   "since": "6.0.0",
+   "changes": [
+    "v6.0.1: definition changed",
+    "v6.1.0: definition changed",
+    "v7.0.0: renamed from Loosely coupled integration",
+    "v7.0.0: definition changed"
+   ]
+  },
+  "id-3f3ec1b2650348fe87164d7879f63b7a": {
+   "since": "6.0.0",
+   "changes": [
+    "v6.1.0: definition changed"
+   ]
+  },
+  "id-4393277865a84f2f8ee8df243a0b788b": {
+   "since": "6.0.0",
+   "changes": [
+    "v6.0.1: definition changed",
+    "v6.1.0: definition changed",
+    "v7.0.0: renamed from Best fit Public Service Implementation Orientation",
+    "v7.0.0: definition changed"
+   ]
+  },
+  "id-464de2956a0544dd8467f9d6c2b2e68f": {
+   "since": "7.0.0",
+   "changes": []
+  },
+  "id-476bc5324afa4c0ebe7fb67047165865": {
+   "since": "6.0.0",
+   "changes": [
+    "v6.0.1: definition changed",
+    "v6.1.0: definition changed",
+    "v7.0.0: definition changed"
+   ]
+  },
+  "id-481e6e58c68a4f068c26f3e73d8fa0c9": {
+   "since": "6.0.0",
+   "changes": [
+    "v6.0.1: definition changed",
+    "v6.1.0: definition changed",
+    "v7.0.0: renamed from Transparency of the administrative environment",
+    "v7.0.0: definition changed"
+   ]
+  },
+  "id-4c61db61ed854be0b0d7f33f323579e7": {
+   "since": "6.0.0",
+   "changes": [
+    "v6.0.1: definition changed",
+    "v6.1.0: definition changed",
+    "v7.0.0: definition changed"
+   ]
+  },
+  "id-56e0d4768c73478dafb1413f59bd8e5f": {
+   "since": "6.0.0",
+   "changes": [
+    "v6.1.0: definition changed",
+    "v7.0.0: definition changed"
+   ]
+  },
+  "id-5774bce6313d41ebb754f03e62534b93": {
+   "since": "6.0.0",
+   "changes": [
+    "v6.0.1: definition changed",
+    "v6.1.0: definition changed",
+    "v7.0.0: definition changed"
+   ]
+  },
+  "id-58ee7a4f1e03458686c717fb34d551c0": {
+   "since": "6.0.0",
+   "changes": [
+    "v6.0.1: definition changed",
+    "v6.1.0: definition changed",
+    "v7.0.0: definition changed"
+   ]
+  },
+  "id-5ff8daf3cf3d4cd88c94cfa495aa1c52": {
+   "since": "6.0.0",
+   "changes": [
+    "v6.0.1: definition changed",
+    "v6.1.0: definition changed",
+    "v7.0.0: renamed from Convergence control on public policy goals attainment",
+    "v7.0.0: definition changed"
+   ]
+  },
+  "id-6209dc945613456dbb79de810aec0ef6": {
+   "since": "6.0.0",
+   "changes": [
+    "v6.0.1: definition changed",
+    "v6.1.0: definition changed",
+    "v7.0.0: definition changed"
+   ]
+  },
+  "id-6f0541c3f9e04e19975f6c54cc69597c": {
+   "since": "6.0.0",
+   "changes": [
+    "v6.0.1: definition changed",
+    "v6.1.0: definition changed",
+    "v7.0.0: definition changed"
+   ]
+  },
+  "id-75ee9df4537e432bb9c0e5f8af8c3739": {
+   "since": "6.0.0",
+   "changes": [
+    "v6.0.1: definition changed",
+    "v6.1.0: definition changed",
+    "v7.0.0: definition changed"
+   ]
+  },
+  "id-790e9f251bf244df9f4d562eb06dd6d2": {
+   "since": "6.0.0",
+   "changes": [
+    "v6.0.1: definition changed",
+    "v6.1.0: definition changed",
+    "v7.0.0: definition changed"
+   ]
+  },
+  "id-7d707025af4c448484bd6648a4aa7a1c": {
+   "since": "6.0.0",
+   "changes": [
+    "v6.0.1: definition changed",
+    "v6.1.0: definition changed",
+    "v7.0.0: renamed from Care from cradle to grave",
+    "v7.0.0: definition changed"
+   ]
+  },
+  "id-7db70d70c2824650997a08f280fbb117": {
+   "since": "6.0.0",
+   "changes": []
+  },
+  "id-8189326fe20a4591a5a83057be2cbf7a": {
+   "since": "7.0.0",
+   "changes": []
+  },
+  "id-89fe3da93e6a4f2794fea08fcdd02ec1": {
+   "since": "6.0.0",
+   "changes": [
+    "v6.0.1: definition changed",
+    "v6.1.0: definition changed",
+    "v7.0.0: definition changed"
+   ]
+  },
+  "id-901229d923ec460587b00441749c4848": {
+   "since": "6.0.0",
+   "changes": [
+    "v6.0.1: definition changed",
+    "v6.1.0: definition changed",
+    "v7.0.0: renamed from Data Portability",
+    "v7.0.0: definition changed"
+   ]
+  },
+  "id-98dc0d9537304fa5b44f0caff4dd1277": {
+   "since": "6.0.0",
+   "changes": [
+    "v6.1.0: definition changed"
+   ]
+  },
+  "id-9c402168720d4d26b469b4628544607f": {
+   "since": "7.0.0",
+   "changes": []
+  },
+  "id-a218b860c9e448218393e26fc0c3a7eb": {
+   "since": "6.0.0",
+   "changes": [
+    "v6.0.1: definition changed",
+    "v6.1.0: definition changed",
+    "v7.0.0: definition changed"
+   ]
+  },
+  "id-ac2ede8d46314392a2621af657fc0728": {
+   "since": "6.0.0",
+   "changes": [
+    "v6.0.1: definition changed",
+    "v6.1.0: definition changed",
+    "v7.0.0: renamed from Data Interoperability",
+    "v7.0.0: definition changed"
+   ]
+  },
+  "id-b085be545aaa4fae85e933f9356b4cbf": {
+   "since": "6.0.0",
+   "changes": [
+    "v6.0.1: definition changed",
+    "v6.1.0: definition changed",
+    "v7.0.0: renamed from Technology Neutrality",
+    "v7.0.0: definition changed"
+   ]
+  },
+  "id-b15fd58b4ef047cb91b62ded14088c2a": {
+   "since": "6.0.0",
+   "changes": [
+    "v6.0.1: definition changed",
+    "v6.1.0: definition changed",
+    "v7.0.0: renamed from Service Orientation",
+    "v7.0.0: definition changed"
+   ]
+  },
+  "id-b2567fd00151492b82fb5f7e8a968eb5": {
+   "since": "6.0.0",
+   "changes": [
+    "v6.1.0: definition changed"
+   ]
+  },
+  "id-b666d5d95ac04ef1a39a057b82edc984": {
+   "since": "6.0.0",
+   "changes": [
+    "v6.1.0: definition changed"
+   ]
+  },
+  "id-b741afc78b104e4280c83027459d9a45": {
+   "since": "7.0.0",
+   "changes": []
+  },
+  "id-b983cb492c5243a6a467df5128b24657": {
+   "since": "6.0.0",
+   "changes": [
+    "v6.1.0: definition changed"
+   ]
+  },
+  "id-bbd6ec0b077c499a8b426c6ee5bd9eb3": {
+   "since": "6.0.0",
+   "changes": [
+    "v6.0.1: definition changed",
+    "v6.1.0: definition changed",
+    "v7.0.0: definition changed"
+   ]
+  },
+  "id-bf75cdf279b646ceb45619c35bc834e5": {
+   "since": "7.0.0",
+   "changes": []
+  },
+  "id-bf86c39d9ac0428abb1874b98af632f5": {
+   "since": "6.0.0",
+   "changes": [
+    "v6.0.1: definition changed",
+    "v6.1.0: definition changed",
+    "v7.0.0: renamed from Data Findability",
+    "v7.0.0: definition changed"
+   ]
+  },
+  "id-c0ae7afabca84939ace99b0d566d7ea9": {
+   "since": "6.0.0",
+   "changes": [
+    "v6.0.1: definition changed",
+    "v6.1.0: definition changed",
+    "v7.0.0: definition changed"
+   ]
+  },
+  "id-c0e11f3b4a52414486738b020bb97421": {
+   "since": "7.0.0",
+   "changes": []
+  },
+  "id-c34c619a7acb48b883ad7e5e44b5ad4b": {
+   "since": "6.0.0",
+   "changes": [
+    "v6.0.1: definition changed",
+    "v6.1.0: definition changed",
+    "v7.0.0: definition changed"
+   ]
+  },
+  "id-cb807ac0bdb84e31884aff5e7478fa16": {
+   "since": "6.0.0",
+   "changes": [
+    "v6.0.1: definition changed",
+    "v6.1.0: definition changed",
+    "v7.0.0: definition changed"
+   ]
+  },
+  "id-cbfa6f800eea40d18ce1c637733d3ac4": {
+   "since": "7.0.0",
+   "changes": []
+  },
+  "id-d7c0b68cc97d4baaa7ff273fbc12ba13": {
+   "since": "7.0.0",
+   "changes": []
+  },
+  "id-d8c4e1003b3d4eb6b0ea7eb7a522848a": {
+   "since": "7.0.0",
+   "changes": []
+  },
+  "id-d8d10d36a25d49cd86c55a5a934709a2": {
+   "since": "6.0.0",
+   "changes": [
+    "v6.0.1: definition changed",
+    "v6.1.0: definition changed",
+    "v7.0.0: renamed from Digital sovereignty and autonomy",
+    "v7.0.0: definition changed"
+   ]
+  },
+  "id-dad7995b6d4e45c693bbc9c959bd49b6": {
+   "since": "7.0.0",
+   "changes": []
+  },
+  "id-db342527301040a2802d364874e412fb": {
+   "since": "6.0.0",
+   "changes": [
+    "v6.1.0: definition changed"
+   ]
+  },
+  "id-dd01ecaa9d9b49c6a4c2a476025cd52b": {
+   "since": "7.0.0",
+   "changes": []
+  },
+  "id-e1ace390d0154b9598a2560242f6a2bb": {
+   "since": "6.0.0",
+   "changes": [
+    "v6.0.1: definition changed",
+    "v6.1.0: definition changed",
+    "v7.0.0: renamed from Digital First",
+    "v7.0.0: definition changed"
+   ]
+  },
+  "id-e3e34dc9dd0f4c1abcdd46b916831bf7": {
+   "since": "6.0.0",
+   "changes": []
+  },
+  "id-e5ff28dad7314365803758b6a16b8374": {
+   "since": "6.0.0",
+   "changes": [
+    "v6.0.1: definition changed",
+    "v6.1.0: definition changed",
+    "v7.0.0: renamed from Social participation",
+    "v7.0.0: definition changed"
+   ]
+  },
+  "id-e869efb2c0114f79bafd5d4173072f38": {
+   "since": "7.0.0",
+   "changes": []
+  },
+  "id-f0fbf17b614648e6a9b60570729d0ae9": {
+   "since": "6.0.0",
+   "changes": [
+    "v6.0.1: definition changed",
+    "v6.1.0: definition changed",
+    "v7.0.0: definition changed"
+   ]
+  },
+  "id-f2df80e1329f46dc8d81dc9d4231083d": {
+   "since": "6.0.0",
+   "changes": [
+    "v6.1.0: definition changed"
+   ]
+  },
+  "id-f6157270140640c98017ff52e7c1588d": {
+   "since": "6.0.0",
+   "changes": [
+    "v6.0.1: definition changed",
+    "v6.1.0: definition changed",
+    "v7.0.0: definition changed"
+   ]
+  },
+  "id-f78bdc5f11e249148bce69e89a380341": {
+   "since": "7.0.0",
+   "changes": []
+  },
+  "id-f9115853bff046ddbed5f4e8e373aa96": {
+   "since": "6.0.0",
+   "changes": [
+    "v6.0.1: definition changed",
+    "v6.1.0: definition changed",
+    "v7.0.0: definition changed"
+   ]
+  },
+  "id-03ac462158f941aa9cd4676974d49d3e": {
+   "since": "7.0.0",
+   "changes": []
+  },
+  "id-04d2e151f5504e5b9111c9f233f988d8": {
+   "since": "6.0.0",
+   "changes": [
+    "v7.0.0: renamed from Regulation (EU) 2018/1724 of the European Parliament and of the Council of 2 October 2018"
+   ]
+  },
+  "id-06ce92e0c69744018f3109b7fd1eb0d4": {
+   "since": "7.0.0",
+   "changes": []
+  },
+  "id-0ab374e224194459a80ae38cee35c083": {
+   "since": "6.0.0",
+   "changes": [
+    "v7.0.0: renamed from Regulation (EU) 2022/2065 of the European Parliament and of the Council of 19 October 2022"
+   ]
+  },
+  "id-0c19aa6a56974beda41b169365736b4e": {
+   "since": "6.0.0",
+   "changes": [
+    "v7.0.0: renamed from Regulation (EU) 2021/1230 of the European Parliament and of the Council of 14 July 2021"
+   ]
+  },
+  "id-0c4a6b036e36401aae36fc93f923e16e": {
+   "since": "6.0.0",
+   "changes": []
+  },
+  "id-107c96931bd14d449e81521480887ce0": {
+   "since": "7.0.0",
+   "changes": []
+  },
+  "id-112e0a5ae2504a1481e0478ada4cb4b4": {
+   "since": "6.0.0",
+   "changes": []
+  },
+  "id-12a71503d1f24550816e0f97e7fcf411": {
+   "since": "6.0.0",
+   "changes": []
+  },
+  "id-1af3d67b86ea4bfdb06ae72f09505c0f": {
+   "since": "6.0.0",
+   "changes": []
+  },
+  "id-1d7197910ea64475bc6654a3e052a4d0": {
+   "since": "6.0.0",
+   "changes": [
+    "v7.0.0: renamed from Strengthened Code of Practice on Disinformation"
+   ]
+  },
+  "id-20f1b5bbaed3432a86afcb993e4c3334": {
+   "since": "6.0.0",
+   "changes": []
+  },
+  "id-22a04fbfa57a483daabb9ad525b39b00": {
+   "since": "6.0.0",
+   "changes": []
+  },
+  "id-2595c376a32a485098b69077a6105ba2": {
+   "since": "6.0.0",
+   "changes": [
+    "v7.0.0: renamed from Commission Delegated Regulation (EU) 2018/389 of 27 November 2017"
+   ]
+  },
+  "id-2b3c1a53a37b42e58897240fe28ab2ab": {
+   "since": "6.0.0",
+   "changes": [
+    "v7.0.0: renamed from Regulation (EU) No 910/2014 of the European Parliament and of the Council of 23 July 2014",
+    "v7.0.0: definition changed"
+   ]
+  },
+  "id-2cc43df517454a12a82545373e7c2437": {
+   "since": "6.0.0",
+   "changes": []
+  },
+  "id-2fe161a2b165466abb598a33c2e102b1": {
+   "since": "6.0.0",
+   "changes": [
+    "v7.0.0: renamed from Cyber Resilience Act Proposal",
+    "v7.0.0: definition changed"
+   ]
+  },
+  "id-3027a19679fb4ecba4ea394a44004460": {
+   "since": "7.0.0",
+   "changes": []
+  },
+  "id-302bc816a6c544a5835e99e552acb7dc": {
+   "since": "6.0.0",
+   "changes": []
+  },
+  "id-34fb8b0916234d0d9c3334e6b1d47333": {
+   "since": "6.0.0",
+   "changes": [
+    "v7.0.0: renamed from Cyber Solidarity Act Proposal",
+    "v7.0.0: definition changed"
+   ]
+  },
+  "id-36e44ea00eb0476ea3a273018f525c53": {
+   "since": "6.0.0",
+   "changes": []
+  },
+  "id-39b19b96761b497db0b96c0e845b1f7d": {
+   "since": "6.0.0",
+   "changes": []
+  },
+  "id-3b71f01097a140e7ad1b7955dfee4c1e": {
+   "since": "7.0.0",
+   "changes": []
+  },
+  "id-3cd60e22267e47af9fb267757e47af7a": {
+   "since": "6.0.0",
+   "changes": [
+    "v7.0.0: renamed from Commission Recommendation 87/598/EEC of 8 December 1987"
+   ]
+  },
+  "id-40b843865fae4108821e198add722758": {
+   "since": "6.0.0",
+   "changes": []
+  },
+  "id-43141821c1a743aaa17822a8c011ba2a": {
+   "since": "6.0.0",
+   "changes": []
+  },
+  "id-47c5a46fecb442cf9859951abd149566": {
+   "since": "6.0.0",
+   "changes": [
+    "v7.0.0: renamed from Directive (EU) 2018/1972 of the European Parliament and of the Council of 11 December 2018"
+   ]
+  },
+  "id-4b08630600ca45d2bd3b60440f5f3294": {
+   "since": "6.0.0",
+   "changes": [
+    "v6.0.1: definition changed"
+   ]
+  },
+  "id-4beee4c97c0d46bab886f1f21de65d20": {
+   "since": "6.0.0",
+   "changes": [
+    "v6.0.1: definition changed"
+   ]
+  },
+  "id-4d4aa5e6a9b8413d8bc4bcbb6ad32b3d": {
+   "since": "6.0.0",
+   "changes": [
+    "v7.0.0: renamed from Directive 2014/24/EU of the European Parliament and of the Council of 26 February 2014"
+   ]
+  },
+  "id-4fa1ee7f61fa496aa66ce39904fb991d": {
+   "since": "6.0.0",
+   "changes": []
+  },
+  "id-549598ca657d4067a366a51b457c61fd": {
+   "since": "6.0.0",
+   "changes": []
+  },
+  "id-5662ed2c74954fe5b99a75669294b475": {
+   "since": "6.0.0",
+   "changes": [
+    "v7.0.0: renamed from Directive (EU) 2019/770 of the European Parliament and of the Council of 20 May 2019"
+   ]
+  },
+  "id-5774f0c1bb18418db59b2fda89f17e49": {
+   "since": "6.0.0",
+   "changes": []
+  },
+  "id-58b162870b9a4279af9a0585aa30c070": {
+   "since": "6.0.0",
+   "changes": []
+  },
+  "id-5e7dbc82540e417cb6eb4651516dc0c1": {
+   "since": "7.0.0",
+   "changes": []
+  },
+  "id-5ef26d7a372b4036a5685cbd74cc2ae7": {
+   "since": "6.0.0",
+   "changes": [
+    "v7.0.0: renamed from Artificial Intelligence Act Proposal",
+    "v7.0.0: definition changed"
+   ]
+  },
+  "id-5fc67ab5e3be414c9bd02613bda9f825": {
+   "since": "6.0.0",
+   "changes": []
+  },
+  "id-607af5fe7b114b90821d2e45dbe74bd6": {
+   "since": "7.0.0",
+   "changes": []
+  },
+  "id-637a1b7e35174a19937ce9e3ad4f2d4c": {
+   "since": "6.0.0",
+   "changes": []
+  },
+  "id-65fc23a7b0574733b22b8992d85f7c84": {
+   "since": "7.0.0",
+   "changes": []
+  },
+  "id-6686d7733f6640498fe2c9865975cf29": {
+   "since": "6.0.0",
+   "changes": []
+  },
+  "id-6785766f34d64cdb98bbad39b0e02fd5": {
+   "since": "6.0.0",
+   "changes": []
+  },
+  "id-695682f590c74b1382fcccf1bc2e7c4c": {
+   "since": "6.0.0",
+   "changes": []
+  },
+  "id-6ac42b4c6c534ddf97eb7dda21e1377b": {
+   "since": "6.0.0",
+   "changes": []
+  },
+  "id-6b2d7481a76f4b4ea10d96e101233b4c": {
+   "since": "6.0.0",
+   "changes": []
+  },
+  "id-6ea145ec22ac438b9bbd6ac20c397eec": {
+   "since": "6.0.0",
+   "changes": [
+    "v7.0.0: renamed from Directive 2000/31/EC of the European Parliament and of the Council of 8 June 2000"
+   ]
+  },
+  "id-728f45f87315434ca73e48b63054ff5a": {
+   "since": "6.0.0",
+   "changes": []
+  },
+  "id-7424a2fc9fe74ab5904a47e4f6be272c": {
+   "since": "6.0.0",
+   "changes": []
+  },
+  "id-756d6f268f1b416bb2b5ccf60fd1cab9": {
+   "since": "6.0.0",
+   "changes": []
+  },
+  "id-76381753446b49b0924c54a3613211dc": {
+   "since": "7.0.0",
+   "changes": []
+  },
+  "id-76a8f738f22045679625b64a9a0bb2dd": {
+   "since": "6.0.0",
+   "changes": []
+  },
+  "id-77ce19ac309d45188ea673039997b6d5": {
+   "since": "6.0.0",
+   "changes": [
+    "v7.0.0: renamed from Regulation (EU) 2018/302 of the European Parliament and of the Council of 28 February 2018"
+   ]
+  },
+  "id-78bf2fa52d2c48739017845941342244": {
+   "since": "6.0.0",
+   "changes": []
+  },
+  "id-78dacf9928e045468b2e9a198a090ba3": {
+   "since": "6.0.0",
+   "changes": []
+  },
+  "id-7950db81193d4bfeb9b3318d5d54916b": {
+   "since": "6.0.0",
+   "changes": []
+  },
+  "id-7d5a011b3a5d48afbf53dd875db40f54": {
+   "since": "6.0.0",
+   "changes": [
+    "v7.0.0: renamed from Declaration for the Future of Internet"
+   ]
+  },
+  "id-8304b4005b324780bb9c5c68c7e61a7e": {
+   "since": "7.0.0",
+   "changes": []
+  },
+  "id-8a022651d16a4b4cbae5efcad361c17d": {
+   "since": "6.0.0",
+   "changes": []
+  },
+  "id-8a99735847984ae7a643087dae29c6df": {
+   "since": "6.0.0",
+   "changes": []
+  },
+  "id-8da25f382432484a9c7085496602dee0": {
+   "since": "7.0.0",
+   "changes": []
+  },
+  "id-8e67b39de11344f6aa209b08263874bd": {
+   "since": "6.0.0",
+   "changes": []
+  },
+  "id-8e8cca9ca4a546cfaa9611ce84121cf1": {
+   "since": "6.0.0",
+   "changes": []
+  },
+  "id-8e8eb3a0292f4bbdbf738eb487d5280c": {
+   "since": "6.0.0",
+   "changes": [
+    "v7.0.0: renamed from European Interoperability Framework - Implementation Strategy COM/2017/0134 final",
+    "v7.0.0: definition changed"
+   ]
+  },
+  "id-8f8d9cf3bef7415f81a3ad700470f8e8": {
+   "since": "7.0.0",
+   "changes": []
+  },
+  "id-915151f49cce4d179818d5d95f025cd2": {
+   "since": "6.0.0",
+   "changes": [
+    "v7.0.0: renamed from Directive (EU) 2016/2102 of the European Parliament and of the Council of 26 October 2016"
+   ]
+  },
+  "id-91650330e9414c1aa16666b2981ddabd": {
+   "since": "6.0.0",
+   "changes": []
+  },
+  "id-9335eea4b1b841e7a9cbed4b2b455261": {
+   "since": "6.0.0",
+   "changes": []
+  },
+  "id-937680ceb39a4b90b1e3665e3ebe8b11": {
+   "since": "6.0.0",
+   "changes": []
+  },
+  "id-93908cfbb232475e9c056804517fc22c": {
+   "since": "6.0.0",
+   "changes": []
+  },
+  "id-9733f80c68ef41fcade8293b977b8021": {
+   "since": "7.0.0",
+   "changes": []
+  },
+  "id-9c9e3755deb44dd7a0abaa29061c5c2d": {
+   "since": "6.0.0",
+   "changes": []
+  },
+  "id-9e9ad2b68aab4f1089cc802659e99118": {
+   "since": "7.0.0",
+   "changes": []
+  },
+  "id-a2beb90ea3ef495fb8d45de0212a52e3": {
+   "since": "6.0.0",
+   "changes": []
+  },
+  "id-a8bc51db18d84b9c8d70da1f6f53ad56": {
+   "since": "6.0.0",
+   "changes": []
+  },
+  "id-aa0c1461d2b24df2abad49c68d2c6bef": {
+   "since": "6.0.0",
+   "changes": [
+    "v7.0.0: renamed from Regulation (EU) 2018/644 of the European Parliament and of the Council of 18 April 2018"
+   ]
+  },
+  "id-b1873a34520c48e0b4cc9cdc203da15c": {
+   "since": "6.0.0",
+   "changes": []
+  },
+  "id-b206544e7382445899a46cbc1ee76c63": {
+   "since": "6.0.0",
+   "changes": [
+    "v7.0.0: renamed from Digital Markets Act",
+    "v7.0.0: definition changed"
+   ]
+  },
+  "id-b58f102b27fa4942a24b6c314617e10e": {
+   "since": "6.0.0",
+   "changes": []
+  },
+  "id-b7f1dee1e1ca4ddc88983d269f290fe4": {
+   "since": "6.0.0",
+   "changes": []
+  },
+  "id-bbf50773f460450f8b0027299b2a1ea8": {
+   "since": "6.0.0",
+   "changes": [
+    "v6.1.0: renamed from Interoperable Europe Act Proposal",
+    "v6.1.0: definition changed",
+    "v7.0.0: renamed from Interoperable Europe Act",
+    "v7.0.0: definition changed"
+   ]
+  },
+  "id-bf830806bb5249de8a36237852e6aff2": {
+   "since": "6.0.0",
+   "changes": [
+    "v7.0.0: renamed from Directive (EU) 2022/2555 of the European Parliament and of the Council of 14 December 2022"
+   ]
+  },
+  "id-c0c5902a22d04810b293377fc7d2094b": {
+   "since": "6.0.0",
+   "changes": [
+    "v7.0.0: renamed from Regulation (EU) 2018/1807 of the European Parliament and of the Council of 14 November 2018"
+   ]
+  },
+  "id-c100f0bdfcc14f158c599cee89243be2": {
+   "since": "6.0.0",
+   "changes": []
+  },
+  "id-c4f6226b0a364f929b32dde7386d5f81": {
+   "since": "7.0.0",
+   "changes": []
+  },
+  "id-c655ea252d764180a87a205e4ed98809": {
+   "since": "6.0.0",
+   "changes": [
+    "v7.0.0: renamed from Regulation (EU) 2016/679 of the European Parliament and of the Council of 27 April 2016"
+   ]
+  },
+  "id-c81936d7f2be4962afe0eb5b1988077f": {
+   "since": "7.0.0",
+   "changes": []
+  },
+  "id-c819f93ca9ae4f61b44b279ca5043747": {
+   "since": "7.0.0",
+   "changes": []
+  },
+  "id-cd883286957a44ea985fee0727e2f966": {
+   "since": "6.0.0",
+   "changes": [
+    "v7.0.0: renamed from Open Data Directive"
+   ]
+  },
+  "id-cdca277956ca4afdac1b5b7c15af9729": {
+   "since": "7.0.0",
+   "changes": []
+  },
+  "id-d288d9a9758f48b192e6f8a4ce0e46db": {
+   "since": "6.0.0",
+   "changes": [
+    "v7.0.0: renamed from Data Governance Act"
+   ]
+  },
+  "id-d598a38d11de40aab9f81ada7f597488": {
+   "since": "6.0.0",
+   "changes": []
+  },
+  "id-d9e615e94c0c4dd9bdefebc40630443b": {
+   "since": "7.0.0",
+   "changes": []
+  },
+  "id-da88cd41c3a148b885c733dc09fca661": {
+   "since": "6.0.0",
+   "changes": []
+  },
+  "id-dbc07cb62b064a849bd72de5c86c7756": {
+   "since": "6.0.0",
+   "changes": []
+  },
+  "id-dbdca452f00b47d19d4b412127118735": {
+   "since": "7.0.0",
+   "changes": []
+  },
+  "id-dc00fd34687a48e7ad7fc59c8d6fec19": {
+   "since": "6.0.0",
+   "changes": []
+  },
+  "id-ddd5298b35974d8081b6f0d38a54a891": {
+   "since": "6.0.0",
+   "changes": []
+  },
+  "id-dfcc62f117414f2190468f592114527a": {
+   "since": "7.0.0",
+   "changes": []
+  },
+  "id-e4269c27d0f549a1b7e39ccfb5830ae1": {
+   "since": "6.0.0",
+   "changes": [
+    "v7.0.0: renamed from Data Act Proposal",
+    "v7.0.0: definition changed"
+   ]
+  },
+  "id-e690a4e03ccb4c1dacb943b61746d42e": {
+   "since": "6.0.0",
+   "changes": []
+  },
+  "id-e73d65927833494c882c3724705f8baa": {
+   "since": "6.0.0",
+   "changes": [
+    "v7.0.0: renamed from Directive (EU) 2015/2366 of the European Parliament and of the Council of 25 November 2015"
+   ]
+  },
+  "id-e7dd59ad6da94610a3d8853e074ea2b1": {
+   "since": "6.0.0",
+   "changes": []
+  },
+  "id-ee8fb200581245a38fd2a5cb4e60734b": {
+   "since": "6.0.0",
+   "changes": []
+  },
+  "id-f0943480890046ebb51324e30703db05": {
+   "since": "7.0.0",
+   "changes": []
+  },
+  "id-f1a46b2007814042932b18e58d2ef139": {
+   "since": "6.0.0",
+   "changes": []
+  },
+  "id-f1ea3885b08d47daa76bea3157e0bd20": {
+   "since": "7.0.0",
+   "changes": []
+  },
+  "id-f2701bd2162849449d6d064de841cdbd": {
+   "since": "6.0.0",
+   "changes": [
+    "v7.0.0: renamed from Directive 2014/55/EU of the European Parliament and of the Council of 16 April 2014"
+   ]
+  },
+  "id-f4dda2766a34449e853654a5091df79b": {
+   "since": "6.0.0",
+   "changes": []
+  },
+  "id-f590f597a6bb40ab810f0d95963de893": {
+   "since": "7.0.0",
+   "changes": []
+  },
+  "id-f67c9ab50f4046a29401991a2c1e3631": {
+   "since": "6.0.0",
+   "changes": [
+    "v7.0.0: renamed from Directive (EU) 2016/97 of the European Parliament and of the Council of 20 January 2016"
+   ]
+  },
+  "id-f6b1705ae62345f19a95572b9c8347e7": {
+   "since": "6.0.0",
+   "changes": []
+  },
+  "id-f6f8213f3fab43f597752be28aba5e27": {
+   "since": "7.0.0",
+   "changes": []
+  },
+  "id-fc33d18edb6d4ab7ab0c745faffb5fcb": {
+   "since": "6.0.0",
+   "changes": []
+  },
+  "id-0f4f023733a242e095bd0e3d9b7e7b1f": {
+   "since": "6.0.0",
+   "changes": []
+  },
+  "id-90f7412354f9414abfc7424f98644cf6": {
+   "since": "6.0.0",
+   "changes": []
+  },
+  "id-ad1355261bbe41a2a674c5b2d63f18ca": {
+   "since": "6.0.0",
+   "changes": []
+  },
+  "id-bf08dfd950444fccae6ce07bec2dce87": {
+   "since": "6.0.0",
+   "changes": []
+  },
+  "id-dfb1ba025a3f4f4887e26d8796dbf468": {
+   "since": "6.0.0",
+   "changes": []
+  },
+  "id-070bd32664bb491e97d3be7d07d7de14": {
+   "since": "6.0.0",
+   "changes": []
+  },
+  "id-892ac6a489cb43418e3930c16482aa87": {
+   "since": "6.0.0",
+   "changes": []
+  },
+  "id-cfa041de661c473eb61a3727dde20d2b": {
+   "since": "6.0.0",
+   "changes": []
+  },
+  "id-d603d0f34b964f8e9e14f416e4f4169c": {
+   "since": "6.0.0",
+   "changes": []
+  },
+  "id-f71d015148a24166a84fc5bea2e25837": {
+   "since": "6.0.0",
+   "changes": []
+  },
+  "id-003a9908ed5244e586ca81ad119c550a": {
+   "since": "6.1.0",
+   "changes": []
+  },
+  "id-00faeb08c8cb4af19a96dcaafb7dadf3": {
+   "since": "6.0.0",
+   "changes": []
+  },
+  "id-01406f38f9f64a108225045c7a9e3d03": {
+   "since": "6.0.0",
+   "changes": [
+    "v6.1.0: definition changed"
+   ]
+  },
+  "id-01698b6e94124f5a93d3c9312e6ebe1c": {
+   "since": "7.0.0",
+   "changes": []
+  },
+  "id-03aa81bff49e488d8e0b4bbd270eca22": {
+   "since": "6.0.0",
+   "changes": [
+    "v6.0.1: definition changed",
+    "v6.1.0: definition changed"
+   ]
+  },
+  "id-071e97425ccc44de9646ea1ad98be489": {
+   "since": "6.0.0",
+   "changes": []
+  },
+  "id-07aa1c6256b04e1f8f22b29eab261f6b": {
+   "since": "7.0.0",
+   "changes": []
+  },
+  "id-07b05ce1416343e7b870c134f20a7bd5": {
+   "since": "6.0.0",
+   "changes": []
+  },
+  "id-08306e43592d4838acf8ba6f07d9047a": {
+   "since": "6.0.0",
+   "changes": []
+  },
+  "id-088c5dc503784889895adb5509964e8b": {
+   "since": "6.0.0",
+   "changes": []
+  },
+  "id-0a2279f2a5d443709fcc15dcd9a11363": {
+   "since": "7.0.0",
+   "changes": []
+  },
+  "id-0aebb3cda3ab4d6b90066b56af7999ee": {
+   "since": "6.1.0",
+   "changes": []
+  },
+  "id-0b2ecb7c9c3c4b0fbf9b95b66b48d631": {
+   "since": "6.1.0",
+   "changes": []
+  },
+  "id-0ccdba9b820d4af284b9bba728ebafc0": {
+   "since": "6.0.0",
+   "changes": []
+  },
+  "id-0d300a64897742bd84e52135c7fdf4d4": {
+   "since": "6.0.0",
+   "changes": []
+  },
+  "id-0dea1e35b7de4614a00621b2f1d11a18": {
+   "since": "6.0.1",
+   "changes": []
+  },
+  "id-0f9b4bc7595948aa8e71004cda30e703": {
+   "since": "6.0.0",
+   "changes": []
+  },
+  "id-1461d8a168a443d4bba1a343f65c5958": {
+   "since": "6.0.0",
+   "changes": [
+    "v6.0.1: definition changed",
+    "v6.1.0: renamed from Constraints, Assumptions and Decisions",
+    "v6.1.0: definition changed"
+   ]
+  },
+  "id-147d4bd4fcf8466f876626c8d55ada1c": {
+   "since": "6.0.0",
+   "changes": []
+  },
+  "id-15cd0c5ce9e94aee96cece65e2b987de": {
+   "since": "6.0.0",
+   "changes": []
+  },
+  "id-163394a48fa246b2a33c4fffca19640e": {
+   "since": "7.0.0",
+   "changes": []
+  },
+  "id-173da3c093814ef4bfb91aeb433adcad": {
+   "since": "6.0.0",
+   "changes": []
+  },
+  "id-1a422cc5076e480db497793fea533e87": {
+   "since": "6.0.0",
+   "changes": []
+  },
+  "id-1b1f623906f7482787168061bae862d8": {
+   "since": "6.0.0",
+   "changes": []
+  },
+  "id-1bef677b1ab84cd492d9f81aadc087d5": {
+   "since": "6.0.0",
+   "changes": []
+  },
+  "id-1d2109d2195041f4a5119eb0767943f1": {
+   "since": "7.0.0",
+   "changes": []
+  },
+  "id-1ef948ceb8d2440d9cf843b26abf48b0": {
+   "since": "7.0.0",
+   "changes": []
+  },
+  "id-21e31e6f67dc446db73e777140069f8e": {
+   "since": "6.0.0",
+   "changes": []
+  },
+  "id-2303b2e3bd6e4f3e950ae9e79bd81009": {
+   "since": "6.0.0",
+   "changes": []
+  },
+  "id-237ad354d33f437589d75c66979fc774": {
+   "since": "6.0.0",
+   "changes": [
+    "v7.0.0: renamed from Workflow Orchestration Infrastructure Enablers",
+    "v7.0.0: definition changed"
+   ]
+  },
+  "id-25032d1c822c42feb024bf24e399c89e": {
+   "since": "6.0.0",
+   "changes": []
+  },
+  "id-25398b5d11774335825b6e54642f55a5": {
+   "since": "6.0.0",
+   "changes": []
+  },
+  "id-253d5b1af3d14a1db19a49b1fb09ac20": {
+   "since": "6.0.0",
+   "changes": [
+    "v6.1.0: definition changed"
+   ]
+  },
+  "id-277243a7ecf54c38ba4785214c2e9de9": {
+   "since": "7.0.0",
+   "changes": []
+  },
+  "id-27a5e38f71c849c5852102bb91a5deec": {
+   "since": "6.0.0",
+   "changes": []
+  },
+  "id-280d00b3ba894a5f9c6391551d1ef42b": {
+   "since": "6.0.0",
+   "changes": []
+  },
+  "id-28e31d31e53b42e39950d258075a5383": {
+   "since": "6.0.0",
+   "changes": []
+  },
+  "id-29bbd359c03b4edeb622fde85e883c50": {
+   "since": "6.0.0",
+   "changes": []
+  },
+  "id-2aeb3b3a954e4414879f593f96e8f232": {
+   "since": "6.0.0",
+   "changes": [
+    "v6.1.0: definition changed"
+   ]
+  },
+  "id-2bb805a54bf743bbae45e97f290384fd": {
+   "since": "6.0.0",
+   "changes": []
+  },
+  "id-2cef70269a1c4abba76acedbe7dea1d2": {
+   "since": "6.0.0",
+   "changes": []
+  },
+  "id-2e6d70442cc64110888d5cb06aa60c62": {
+   "since": "6.0.0",
+   "changes": []
+  },
+  "id-2e87c2fa283642cc946f6afa4333806b": {
+   "since": "6.0.0",
+   "changes": [
+    "v6.1.0: definition changed"
+   ]
+  },
+  "id-3172146315d0492b8723151fb7053bd7": {
+   "since": "6.0.0",
+   "changes": []
+  },
+  "id-318a82a1a74f4bd7be88ac2318396d68": {
+   "since": "6.0.0",
+   "changes": []
+  },
+  "id-330a707f03f2458faae897e43da6a2b3": {
+   "since": "6.0.0",
+   "changes": []
+  },
+  "id-35a971b92f324cda953c04449bece5c9": {
+   "since": "7.0.0",
+   "changes": []
+  },
+  "id-35d978361e154d50b994e1d34b891857": {
+   "since": "7.0.0",
+   "changes": []
+  },
+  "id-368b4b8e3ce9468fbd719c7ca9f18385": {
+   "since": "6.0.0",
+   "changes": []
+  },
+  "id-36bcce4312bc4de2b7cb2a8954f72e40": {
+   "since": "6.0.0",
+   "changes": []
+  },
+  "id-381c3061d7674ac6baed932ab29a8144": {
+   "since": "7.0.0",
+   "changes": []
+  },
+  "id-3883d46302e84f1db9423d7f08ef4f02": {
+   "since": "6.0.0",
+   "changes": []
+  },
+  "id-388de92fa20c4d15b9de494a88d6c5b4": {
+   "since": "6.0.0",
+   "changes": []
+  },
+  "id-3f890e6e186f4d2a8bf4e888dccf8df2": {
+   "since": "6.0.0",
+   "changes": []
+  },
+  "id-4131b68441c54281b85d7c2b5c416a1b": {
+   "since": "6.0.0",
+   "changes": []
+  },
+  "id-41a6a818aca44972ad895cee91c73c82": {
+   "since": "6.0.0",
+   "changes": [
+    "v6.1.0: definition changed"
+   ]
+  },
+  "id-42a7daa9e3e04bc497a2788e33f9ed9b": {
+   "since": "6.0.0",
+   "changes": []
+  },
+  "id-47e0a3c2fad9498cafd2c4ed5e8f8af5": {
+   "since": "6.0.0",
+   "changes": []
+  },
+  "id-4822de1892214dbd8bacee49efc513df": {
+   "since": "6.0.0",
+   "changes": []
+  },
+  "id-48879573c0d8460e943686e64465cfae": {
+   "since": "6.0.0",
+   "changes": [
+    "v6.1.0: definition changed"
+   ]
+  },
+  "id-4b9dfff30ab641f38f4601b5faed0428": {
+   "since": "6.0.0",
+   "changes": []
+  },
+  "id-52dc4d00233441ac80f53e6f6b4b584a": {
+   "since": "6.0.0",
+   "changes": []
+  },
+  "id-53434c3ed9f147208540ac628b07c386": {
+   "since": "6.0.0",
+   "changes": []
+  },
+  "id-553fa6d7c980427bb36a1192008ee6ba": {
+   "since": "6.0.0",
+   "changes": []
+  },
+  "id-56e554956baf41fd870ae26e4ced3523": {
+   "since": "6.0.0",
+   "changes": [
+    "v6.1.0: definition changed"
+   ]
+  },
+  "id-591ff16a79c845e2b4d06981ee1e98fe": {
+   "since": "6.0.0",
+   "changes": [
+    "v6.1.0: definition changed"
+   ]
+  },
+  "id-5943f93a6c1947fea44cdfc92b8bd5e6": {
+   "since": "6.0.0",
+   "changes": []
+  },
+  "id-59a3b07711aa4d55ba9bf2c4c3042668": {
+   "since": "6.0.0",
+   "changes": []
+  },
+  "id-5a3656042648403e9ae0256838c76915": {
+   "since": "6.0.1",
+   "changes": []
+  },
+  "id-5da2adbef1364df5b3d6ebfa6d21c713": {
+   "since": "6.0.0",
+   "changes": []
+  },
+  "id-5e00ad9ca1274ad3904daeadf39a0a06": {
+   "since": "6.0.0",
+   "changes": []
+  },
+  "id-5f89e83e1a9c4e6bb0c71dc6399a86b3": {
+   "since": "6.0.0",
+   "changes": []
+  },
+  "id-635020f406aa4df4b59e31fa12f3ffb2": {
+   "since": "6.0.0",
+   "changes": []
+  },
+  "id-64699ae9cf3b403880b867c27908f0d5": {
+   "since": "6.0.0",
+   "changes": []
+  },
+  "id-664d0fe13e114a3482b85630b87632f0": {
+   "since": "6.0.0",
+   "changes": []
+  },
+  "id-677a5c7caf374db5b7ff502e72089a6d": {
+   "since": "6.0.0",
+   "changes": []
+  },
+  "id-68e47de4fd254d109756220c9d519aac": {
+   "since": "6.1.0",
+   "changes": []
+  },
+  "id-6bf70ed65a75435db76ed6b062249a88": {
+   "since": "6.0.0",
+   "changes": [
+    "v6.0.1: renamed from Business Agnostic Digital Business Capabilities Catalogue",
+    "v6.0.1: definition changed"
+   ]
+  },
+  "id-6c0de37c062e435e96040cb22c9b0d6c": {
+   "since": "6.0.0",
+   "changes": []
+  },
+  "id-6d46bb026516413bae292cfe182b4be2": {
+   "since": "6.0.0",
+   "changes": []
+  },
+  "id-6eb3de50b960434ca85607ba1923f396": {
+   "since": "6.0.0",
+   "changes": []
+  },
+  "id-6fbdbec6043645049616488e42922371": {
+   "since": "6.0.0",
+   "changes": []
+  },
+  "id-7134fbe2330d49afb54006442c4cdf76": {
+   "since": "6.0.0",
+   "changes": [
+    "v6.1.0: definition changed"
+   ]
+  },
+  "id-726afdd8c9bc4310b5dd5d2255093079": {
+   "since": "6.0.0",
+   "changes": []
+  },
+  "id-7394e884a6134184bbb5730e70be6891": {
+   "since": "6.0.0",
+   "changes": []
+  },
+  "id-73be6174a49b447ab2808891b77760db": {
+   "since": "6.0.0",
+   "changes": []
+  },
+  "id-73fbb878b3da4309984398815e89df30": {
+   "since": "6.0.0",
+   "changes": []
+  },
+  "id-7791c1aa87ca4c6bae3cbb8319c55e7c": {
+   "since": "6.0.0",
+   "changes": []
+  },
+  "id-7925101a69cb4af4b07ce963643a1922": {
+   "since": "6.0.1",
+   "changes": []
+  },
+  "id-7a75d6624d2d406eb6a439b2775756c8": {
+   "since": "6.0.0",
+   "changes": []
+  },
+  "id-7c93fceaafa94f238017b263493836a7": {
+   "since": "6.0.0",
+   "changes": [
+    "v7.0.0: renamed from Digital Public Service Operation Principle Catalogue"
+   ]
+  },
+  "id-7daf1a0010a4472093abbc42779a2611": {
+   "since": "6.0.0",
+   "changes": []
+  },
+  "id-7e5690f1868849f7a910691227ad4424": {
+   "since": "6.0.0",
+   "changes": []
+  },
+  "id-7e8edfaa980840ae95de9adfe5cac448": {
+   "since": "6.0.0",
+   "changes": []
+  },
+  "id-7f933f8dcd09425d96ec90b2ca674481": {
+   "since": "6.1.0",
+   "changes": []
+  },
+  "id-7fb46465880c4c699c0ab620de5299f7": {
+   "since": "6.0.0",
+   "changes": []
+  },
+  "id-804ab3a8f837427fae7b48e4b034f801": {
+   "since": "6.0.0",
+   "changes": []
+  },
+  "id-82e7e90cec6e4f7ba4514dec5fb6139d": {
+   "since": "7.0.0",
+   "changes": []
+  },
+  "id-852bda9569f145589bd1a8f9295e8115": {
+   "since": "6.0.0",
+   "changes": []
+  },
+  "id-8546f32c10634915a05b03ea9f3fd025": {
+   "since": "6.0.0",
+   "changes": []
+  },
+  "id-85ab5c90a5454be98d3910b246566977": {
+   "since": "6.0.0",
+   "changes": []
+  },
+  "id-8675436b183744aaa41ded3f0ad063ea": {
+   "since": "6.0.0",
+   "changes": []
+  },
+  "id-8839565fc20f424285a122d80acd595f": {
+   "since": "6.0.0",
+   "changes": []
+  },
+  "id-89073caaca77448cb5b4e4581324e1a0": {
+   "since": "6.0.0",
+   "changes": []
+  },
+  "id-89a278e87d23450690be2067939c1136": {
+   "since": "7.0.0",
+   "changes": []
+  },
+  "id-8a2936716ee04f06a573f599f1c49323": {
+   "since": "6.0.0",
+   "changes": []
+  },
+  "id-8c8db734813d459d9d97d743ad0e0218": {
+   "since": "6.0.0",
+   "changes": []
+  },
+  "id-8ea96a1157af45578cc256ff66aa4952": {
+   "since": "6.0.0",
+   "changes": []
+  },
+  "id-8f7794b5c0764e4e9b9930bf357e5437": {
+   "since": "6.0.0",
+   "changes": []
+  },
+  "id-8fe62caca4f647f3b266b9bd61f21dec": {
+   "since": "6.0.0",
+   "changes": [
+    "v6.1.0: definition changed"
+   ]
+  },
+  "id-9263c9fcf983424f89e599feeaee472a": {
+   "since": "6.1.0",
+   "changes": []
+  },
+  "id-94a05c1009114f23ad15187364459a97": {
+   "since": "6.0.0",
+   "changes": []
+  },
+  "id-94ee159c467b476085e99857b1fe3c81": {
+   "since": "6.0.0",
+   "changes": []
+  },
+  "id-98eabbb4de724669998c3f06e52c59ce": {
+   "since": "6.0.0",
+   "changes": []
+  },
+  "id-9a04f706bb8c478593719d827d8905fc": {
+   "since": "6.0.0",
+   "changes": []
+  },
+  "id-9ad78ac0130143f68fbbd53c1b5dd709": {
+   "since": "7.0.0",
+   "changes": []
+  },
+  "id-9df08ad015d747ad8ef30ac22cf2cf4b": {
+   "since": "6.0.0",
+   "changes": [
+    "v6.0.1: renamed from Business Agnostic Data Management Digital Business Capability Catalogue",
+    "v6.0.1: definition changed"
+   ]
+  },
+  "id-9f0e6390403a46dd9910b86162b8ec7b": {
+   "since": "7.0.0",
+   "changes": []
+  },
+  "id-9fe8c3aa0def44c58dedcaac18ff3f96": {
+   "since": "7.0.0",
+   "changes": []
+  },
+  "id-a0c36cd57fa5413f8614a26a1a7a9279": {
+   "since": "6.0.0",
+   "changes": []
+  },
+  "id-a0e1718ffb3e40158d658cb10da4bc95": {
+   "since": "6.0.0",
+   "changes": []
+  },
+  "id-a3d6634bd19d4b22a10961f930c8d2fe": {
+   "since": "6.0.0",
+   "changes": []
+  },
+  "id-a6252fe04f384316acd1aa1f01fcc442": {
+   "since": "6.0.0",
+   "changes": []
+  },
+  "id-a97954444c6a4d5ea7562684d1b7a3e1": {
+   "since": "6.0.0",
+   "changes": []
+  },
+  "id-aa0a7552790b4c41a44c05c74781d4d5": {
+   "since": "6.0.0",
+   "changes": []
+  },
+  "id-aba98bc7232e4c3380fd22a87d8451a3": {
+   "since": "6.0.0",
+   "changes": []
+  },
+  "id-ad42e56840714bdba0e8e5da1f4957c9": {
+   "since": "6.0.0",
+   "changes": []
+  },
+  "id-ad6b62991813431094bf36f730f6a609": {
+   "since": "6.0.0",
+   "changes": []
+  },
+  "id-b071e20e93a34ad4bc26727e1dc65fb9": {
+   "since": "6.0.0",
+   "changes": []
+  },
+  "id-b46c0438ab084acaa806fee2a8cbee31": {
+   "since": "6.0.0",
+   "changes": []
+  },
+  "id-b6a319ee4b6543d5a10810506b9075bf": {
+   "since": "6.0.0",
+   "changes": []
+  },
+  "id-bd9b93e8c534418d8e567e7cbbfb72e5": {
+   "since": "6.0.0",
+   "changes": []
+  },
+  "id-be18f822dd8945f2a7cee2c25007e495": {
+   "since": "6.0.0",
+   "changes": [
+    "v6.1.0: definition changed"
+   ]
+  },
+  "id-bf4f73d5acf544f38362b31ec2375b3c": {
+   "since": "7.0.0",
+   "changes": []
+  },
+  "id-c04fe039a2164ca8b462038c76b314fb": {
+   "since": "6.0.0",
+   "changes": []
+  },
+  "id-c08cddf6d62b45b1ac56b9df34640f64": {
+   "since": "6.0.0",
+   "changes": [
+    "v6.1.0: definition changed"
+   ]
+  },
+  "id-c0f740667423400baa4b44777e7791a9": {
+   "since": "6.0.0",
+   "changes": []
+  },
+  "id-c109223415d048f89681a618dcc3461f": {
+   "since": "7.0.0",
+   "changes": []
+  },
+  "id-c143a493acab45a29caccc7aec2e8713": {
+   "since": "7.0.0",
+   "changes": []
+  },
+  "id-c241d0902be74c31a013bc2dc590533e": {
+   "since": "6.0.0",
+   "changes": []
+  },
+  "id-c6a1d5eea92e4516b56af7f22387f64c": {
+   "since": "6.0.0",
+   "changes": []
+  },
+  "id-c8fdfe1cf4bc4195959adae2ad6fef8b": {
+   "since": "6.0.0",
+   "changes": []
+  },
+  "id-c95cdca54b684dfd8ec3006e24a1a874": {
+   "since": "6.0.0",
+   "changes": [
+    "v6.1.0: definition changed"
+   ]
+  },
+  "id-c9fae40b5b4d4c8f939ed9203231255f": {
+   "since": "6.0.0",
+   "changes": []
+  },
+  "id-ca71fcbc22884871bb5f46641e73ae0e": {
+   "since": "6.0.0",
+   "changes": []
+  },
+  "id-cacb2c06a89b4b7d8b221728eb9296c3": {
+   "since": "6.0.0",
+   "changes": []
+  },
+  "id-cd2e535faefc4c2fafe931784f50136b": {
+   "since": "7.0.0",
+   "changes": []
+  },
+  "id-cfa6f7e52e70485ebd5dc43a1eb9c2c8": {
+   "since": "6.0.0",
+   "changes": []
+  },
+  "id-d0218dd7848a4d4b88382d97b8296ff9": {
+   "since": "6.0.0",
+   "changes": []
+  },
+  "id-d0e6167742104322b17c37be85d479f0": {
+   "since": "6.1.0",
+   "changes": []
+  },
+  "id-d1595fa073f040f196189dcdee705925": {
+   "since": "6.0.0",
+   "changes": [
+    "v6.1.0: definition changed"
+   ]
+  },
+  "id-d2f717ff2f314aaeb061e889de8d6431": {
+   "since": "7.0.0",
+   "changes": []
+  },
+  "id-d33f1f6abb764104b04d5e1bafae1d16": {
+   "since": "6.0.0",
+   "changes": []
+  },
+  "id-d634d54c38de4daba0efe4adb5516c0d": {
+   "since": "6.0.0",
+   "changes": [
+    "v6.1.0: definition changed"
+   ]
+  },
+  "id-dc78369c6e8243868ae3dc4b9e269685": {
+   "since": "6.0.0",
+   "changes": []
+  },
+  "id-dc7aab4e66f742578de6614f667038eb": {
+   "since": "6.0.0",
+   "changes": []
+  },
+  "id-dca80b5308314d8bafea80f769857a2b": {
+   "since": "6.1.0",
+   "changes": []
+  },
+  "id-df1c0f0259a14fb0a72af7ef3e9a9b86": {
+   "since": "6.0.0",
+   "changes": [
+    "v6.1.0: definition changed"
+   ]
+  },
+  "id-e1c905dfc8c9409689ac98a53941b701": {
+   "since": "7.0.0",
+   "changes": []
+  },
+  "id-e2acb0797f1147d98e600443231ec614": {
+   "since": "6.0.0",
+   "changes": []
+  },
+  "id-e49f1654beff442d91adfe75c61ebcde": {
+   "since": "6.0.0",
+   "changes": []
+  },
+  "id-e4b6d85315524249b71502e18d1783d0": {
+   "since": "6.0.0",
+   "changes": []
+  },
+  "id-e554d7a9ba044676ae5e9ce86a41d561": {
+   "since": "6.1.0",
+   "changes": []
+  },
+  "id-e5dfa8d89c2a446da6750851db375e72": {
+   "since": "6.0.0",
+   "changes": []
+  },
+  "id-e5e06a246a954ca39677efed69d55696": {
+   "since": "6.0.0",
+   "changes": []
+  },
+  "id-e6ab5537e6b74b828956c4376d3871dd": {
+   "since": "6.0.0",
+   "changes": []
+  },
+  "id-e792e616d73f431da2a85241b692de8a": {
+   "since": "6.0.0",
+   "changes": []
+  },
+  "id-e87ac485995441b188778484b944d13d": {
+   "since": "7.0.0",
+   "changes": []
+  },
+  "id-e8ce35fae36142ae8c6bb458ebf594b0": {
+   "since": "6.0.0",
+   "changes": []
+  },
+  "id-e975f6797f39436aa7cd094c0ac7ca97": {
+   "since": "7.0.0",
+   "changes": []
+  },
+  "id-eb163549c7224404b8220fc3c6e4d8a1": {
+   "since": "6.0.0",
+   "changes": [
+    "v6.0.1: definition changed",
+    "v6.1.0: definition changed"
+   ]
+  },
+  "id-ecabedd4427f47ffa3a4275ffc7765b4": {
+   "since": "7.0.0",
+   "changes": []
+  },
+  "id-eddcca3306114cc8babeeff482bd5446": {
+   "since": "6.0.0",
+   "changes": []
+  },
+  "id-f13f70f60141461fa64a83a25bb51cd3": {
+   "since": "6.0.0",
+   "changes": []
+  },
+  "id-f296180604274bde8dda1334eeb14aec": {
+   "since": "6.0.0",
+   "changes": []
+  },
+  "id-f3d6666c82544276a19a22648ba6e5e8": {
+   "since": "6.0.0",
+   "changes": []
+  },
+  "id-f5d65235c7ba49598e8805f04e99e05f": {
+   "since": "6.0.0",
+   "changes": []
+  },
+  "id-f6f6db98f86c458fb635988d35a27dbc": {
+   "since": "6.0.0",
+   "changes": []
+  },
+  "id-f826e008958e4dbc9a16ea52ee895dc7": {
+   "since": "6.1.0",
+   "changes": []
+  },
+  "id-fb5cf312adaa465da1ed5ed78d10e0ef": {
+   "since": "6.0.0",
+   "changes": []
+  },
+  "id-fc9502e644c64092b86b8fd3eea46c2c": {
+   "since": "6.0.0",
+   "changes": []
+  },
+  "id-fccbe14bbd3e41cab48169f506fdfed0": {
+   "since": "6.0.0",
+   "changes": []
+  },
+  "id-fd08cec5eea24ff793b5664d693aa729": {
+   "since": "6.0.0",
+   "changes": [
+    "v7.0.0: renamed from Digital Public Service Design Principle Catalogue"
+   ]
+  },
+  "id-fd8304aa030941bcab198a6fa7ea4db1": {
+   "since": "6.0.0",
+   "changes": [
+    "v6.1.0: definition changed"
+   ]
+  },
+  "id-fdeb045bf9c248648c3483d7cccaa70d": {
+   "since": "6.1.0",
+   "changes": []
+  },
+  "id-ffd489fbc24a49c6aa4089b5b6d5f6d1": {
+   "since": "6.0.0",
+   "changes": []
+  },
+  "id-98c55b7f49074b728d6ff4623765a4ed": {
+   "since": "6.0.0",
+   "changes": []
+  },
+  "id-b6de81f6fa2449cea496236242b1c307": {
+   "since": "6.0.0",
+   "changes": []
+  }
+ }
+}

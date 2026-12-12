@@ -1,0 +1,3747 @@
+{
+ "latest": "7.0.0",
+ "versions": [
+  "1.0.0",
+  "1.1.0",
+  "2.0.0",
+  "2.1.0",
+  "3.0.0",
+  "3.1.0",
+  "4.0.0",
+  "4.1.0",
+  "5.0.0",
+  "6.0.0",
+  "6.0.1",
+  "6.1.0",
+  "7.0.0"
+ ],
+ "elements": {
+  "id-9327f38737334ac88c28b5c5b549364f": {
+   "since": "5.0.0",
+   "changes": [
+    "v6.0.0: definition changed"
+   ]
+  },
+  "id-31a9b3c6-84c4-4916-96fd-6a1bbb2ef707": {
+   "since": "1.0.0",
+   "changes": [
+    "v1.1.0: definition changed",
+    "v2.0.0: definition changed",
+    "v2.1.0: definition changed",
+    "v3.0.0: type BusinessObject to CourseOfAction",
+    "v3.0.0: definition changed",
+    "v3.1.0: definition changed",
+    "v5.0.0: definition changed",
+    "v6.0.0: definition changed"
+   ]
+  },
+  "id-456982759d7b47029f532bac20ee28b6": {
+   "since": "6.0.0",
+   "changes": []
+  },
+  "id-c0ef893b8a414db28d38327e716881fe": {
+   "since": "5.0.0",
+   "changes": [
+    "v6.0.0: renamed from Digital Public Service Delivery Human Agent",
+    "v6.0.0: definition changed"
+   ]
+  },
+  "id-9941ddf398e745cb97d69910f30beaa7": {
+   "since": "5.0.0",
+   "changes": [
+    "v6.0.0: definition changed"
+   ]
+  },
+  "id-3bae579017b941569fe617b78e054c8c": {
+   "since": "7.0.0",
+   "changes": []
+  },
+  "id-4e53ce416c1f4490ace7258fad50b136": {
+   "since": "7.0.0",
+   "changes": []
+  },
+  "id-5cf5a9b0ac0d46b6bbe176fbe4859c9e": {
+   "since": "7.0.0",
+   "changes": []
+  },
+  "id-6ef466f35f834634894a6a52d3b746e2": {
+   "since": "5.0.0",
+   "changes": [
+    "v6.0.0: renamed from Digital Public Service Delivery",
+    "v6.0.0: definition changed"
+   ]
+  },
+  "id-ade5777510734f10b8e01471be2c9882": {
+   "since": "7.0.0",
+   "changes": []
+  },
+  "id-d00b06917c654d3ca8c14cc29d08c927": {
+   "since": "7.0.0",
+   "changes": []
+  },
+  "id-edda9b09ad8541b597e3b51e56faf88a": {
+   "since": "7.0.0",
+   "changes": []
+  },
+  "id-215f8b8038e54aef9769f626a657a469": {
+   "since": "5.0.0",
+   "changes": [
+    "v6.0.0: definition changed"
+   ]
+  },
+  "id-2a8fc43777f24211803007b9621d6664": {
+   "since": "6.0.0",
+   "changes": []
+  },
+  "id-8101b51e485b48158bec5d2074e335c2": {
+   "since": "6.0.0",
+   "changes": []
+  },
+  "id-991b554609b1425a9559627238a0c1fc": {
+   "since": "6.0.0",
+   "changes": []
+  },
+  "id-c8eb433432e944ae8b857ab0674bc843": {
+   "since": "6.0.0",
+   "changes": []
+  },
+  "id-dfdb4cf465564430be64071179374256": {
+   "since": "6.0.0",
+   "changes": []
+  },
+  "id-1c4240bcd2d24bc98c74f831523345dd": {
+   "since": "6.0.0",
+   "changes": []
+  },
+  "id-1da9d99afd8f47cfbb93bf8d4cd32c30": {
+   "since": "5.0.0",
+   "changes": [
+    "v6.0.0: definition changed"
+   ]
+  },
+  "id-2d6f43d3": {
+   "since": "1.0.0",
+   "changes": [
+    "v2.0.0: definition changed",
+    "v2.1.0: definition changed",
+    "v3.0.0: definition changed",
+    "v3.1.0: definition changed",
+    "v5.0.0: definition changed",
+    "v6.0.0: definition changed"
+   ]
+  },
+  "id-3349b067-ca0a-41c5-a0cb-6d5b8cf3875f": {
+   "since": "3.1.0",
+   "changes": [
+    "v5.0.0: definition changed",
+    "v6.0.0: definition changed"
+   ]
+  },
+  "id-3c837217": {
+   "since": "1.0.0",
+   "changes": [
+    "v2.0.0: definition changed",
+    "v2.1.0: definition changed",
+    "v3.0.0: definition changed",
+    "v3.1.0: definition changed",
+    "v5.0.0: definition changed",
+    "v6.0.0: definition changed"
+   ]
+  },
+  "id-50f9a012-8d44-4ac8-b5b9-1c6768ce8adc": {
+   "since": "4.0.0",
+   "changes": [
+    "v5.0.0: definition changed",
+    "v6.0.0: definition changed"
+   ]
+  },
+  "id-569d168f-0678-48d8-85fd-15b057f90920": {
+   "since": "4.0.0",
+   "changes": [
+    "v5.0.0: definition changed",
+    "v6.0.0: definition changed"
+   ]
+  },
+  "id-591e18ad-5985-4940-9249-2ec35f14d543": {
+   "since": "3.0.0",
+   "changes": [
+    "v3.1.0: definition changed",
+    "v5.0.0: definition changed",
+    "v6.0.0: definition changed"
+   ]
+  },
+  "id-611405d1-2aee-414d-ae25-857aa53091ac": {
+   "since": "3.0.0",
+   "changes": [
+    "v3.1.0: definition changed",
+    "v5.0.0: definition changed",
+    "v6.0.0: definition changed"
+   ]
+  },
+  "id-62d705543c6b484e9130265475f7d36f": {
+   "since": "6.0.0",
+   "changes": []
+  },
+  "id-71a0f56d-b7d3-4599-a2a5-a9816e6353e4": {
+   "since": "3.1.0",
+   "changes": [
+    "v5.0.0: definition changed",
+    "v6.0.0: definition changed"
+   ]
+  },
+  "id-78f3bd8a": {
+   "since": "2.0.0",
+   "changes": [
+    "v2.1.0: definition changed",
+    "v3.0.0: renamed from Security and Privacy Framework",
+    "v3.0.0: definition changed",
+    "v3.1.0: definition changed",
+    "v5.0.0: definition changed",
+    "v6.0.0: definition changed"
+   ]
+  },
+  "id-8b72c60c": {
+   "since": "1.0.0",
+   "changes": [
+    "v2.0.0: type Contract to BusinessObject",
+    "v2.0.0: definition changed",
+    "v2.1.0: definition changed",
+    "v3.0.0: definition changed",
+    "v3.1.0: definition changed",
+    "v5.0.0: definition changed",
+    "v6.0.0: definition changed"
+   ]
+  },
+  "id-e3554d99": {
+   "since": "1.0.0",
+   "changes": [
+    "v2.0.0: definition changed",
+    "v2.1.0: definition changed",
+    "v3.0.0: renamed from Test Scenario",
+    "v3.0.0: definition changed",
+    "v3.1.0: definition changed",
+    "v5.0.0: definition changed",
+    "v6.0.0: definition changed"
+   ]
+  },
+  "id-e658996534ec4c4fb64ea4081de3f18e": {
+   "since": "5.0.0",
+   "changes": [
+    "v6.0.0: renamed from Digital Governance",
+    "v6.0.0: definition changed"
+   ]
+  },
+  "id-f37b6172-6d30-473d-acaf-22067794a00b": {
+   "since": "3.0.0",
+   "changes": [
+    "v3.1.0: definition changed",
+    "v5.0.0: definition changed",
+    "v6.0.0: definition changed"
+   ]
+  },
+  "id-f5232664-8a09-410e-b5ce-1b0d82c5d55b": {
+   "since": "3.0.0",
+   "changes": [
+    "v3.1.0: definition changed",
+    "v5.0.0: definition changed",
+    "v6.0.0: definition changed"
+   ]
+  },
+  "id-ff00f8dc": {
+   "since": "4.0.0",
+   "changes": [
+    "v5.0.0: renamed from Business Information",
+    "v5.0.0: definition changed",
+    "v6.0.0: definition changed"
+   ]
+  },
+  "id-17161d298b94467db1c687c0cf224e15": {
+   "since": "7.0.0",
+   "changes": []
+  },
+  "id-35c83ea3ff4743e8b9c227f99af7bb3c": {
+   "since": "7.0.0",
+   "changes": []
+  },
+  "id-53e5fb07dedc4f4795e6119a997f0dc5": {
+   "since": "7.0.0",
+   "changes": []
+  },
+  "id-647ecd86ae4e429da7401a8fd8ac8991": {
+   "since": "7.0.0",
+   "changes": []
+  },
+  "id-77530de223d74039925a02252d24ad63": {
+   "since": "7.0.0",
+   "changes": []
+  },
+  "id-9f138617dce84f4890e88fe776945340": {
+   "since": "7.0.0",
+   "changes": []
+  },
+  "id-a8eb3fef": {
+   "since": "1.0.0",
+   "changes": [
+    "v2.0.0: definition changed",
+    "v2.1.0: definition changed",
+    "v3.0.0: definition changed",
+    "v3.1.0: definition changed",
+    "v5.0.0: definition changed",
+    "v6.0.0: renamed from Public Policy Cycle",
+    "v6.0.0: definition changed"
+   ]
+  },
+  "id-dc2574c877f64be4906c393c1d44359e": {
+   "since": "7.0.0",
+   "changes": []
+  },
+  "id-038e30f2f5494a378a2e7a5af1389967": {
+   "since": "6.1.0",
+   "changes": []
+  },
+  "id-15e7d49476d94084b4848c8642e2f1d3": {
+   "since": "5.0.0",
+   "changes": [
+    "v6.0.0: definition changed"
+   ]
+  },
+  "id-1c96fd661b8541adaa5306916b09bac8": {
+   "since": "5.0.0",
+   "changes": [
+    "v6.0.0: renamed from Digital Public Service Delivery Provider",
+    "v6.0.0: definition changed"
+   ]
+  },
+  "id-2295f74b07c443348d4a51f400082889": {
+   "since": "7.0.0",
+   "changes": []
+  },
+  "id-37d4b7b55659478b85855de69a521bc3": {
+   "since": "7.0.0",
+   "changes": []
+  },
+  "id-4e80d7a91068420fa2c8b50b4046b10f": {
+   "since": "7.0.0",
+   "changes": []
+  },
+  "id-be4cc2f0-f736-425d-a1c5-38294475cebf": {
+   "since": "3.1.0",
+   "changes": [
+    "v5.0.0: definition changed",
+    "v6.0.0: definition changed"
+   ]
+  },
+  "id-cf53e505f13643c48f3b35935a092c0c": {
+   "since": "7.0.0",
+   "changes": []
+  },
+  "id-e2054659fe134b11b29981a312eae72e": {
+   "since": "5.0.0",
+   "changes": [
+    "v6.0.0: renamed from Digital Public Service Delivery Consumer",
+    "v6.0.0: definition changed"
+   ]
+  },
+  "id-eec0903c11b7474ca00bdf26450ac2c6": {
+   "since": "7.0.0",
+   "changes": []
+  },
+  "id-f72812a2e5df4a2db28e7fd750abb5c6": {
+   "since": "7.0.0",
+   "changes": []
+  },
+  "id-b1662680e27a4543bfb351d6ef636442": {
+   "since": "5.0.0",
+   "changes": [
+    "v6.0.0: definition changed"
+   ]
+  },
+  "id-28d0e7f0-d50d-4b75-8a50-f3325455c793": {
+   "since": "3.0.0",
+   "changes": [
+    "v3.1.0: definition changed",
+    "v5.0.0: definition changed",
+    "v6.0.0: definition changed"
+   ]
+  },
+  "id-2955846e16b74c04a62bbf32f00d145d": {
+   "since": "6.0.0",
+   "changes": []
+  },
+  "id-3811e3b1da2041f289d6eacf4c4ac464": {
+   "since": "3.0.0",
+   "changes": [
+    "v3.1.0: definition changed",
+    "v5.0.0: definition changed",
+    "v6.0.0: definition changed"
+   ]
+  },
+  "id-3e40c9c979ea4fb693b51e8e5c053277": {
+   "since": "6.0.0",
+   "changes": []
+  },
+  "id-4fc36d6084f942958f58ff935b63cfd6": {
+   "since": "6.0.0",
+   "changes": []
+  },
+  "id-5098047f-c2df-4906-9637-3d5ab356d6e7": {
+   "since": "3.0.0",
+   "changes": [
+    "v3.1.0: definition changed",
+    "v4.0.0: definition changed",
+    "v5.0.0: definition changed",
+    "v6.0.0: definition changed"
+   ]
+  },
+  "id-532da721-1c5e-4c1d-af36-82dbd4840afb": {
+   "since": "4.0.0",
+   "changes": [
+    "v5.0.0: definition changed",
+    "v6.0.0: definition changed",
+    "v7.0.0: definition changed"
+   ]
+  },
+  "id-5ca40f0c80384626893fd6ffb1d02bf4": {
+   "since": "6.0.0",
+   "changes": []
+  },
+  "id-619039cf698140d6bef1f534ae587b01": {
+   "since": "6.0.0",
+   "changes": []
+  },
+  "id-6b3cd57a-f05a-4728-988b-a5486c8f8419": {
+   "since": "4.0.0",
+   "changes": [
+    "v5.0.0: definition changed",
+    "v6.0.0: definition changed"
+   ]
+  },
+  "id-847ed631d7a6404cbccf8ed4480063cb": {
+   "since": "6.0.0",
+   "changes": []
+  },
+  "id-9839043ba56744a9b7afdd656fec910a": {
+   "since": "5.0.0",
+   "changes": [
+    "v6.0.0: definition changed"
+   ]
+  },
+  "id-b531b6738fd04aac80dcf41c2f713fa5": {
+   "since": "5.0.0",
+   "changes": [
+    "v6.0.0: type DataObject to Contract",
+    "v6.0.0: definition changed"
+   ]
+  },
+  "id-bd38f75f": {
+   "since": "1.0.0",
+   "changes": [
+    "v2.0.0: definition changed",
+    "v2.1.0: definition changed",
+    "v3.0.0: renamed from Interoperability Agreement",
+    "v3.0.0: definition changed",
+    "v3.1.0: definition changed",
+    "v5.0.0: definition changed",
+    "v6.0.0: definition changed"
+   ]
+  },
+  "id-c63010a458024579835a9ea0b3b4823f": {
+   "since": "5.0.0",
+   "changes": [
+    "v6.0.0: type DataObject to Contract",
+    "v6.0.0: definition changed",
+    "v6.0.1: definition changed"
+   ]
+  },
+  "id-d29305c1-786e-442b-8eed-d9e64b575c86": {
+   "since": "4.0.0",
+   "changes": [
+    "v5.0.0: definition changed",
+    "v6.0.0: definition changed"
+   ]
+  },
+  "id-e9f73d3480a64e8487799cc4df1d5696": {
+   "since": "6.0.0",
+   "changes": []
+  },
+  "id-fa5cb22569034de59161f2b03420a333": {
+   "since": "6.0.0",
+   "changes": []
+  },
+  "id-374e924e": {
+   "since": "1.0.0",
+   "changes": [
+    "v2.0.0: type DataObject to Representation",
+    "v2.0.0: definition changed",
+    "v2.1.0: definition changed",
+    "v3.0.0: definition changed",
+    "v3.1.0: definition changed",
+    "v5.0.0: definition changed",
+    "v6.0.0: renamed from Representation",
+    "v6.0.0: definition changed",
+    "v7.0.0: definition changed"
+   ]
+  },
+  "id-85c1a9c48bce4242b64d32be7c140439": {
+   "since": "6.0.0",
+   "changes": []
+  },
+  "id-8845be1c4750442690824c6ddc289b1d": {
+   "since": "6.0.0",
+   "changes": []
+  },
+  "id-9d51a52e285e4fef885cf3811ef526a0": {
+   "since": "5.0.0",
+   "changes": [
+    "v6.0.0: definition changed"
+   ]
+  },
+  "id-acc0cab7594e41eb93bc1f58cba5fdbd": {
+   "since": "5.0.0",
+   "changes": [
+    "v6.0.0: type Meaning to Representation",
+    "v6.0.0: definition changed"
+   ]
+  },
+  "id-dcc876952f0c44a58b12de625653d46e": {
+   "since": "6.0.0",
+   "changes": []
+  },
+  "id-e1717f9a107f4fdbad70553baacaf682": {
+   "since": "5.0.0",
+   "changes": [
+    "v6.0.0: definition changed"
+   ]
+  },
+  "id-047cd5228f9947f585e7769d856c2454": {
+   "since": "5.0.0",
+   "changes": [
+    "v6.0.0: renamed from Data Syntax Mapping Catalogue Component",
+    "v6.0.0: definition changed"
+   ]
+  },
+  "id-096124463e204b29b1777f863dafd607": {
+   "since": "6.0.0",
+   "changes": []
+  },
+  "id-0aa1953f8f1d4041a4ddb5efd84844e1": {
+   "since": "5.0.0",
+   "changes": [
+    "v6.0.0: renamed from Knowledge Discovery Component",
+    "v6.0.0: definition changed"
+   ]
+  },
+  "id-14dba579c8394221ad237e4321fe2c67": {
+   "since": "7.0.0",
+   "changes": []
+  },
+  "id-21a17efa": {
+   "since": "1.0.0",
+   "changes": [
+    "v2.0.0: definition changed",
+    "v2.1.0: definition changed",
+    "v3.0.0: definition changed",
+    "v3.1.0: definition changed",
+    "v5.0.0: definition changed",
+    "v6.0.0: renamed from Data Publication Component",
+    "v6.0.0: definition changed"
+   ]
+  },
+  "id-292ebbdc1f6d4cf8a731b4a7250acee6": {
+   "since": "5.0.0",
+   "changes": [
+    "v6.0.0: renamed from Blockchain Component",
+    "v6.0.0: definition changed"
+   ]
+  },
+  "id-29ce9c5f": {
+   "since": "1.0.0",
+   "changes": [
+    "v2.0.0: definition changed",
+    "v2.1.0: definition changed",
+    "v3.0.0: renamed from Test Component",
+    "v3.0.0: definition changed",
+    "v3.1.0: definition changed",
+    "v5.0.0: definition changed",
+    "v6.0.0: renamed from Conformance Testing Component",
+    "v6.0.0: definition changed"
+   ]
+  },
+  "id-35a53fe3b3a54385900b9d4349bb29db": {
+   "since": "5.0.0",
+   "changes": [
+    "v6.0.0: definition changed",
+    "v6.0.1: definition changed"
+   ]
+  },
+  "id-3eee5250": {
+   "since": "1.0.0",
+   "changes": [
+    "v2.0.0: renamed from Audit and Logging Component",
+    "v2.0.0: definition changed",
+    "v2.1.0: definition changed",
+    "v3.0.0: definition changed",
+    "v3.1.0: definition changed",
+    "v5.0.0: definition changed",
+    "v6.0.0: renamed from Audit Component",
+    "v6.0.0: definition changed"
+   ]
+  },
+  "id-46b86f894fcc42fe8cac1d2c71b35411": {
+   "since": "5.0.0",
+   "changes": [
+    "v6.0.0: definition changed"
+   ]
+  },
+  "id-4e3b6956": {
+   "since": "1.0.0",
+   "changes": [
+    "v2.0.0: definition changed",
+    "v2.1.0: definition changed",
+    "v3.0.0: definition changed",
+    "v3.1.0: definition changed",
+    "v5.0.0: definition changed",
+    "v6.0.0: renamed from e-Archiving Component",
+    "v6.0.0: definition changed"
+   ]
+  },
+  "id-5b5b66c9-0ff5-4bf1-b1ea-a8b9aa2e79f7": {
+   "since": "3.0.0",
+   "changes": [
+    "v3.1.0: definition changed",
+    "v5.0.0: definition changed",
+    "v6.0.0: renamed from Privacy Component",
+    "v6.0.0: definition changed"
+   ]
+  },
+  "id-614e80732977408c9373097250a409b6": {
+   "since": "7.0.0",
+   "changes": []
+  },
+  "id-72d55887": {
+   "since": "1.0.0",
+   "changes": [
+    "v2.0.0: definition changed",
+    "v2.1.0: definition changed",
+    "v3.0.0: definition changed",
+    "v3.1.0: definition changed",
+    "v5.0.0: definition changed",
+    "v6.0.0: renamed from Metadata Management Component",
+    "v6.0.0: definition changed"
+   ]
+  },
+  "id-76e9237f": {
+   "since": "1.0.0",
+   "changes": [
+    "v1.1.0: renamed from Identity Mangement Component",
+    "v2.0.0: definition changed",
+    "v2.1.0: definition changed",
+    "v3.0.0: definition changed",
+    "v3.1.0: definition changed",
+    "v5.0.0: renamed from Identity Management Component",
+    "v5.0.0: definition changed",
+    "v6.0.0: renamed from Identification Component",
+    "v6.0.0: definition changed"
+   ]
+  },
+  "id-82c0e847": {
+   "since": "1.0.0",
+   "changes": [
+    "v2.0.0: definition changed",
+    "v2.1.0: definition changed",
+    "v3.0.0: definition changed",
+    "v3.1.0: definition changed",
+    "v5.0.0: definition changed",
+    "v6.0.0: renamed from Forms Management Component",
+    "v6.0.0: definition changed"
+   ]
+  },
+  "id-865124b5": {
+   "since": "1.0.0",
+   "changes": [
+    "v2.0.0: definition changed",
+    "v2.1.0: definition changed",
+    "v3.0.0: renamed from Business Process Management Component",
+    "v3.0.0: definition changed",
+    "v3.1.0: definition changed",
+    "v5.0.0: definition changed",
+    "v6.0.0: renamed from Orchestration Component",
+    "v6.0.0: definition changed"
+   ]
+  },
+  "id-901b29b0": {
+   "since": "1.0.0",
+   "changes": [
+    "v2.0.0: definition changed",
+    "v2.1.0: definition changed",
+    "v3.0.0: definition changed",
+    "v3.1.0: definition changed",
+    "v5.0.0: definition changed",
+    "v6.0.0: renamed from Machine Translation Component",
+    "v6.0.0: definition changed",
+    "v6.1.0: definition changed"
+   ]
+  },
+  "id-916b1bd4cb5c4db7a2ef08c71f49ac70": {
+   "since": "6.0.0",
+   "changes": []
+  },
+  "id-9a244febb3214eb3ad611e3ad539147c": {
+   "since": "7.0.0",
+   "changes": []
+  },
+  "id-9df7b9ce8d794fe4a6e526d402429045": {
+   "since": "7.0.0",
+   "changes": []
+  },
+  "id-b80c59ee799847729ff3d8cfff963ba5": {
+   "since": "6.0.0",
+   "changes": []
+  },
+  "id-c4be948f": {
+   "since": "1.0.0",
+   "changes": [
+    "v2.0.0: definition changed",
+    "v2.1.0: definition changed",
+    "v3.0.0: definition changed",
+    "v3.1.0: definition changed",
+    "v5.0.0: definition changed",
+    "v6.0.0: renamed from Trust Service Provisioning Component",
+    "v6.0.0: definition changed"
+   ]
+  },
+  "id-c5cb2623": {
+   "since": "1.0.0",
+   "changes": [
+    "v2.0.0: definition changed",
+    "v2.1.0: definition changed",
+    "v3.0.0: definition changed",
+    "v3.1.0: definition changed",
+    "v5.0.0: renamed from Data Transformation Component",
+    "v5.0.0: definition changed",
+    "v6.0.0: renamed from Data Extraction, Transformation, and Loading Component",
+    "v6.0.0: definition changed"
+   ]
+  },
+  "id-da0bc7558c604879850039bf4a3f2398": {
+   "since": "7.0.0",
+   "changes": []
+  },
+  "id-e3993b25": {
+   "since": "1.0.0",
+   "changes": [
+    "v2.0.0: definition changed",
+    "v2.1.0: definition changed",
+    "v3.0.0: definition changed",
+    "v3.1.0: definition changed",
+    "v5.0.0: definition changed",
+    "v6.0.0: renamed from Data Exchange Component",
+    "v6.0.0: definition changed"
+   ]
+  },
+  "id-e39fe0cb": {
+   "since": "1.0.0",
+   "changes": [
+    "v2.0.0: definition changed",
+    "v2.1.0: definition changed",
+    "v3.0.0: definition changed",
+    "v3.1.0: definition changed",
+    "v5.0.0: definition changed",
+    "v6.0.0: renamed from Access Management Component",
+    "v6.0.0: definition changed"
+   ]
+  },
+  "id-e4f3d3cc4c284412b9582df8eab016dd": {
+   "since": "5.0.0",
+   "changes": [
+    "v6.0.0: renamed from Digital Workplace Component",
+    "v6.0.0: definition changed"
+   ]
+  },
+  "id-e649f7657b434cc6a07254b9b402ec19": {
+   "since": "7.0.0",
+   "changes": []
+  },
+  "id-e71d13dffe724fb69713c1e2fa9744ca": {
+   "since": "7.0.0",
+   "changes": []
+  },
+  "id-e816bf4b000540179f2c184a679b1b30": {
+   "since": "5.0.0",
+   "changes": [
+    "v6.0.0: renamed from Digital Solution Component",
+    "v6.0.0: definition changed"
+   ]
+  },
+  "id-ea5bedf1": {
+   "since": "1.0.0",
+   "changes": [
+    "v2.0.0: definition changed",
+    "v2.1.0: definition changed",
+    "v3.0.0: definition changed",
+    "v3.1.0: definition changed",
+    "v5.0.0: renamed from Data Validation Component",
+    "v5.0.0: definition changed",
+    "v6.0.0: renamed from Data Quality Component",
+    "v6.0.0: definition changed"
+   ]
+  },
+  "id-ea7ffd6c6c024697b6dd7f0360b3bce5": {
+   "since": "5.0.0",
+   "changes": [
+    "v6.0.0: renamed from API Catalogue Component",
+    "v6.0.0: definition changed"
+   ]
+  },
+  "id-fa30bd9deca540f481148123df1a620c": {
+   "since": "4.1.0",
+   "changes": [
+    "v5.0.0: renamed from Data Repository Component",
+    "v5.0.0: definition changed",
+    "v6.0.0: renamed from Data Management Component",
+    "v6.0.0: definition changed"
+   ]
+  },
+  "id-fd48a5c1d22642f9a8f39f84ac349a39": {
+   "since": "4.1.0",
+   "changes": [
+    "v5.0.0: renamed from Data Analytics Componenet",
+    "v5.0.0: definition changed",
+    "v6.0.0: renamed from Data Analytics Component",
+    "v6.0.0: definition changed"
+   ]
+  },
+  "id-2d681b0d": {
+   "since": "1.0.0",
+   "changes": [
+    "v2.0.0: definition changed",
+    "v2.1.0: definition changed",
+    "v3.0.0: definition changed",
+    "v3.1.0: definition changed",
+    "v5.0.0: definition changed",
+    "v6.0.0: definition changed"
+   ]
+  },
+  "id-3414f6d832ea40a8a5814310ea3064d9": {
+   "since": "4.1.0",
+   "changes": [
+    "v5.0.0: renamed from Web Services",
+    "v5.0.0: definition changed",
+    "v6.0.0: definition changed"
+   ]
+  },
+  "id-69e532db387e43cb95bd6f0021ee0b5c": {
+   "since": "4.1.0",
+   "changes": [
+    "v5.0.0: renamed from APIs",
+    "v5.0.0: definition changed",
+    "v6.0.0: definition changed"
+   ]
+  },
+  "id-fa5d9d67": {
+   "since": "1.0.0",
+   "changes": [
+    "v2.0.0: definition changed",
+    "v2.1.0: definition changed",
+    "v3.0.0: definition changed",
+    "v3.1.0: definition changed",
+    "v5.0.0: definition changed",
+    "v6.0.0: definition changed"
+   ]
+  },
+  "id-06773252": {
+   "since": "1.0.0",
+   "changes": [
+    "v2.0.0: definition changed",
+    "v2.1.0: definition changed",
+    "v3.0.0: renamed from Test Service",
+    "v3.0.0: definition changed",
+    "v3.1.0: definition changed",
+    "v5.0.0: definition changed",
+    "v6.0.0: renamed from Conformance Testing Service",
+    "v6.0.0: definition changed"
+   ]
+  },
+  "id-06ef316e": {
+   "since": "1.0.0",
+   "changes": [
+    "v2.0.0: definition changed",
+    "v2.1.0: definition changed",
+    "v3.0.0: definition changed",
+    "v3.1.0: definition changed",
+    "v5.0.0: definition changed",
+    "v6.0.0: renamed from Orchestration Service",
+    "v6.0.0: definition changed"
+   ]
+  },
+  "id-0b46d753": {
+   "since": "1.0.0",
+   "changes": [
+    "v2.0.0: definition changed",
+    "v2.1.0: definition changed",
+    "v3.0.0: definition changed",
+    "v3.1.0: definition changed",
+    "v5.0.0: definition changed",
+    "v6.0.0: renamed from e-Seal Creation Service",
+    "v6.0.0: definition changed"
+   ]
+  },
+  "id-0c2b5682": {
+   "since": "1.0.0",
+   "changes": [
+    "v2.0.0: definition changed",
+    "v2.1.0: definition changed",
+    "v3.0.0: definition changed",
+    "v3.1.0: definition changed",
+    "v5.0.0: definition changed",
+    "v6.0.0: renamed from Audit Service",
+    "v6.0.0: definition changed"
+   ]
+  },
+  "id-14cce6f32ab8402f8eaffe0b8e815fdc": {
+   "since": "5.0.0",
+   "changes": [
+    "v6.0.0: renamed from Request Validation Service",
+    "v6.0.0: definition changed"
+   ]
+  },
+  "id-16575842549f4570a6cdb653b3c28201": {
+   "since": "7.0.0",
+   "changes": []
+  },
+  "id-17779f56-2bac-4dad-8ab8-b936752a019d": {
+   "since": "3.0.0",
+   "changes": [
+    "v3.1.0: definition changed",
+    "v5.0.0: definition changed",
+    "v6.0.0: renamed from Privacy Service",
+    "v6.0.0: definition changed"
+   ]
+  },
+  "id-18583e024e60438897a59724bb097a0b": {
+   "since": "6.0.0",
+   "changes": []
+  },
+  "id-1b46fd9aad2947d588200f2a25cd5322": {
+   "since": "5.0.0",
+   "changes": [
+    "v6.0.0: renamed from Digital Solution Service",
+    "v6.0.0: definition changed"
+   ]
+  },
+  "id-1f48987a80694b3ab65e47642f5d53f8": {
+   "since": "7.0.0",
+   "changes": []
+  },
+  "id-29be915b47c64f6b8fa09f562cf30785": {
+   "since": "7.0.0",
+   "changes": []
+  },
+  "id-2b0ec898-ce98-4c95-94b0-a4d02c019f30": {
+   "since": "4.0.0",
+   "changes": [
+    "v5.0.0: definition changed",
+    "v6.0.0: renamed from Content Management Service",
+    "v6.0.0: definition changed"
+   ]
+  },
+  "id-2b2fc882": {
+   "since": "1.0.0",
+   "changes": [
+    "v2.0.0: definition changed",
+    "v2.1.0: definition changed",
+    "v3.0.0: definition changed",
+    "v3.1.0: definition changed",
+    "v5.0.0: definition changed",
+    "v6.0.0: renamed from Forms Management Service",
+    "v6.0.0: definition changed"
+   ]
+  },
+  "id-2d8e2164508242b7974fc16288e8ddcb": {
+   "since": "6.0.0",
+   "changes": []
+  },
+  "id-354a04c65718439995b6f09f173af9f6": {
+   "since": "4.1.0",
+   "changes": [
+    "v5.0.0: renamed from Data Repository Service",
+    "v5.0.0: definition changed",
+    "v6.0.0: renamed from Data Management Service",
+    "v6.0.0: definition changed"
+   ]
+  },
+  "id-3fbc0556": {
+   "since": "1.0.0",
+   "changes": [
+    "v2.0.0: definition changed",
+    "v2.1.0: definition changed",
+    "v3.0.0: definition changed",
+    "v3.1.0: definition changed",
+    "v5.0.0: renamed from Data Transformation Service",
+    "v5.0.0: definition changed",
+    "v6.0.0: renamed from Data Extraction, Transformation, and Loading Service",
+    "v6.0.0: definition changed"
+   ]
+  },
+  "id-400cd60b3d714f438939f66ee43bfbea": {
+   "since": "6.0.0",
+   "changes": []
+  },
+  "id-47e43bdd77c648a4b6fcdcf07037b9d2": {
+   "since": "5.0.0",
+   "changes": [
+    "v6.0.0: renamed from Authorisation Service",
+    "v6.0.0: definition changed"
+   ]
+  },
+  "id-496e608c721f4b4fb5d82564bf2231a3": {
+   "since": "5.0.0",
+   "changes": [
+    "v6.0.0: renamed from Data Syntax Mapping Catalogue Service",
+    "v6.0.0: definition changed",
+    "v7.0.0: definition changed"
+   ]
+  },
+  "id-4a50086f": {
+   "since": "1.0.0",
+   "changes": [
+    "v2.0.0: definition changed",
+    "v3.0.0: definition changed",
+    "v3.1.0: definition changed",
+    "v4.1.0: definition changed",
+    "v5.0.0: definition changed",
+    "v6.0.0: renamed from e-Archiving Service",
+    "v6.0.0: definition changed"
+   ]
+  },
+  "id-4d67ac1b92974cd5a9622e350e2a93c2": {
+   "since": "5.0.0",
+   "changes": [
+    "v6.0.0: renamed from Integrity Verification Service",
+    "v6.0.0: definition changed"
+   ]
+  },
+  "id-4efaae2526db4daa94ab831589be3288": {
+   "since": "5.0.0",
+   "changes": [
+    "v6.0.0: type Artifact to ApplicationService",
+    "v6.0.0: definition changed"
+   ]
+  },
+  "id-4f929c4c": {
+   "since": "1.0.0",
+   "changes": [
+    "v2.0.0: definition changed",
+    "v2.1.0: definition changed",
+    "v3.0.0: definition changed",
+    "v3.1.0: definition changed",
+    "v5.0.0: definition changed",
+    "v6.0.0: renamed from e-Seal Preservation Service",
+    "v6.0.0: definition changed"
+   ]
+  },
+  "id-51544433": {
+   "since": "1.0.0",
+   "changes": [
+    "v2.0.0: definition changed",
+    "v2.1.0: definition changed",
+    "v3.0.0: definition changed",
+    "v3.1.0: definition changed",
+    "v5.0.0: definition changed",
+    "v6.0.0: renamed from e-Timestamp Creation Service",
+    "v6.0.0: definition changed"
+   ]
+  },
+  "id-5cc1f0dc": {
+   "since": "1.0.0",
+   "changes": [
+    "v2.0.0: definition changed",
+    "v2.1.0: definition changed",
+    "v3.0.0: definition changed",
+    "v3.1.0: definition changed",
+    "v5.0.0: renamed from Identity Management Service",
+    "v5.0.0: definition changed",
+    "v6.0.0: renamed from Authentication Service",
+    "v6.0.0: definition changed"
+   ]
+  },
+  "id-63c0db62c99948fd84caba30914c44dc": {
+   "since": "4.1.0",
+   "changes": [
+    "v5.0.0: definition changed",
+    "v6.0.0: renamed from Data Analytics Service",
+    "v6.0.0: definition changed"
+   ]
+  },
+  "id-6542e895": {
+   "since": "1.0.0",
+   "changes": [
+    "v2.0.0: definition changed",
+    "v2.1.0: definition changed",
+    "v3.0.0: definition changed",
+    "v3.1.0: definition changed",
+    "v5.0.0: definition changed",
+    "v6.0.0: renamed from Metadata Management Service",
+    "v6.0.0: definition changed"
+   ]
+  },
+  "id-6ba0088c17a1458cbe1ec2a182b6a6e5": {
+   "since": "7.0.0",
+   "changes": []
+  },
+  "id-71c91efcbcfb4f77b96237cbbe4bf0eb": {
+   "since": "7.0.0",
+   "changes": []
+  },
+  "id-7411635a": {
+   "since": "1.0.0",
+   "changes": [
+    "v2.0.0: definition changed",
+    "v2.1.0: definition changed",
+    "v3.0.0: definition changed",
+    "v3.1.0: definition changed",
+    "v5.0.0: renamed from Data Validation Service",
+    "v5.0.0: definition changed",
+    "v6.0.0: renamed from Data Quality Service",
+    "v6.0.0: definition changed"
+   ]
+  },
+  "id-76a062b8c28f49bc836fc4d51f13a2e7": {
+   "since": "5.0.0",
+   "changes": [
+    "v6.0.0: renamed from Accounting Service",
+    "v6.0.0: definition changed"
+   ]
+  },
+  "id-7a41108d": {
+   "since": "1.0.0",
+   "changes": [
+    "v2.0.0: definition changed",
+    "v2.1.0: definition changed",
+    "v3.0.0: definition changed",
+    "v3.1.0: definition changed",
+    "v5.0.0: definition changed",
+    "v6.0.0: renamed from e-Signature Preservation Service",
+    "v6.0.0: definition changed"
+   ]
+  },
+  "id-7fb7526b8dee4f478f7d2cf9dae9d22f": {
+   "since": "5.0.0",
+   "changes": [
+    "v6.0.0: renamed from API Discovery and Catalogue Service",
+    "v6.0.0: definition changed"
+   ]
+  },
+  "id-879da9ec": {
+   "since": "1.0.0",
+   "changes": [
+    "v2.0.0: definition changed",
+    "v2.1.0: definition changed",
+    "v3.0.0: definition changed",
+    "v3.1.0: definition changed",
+    "v5.0.0: definition changed",
+    "v6.0.0: renamed from Machine Translation Service",
+    "v6.0.0: definition changed"
+   ]
+  },
+  "id-8efdaa5f": {
+   "since": "1.0.0",
+   "changes": [
+    "v2.0.0: definition changed",
+    "v2.1.0: definition changed",
+    "v3.0.0: definition changed",
+    "v3.1.0: definition changed",
+    "v5.0.0: renamed from Trust Registry Service",
+    "v5.0.0: definition changed",
+    "v6.0.0: renamed from Registration Service",
+    "v6.0.0: definition changed"
+   ]
+  },
+  "id-8fc725c2d5ba4bcb9f5171ff96a9d4ba": {
+   "since": "7.0.0",
+   "changes": []
+  },
+  "id-94a335715225404cbb982effa989123f": {
+   "since": "7.0.0",
+   "changes": []
+  },
+  "id-94f4afcc729a438c9f81e690a6e2afef": {
+   "since": "7.0.0",
+   "changes": []
+  },
+  "id-a5c8f1bb7ba54c33b356bf9b2d6e1572": {
+   "since": "7.0.0",
+   "changes": []
+  },
+  "id-ab657ab0": {
+   "since": "1.0.0",
+   "changes": [
+    "v2.0.0: definition changed",
+    "v2.1.0: definition changed",
+    "v3.0.0: definition changed",
+    "v3.1.0: definition changed",
+    "v5.0.0: definition changed",
+    "v6.0.0: renamed from e-Signature Verification and Validation Service",
+    "v6.0.0: definition changed"
+   ]
+  },
+  "id-ba3c3356179f4b53b2212fa10bee4da7": {
+   "since": "6.0.0",
+   "changes": []
+  },
+  "id-c647932d": {
+   "since": "1.0.0",
+   "changes": [
+    "v2.0.0: definition changed",
+    "v2.1.0: definition changed",
+    "v3.0.0: definition changed",
+    "v3.1.0: definition changed",
+    "v5.0.0: definition changed",
+    "v6.0.0: renamed from e-Seal Verification and Validation Service",
+    "v6.0.0: definition changed"
+   ]
+  },
+  "id-c6a84bc0": {
+   "since": "1.0.0",
+   "changes": [
+    "v2.0.0: definition changed",
+    "v2.1.0: definition changed",
+    "v3.0.0: definition changed",
+    "v3.1.0: definition changed",
+    "v5.0.0: definition changed",
+    "v6.0.0: renamed from e-Timestamp Verification and Validation Service",
+    "v6.0.0: definition changed"
+   ]
+  },
+  "id-c6cc3c88301c4bb8a4e02f6d50becd53": {
+   "since": "7.0.0",
+   "changes": []
+  },
+  "id-cc67f2f3c54643268296e506c6f816e8": {
+   "since": "5.0.0",
+   "changes": [
+    "v6.0.0: renamed from Identity management Service",
+    "v6.0.0: definition changed"
+   ]
+  },
+  "id-d355753b35884da891212316e72b00d6": {
+   "since": "5.0.0",
+   "changes": [
+    "v6.0.0: renamed from Service Discovery and Registry Service",
+    "v6.0.0: definition changed"
+   ]
+  },
+  "id-d899b0aea3f84c28ae9003713b83368d": {
+   "since": "7.0.0",
+   "changes": []
+  },
+  "id-d9c4917a1fb74cec8fe1c92779de0dce": {
+   "since": "5.0.0",
+   "changes": [
+    "v6.0.0: renamed from Digital Workplace Service",
+    "v6.0.0: definition changed"
+   ]
+  },
+  "id-db5a130d": {
+   "since": "1.0.0",
+   "changes": [
+    "v2.0.0: definition changed",
+    "v2.1.0: definition changed",
+    "v3.0.0: definition changed",
+    "v3.1.0: definition changed",
+    "v5.0.0: definition changed",
+    "v6.0.0: renamed from Data Publication Service",
+    "v6.0.0: definition changed"
+   ]
+  },
+  "id-de2f70adbfab41458d5a0da5363a08c1": {
+   "since": "5.0.0",
+   "changes": [
+    "v6.0.0: renamed from Blockchain Service",
+    "v6.0.0: definition changed"
+   ]
+  },
+  "id-e01cc8db": {
+   "since": "1.0.0",
+   "changes": [
+    "v2.0.0: definition changed",
+    "v2.1.0: definition changed",
+    "v3.0.0: definition changed",
+    "v3.1.0: definition changed",
+    "v5.0.0: definition changed",
+    "v6.0.0: renamed from Access Management Service",
+    "v6.0.0: definition changed"
+   ]
+  },
+  "id-e1144309f33c4ba2941dcf9d3a968a8b": {
+   "since": "5.0.0",
+   "changes": [
+    "v6.0.0: renamed from Knowledge Discovery Component Service",
+    "v6.0.0: definition changed"
+   ]
+  },
+  "id-eb18f900": {
+   "since": "1.0.0",
+   "changes": [
+    "v2.0.0: definition changed",
+    "v2.1.0: definition changed",
+    "v3.0.0: definition changed",
+    "v3.1.0: definition changed",
+    "v5.0.0: definition changed",
+    "v6.0.0: renamed from Data Exchange Service",
+    "v6.0.0: definition changed"
+   ]
+  },
+  "id-f12a9503": {
+   "since": "1.0.0",
+   "changes": [
+    "v2.0.0: definition changed",
+    "v2.1.0: definition changed",
+    "v3.0.0: definition changed",
+    "v3.1.0: definition changed",
+    "v5.0.0: definition changed",
+    "v6.0.0: renamed from e-Signature Creation Service",
+    "v6.0.0: definition changed"
+   ]
+  },
+  "id-f39a9edcb399406d9e2efa25f32b6c0c": {
+   "since": "6.0.0",
+   "changes": []
+  },
+  "id-f6dff0c998434b9582a0f50825ce165c": {
+   "since": "6.0.0",
+   "changes": []
+  },
+  "id-f7ca5d2462aa4f758bec40fb18a896dd": {
+   "since": "7.0.0",
+   "changes": []
+  },
+  "id-fadf24ecf78f43e9a20fb94a6a4e3f1c": {
+   "since": "7.0.0",
+   "changes": []
+  },
+  "id-fd5b3d0bdbb245e1a82c14c573f1ae15": {
+   "since": "7.0.0",
+   "changes": []
+  },
+  "id-ffe025cc9e91459bb58ff6dfd2ceb0dd": {
+   "since": "7.0.0",
+   "changes": []
+  },
+  "id-ffebaeff": {
+   "since": "1.0.0",
+   "changes": [
+    "v2.0.0: definition changed",
+    "v2.1.0: definition changed",
+    "v3.0.0: definition changed",
+    "v3.1.0: definition changed",
+    "v5.0.0: definition changed",
+    "v6.0.0: renamed from Registered Electronic Delivery Service",
+    "v6.0.0: definition changed"
+   ]
+  },
+  "id-01b395b610234c1cb965cf99652fd1b1": {
+   "since": "5.0.0",
+   "changes": [
+    "v6.0.0: definition changed"
+   ]
+  },
+  "id-0d9d808ac0934037b8687fe8f7dc9c21": {
+   "since": "5.0.0",
+   "changes": [
+    "v6.0.0: definition changed"
+   ]
+  },
+  "id-26ab261a3da3405e8f8d0ef744f14899": {
+   "since": "1.0.0",
+   "changes": [
+    "v2.0.0: definition changed",
+    "v2.1.0: definition changed",
+    "v3.0.0: definition changed",
+    "v6.0.0: definition changed"
+   ]
+  },
+  "id-26f525505a954bcda9be84fa5890420d": {
+   "since": "5.0.0",
+   "changes": [
+    "v6.0.0: definition changed",
+    "v6.1.0: definition changed",
+    "v7.0.0: definition changed"
+   ]
+  },
+  "id-2b4b749eec7b4285b049ea91c0e709b9": {
+   "since": "5.0.0",
+   "changes": [
+    "v6.0.0: definition changed"
+   ]
+  },
+  "id-2c82156362f742c0874e7e461abee396": {
+   "since": "6.0.0",
+   "changes": []
+  },
+  "id-31304fc170804b1a84bfc70d4c89327a": {
+   "since": "7.0.0",
+   "changes": []
+  },
+  "id-347ecd75-9bb1-4f41-9863-164ce620e9c8": {
+   "since": "3.1.0",
+   "changes": [
+    "v5.0.0: definition changed",
+    "v6.0.0: definition changed"
+   ]
+  },
+  "id-3e46d82a-aa81-45c9-9f08-f6e5370841a0": {
+   "since": "4.0.0",
+   "changes": [
+    "v5.0.0: definition changed",
+    "v6.0.0: definition changed"
+   ]
+  },
+  "id-4058ae98c3bc47efabd83c2423a5a523": {
+   "since": "5.0.0",
+   "changes": [
+    "v6.0.0: definition changed"
+   ]
+  },
+  "id-50f5e1e27fff4e57a1fd0a636f8f9be6": {
+   "since": "5.0.0",
+   "changes": [
+    "v6.0.0: definition changed"
+   ]
+  },
+  "id-59628baf46ab45af88e7da3e94373462": {
+   "since": "5.0.0",
+   "changes": [
+    "v6.0.0: definition changed"
+   ]
+  },
+  "id-5dbe8d57": {
+   "since": "1.0.0",
+   "changes": [
+    "v2.0.0: definition changed",
+    "v2.1.0: definition changed",
+    "v3.0.0: definition changed",
+    "v3.1.0: definition changed",
+    "v5.0.0: definition changed",
+    "v6.0.0: renamed from Data Set Catalogue",
+    "v6.0.0: definition changed"
+   ]
+  },
+  "id-6e58841d76634a6aaedf26400a10c1e8": {
+   "since": "5.0.0",
+   "changes": [
+    "v6.0.0: definition changed"
+   ]
+  },
+  "id-6f850463d8d041d086c6f5de66178b98": {
+   "since": "5.0.0",
+   "changes": [
+    "v6.0.0: definition changed",
+    "v7.0.0: definition changed"
+   ]
+  },
+  "id-75b0918071894043af60e080d37e831d": {
+   "since": "5.0.0",
+   "changes": [
+    "v6.0.0: renamed from Virtual DataSet",
+    "v6.0.0: definition changed"
+   ]
+  },
+  "id-7c7d0c63cbb84558893e3ce6cd67f9de": {
+   "since": "7.0.0",
+   "changes": []
+  },
+  "id-7d96c97b678745bb808fbdfedd57cf80": {
+   "since": "4.1.0",
+   "changes": [
+    "v5.0.0: renamed from Catalogue of APIs",
+    "v5.0.0: definition changed",
+    "v6.0.0: definition changed"
+   ]
+  },
+  "id-960bb8d77fdb4fba9a2fc6dac39f46be": {
+   "since": "7.0.0",
+   "changes": []
+  },
+  "id-a3027d60-2450-4646-b6c7-0ef61d204e43": {
+   "since": "4.0.0",
+   "changes": [
+    "v5.0.0: definition changed",
+    "v6.0.0: definition changed"
+   ]
+  },
+  "id-b3c5b1d514ec488c8f8ed028398095b6": {
+   "since": "5.0.0",
+   "changes": [
+    "v6.0.0: definition changed"
+   ]
+  },
+  "id-b663f0bc-902c-4b7e-842e-1fd43744646a": {
+   "since": "3.1.0",
+   "changes": [
+    "v5.0.0: definition changed",
+    "v6.0.0: definition changed",
+    "v7.0.0: definition changed"
+   ]
+  },
+  "id-bd16c3de772d4b79922955bd6d56a34b": {
+   "since": "5.0.0",
+   "changes": [
+    "v6.0.0: definition changed"
+   ]
+  },
+  "id-c682a79a": {
+   "since": "1.0.0",
+   "changes": [
+    "v2.0.0: definition changed",
+    "v2.1.0: definition changed",
+    "v3.0.0: definition changed",
+    "v3.1.0: definition changed",
+    "v5.0.0: definition changed",
+    "v6.0.0: definition changed"
+   ]
+  },
+  "id-da48d0ff67c04e4cb2f8e1292f02ef77": {
+   "since": "5.0.0",
+   "changes": [
+    "v6.0.0: definition changed"
+   ]
+  },
+  "id-e3d8adda": {
+   "since": "1.0.0",
+   "changes": [
+    "v2.0.0: definition changed",
+    "v2.1.0: definition changed",
+    "v3.0.0: definition changed",
+    "v3.1.0: definition changed",
+    "v4.0.0: definition changed",
+    "v5.0.0: definition changed",
+    "v6.0.0: renamed from Data Set",
+    "v6.0.0: definition changed"
+   ]
+  },
+  "id-f4c038415f9d49c496ff1d6bd5d95fba": {
+   "since": "5.0.0",
+   "changes": [
+    "v6.0.0: definition changed"
+   ]
+  },
+  "id-fa8f095646724964ad7d9bb076fffbd1": {
+   "since": "6.0.0",
+   "changes": []
+  },
+  "id-5a6ce88882c046bd93cec75b76e30f43": {
+   "since": "5.0.0",
+   "changes": [
+    "v6.0.0: renamed from Digital Solution",
+    "v6.0.0: definition changed",
+    "v7.0.0: renamed from Interoperable Digital Solution",
+    "v7.0.0: definition changed"
+   ]
+  },
+  "id-f2df229ce5f94309b6659402c8a8fe70": {
+   "since": "5.0.0",
+   "changes": [
+    "v6.0.0: definition changed",
+    "v7.0.0: definition changed"
+   ]
+  },
+  "id-560278be3bf1434e92c59d9ce3f97f17": {
+   "since": "6.0.0",
+   "changes": []
+  },
+  "id-60493965d9ce4620aee99bf705bf7f3f": {
+   "since": "6.0.0",
+   "changes": []
+  },
+  "id-88ffb982a82c4a329ef5686f03238fbf": {
+   "since": "1.0.0",
+   "changes": [
+    "v2.0.0: type Network to CommunicationNetwork",
+    "v2.0.0: definition changed",
+    "v2.1.0: definition changed",
+    "v3.0.0: definition changed",
+    "v3.1.0: definition changed",
+    "v5.0.0: definition changed",
+    "v6.0.0: definition changed"
+   ]
+  },
+  "id-9d3048f2997445adb76c03991f0cb574": {
+   "since": "1.0.0",
+   "changes": [
+    "v2.0.0: type Network to CommunicationNetwork",
+    "v2.0.0: definition changed",
+    "v2.1.0: definition changed",
+    "v3.0.0: definition changed",
+    "v3.1.0: definition changed",
+    "v5.0.0: definition changed",
+    "v6.0.0: definition changed"
+   ]
+  },
+  "id-e272ae6dff77440ebef1ad3dc3e13cbc": {
+   "since": "6.0.0",
+   "changes": []
+  },
+  "id-fb7357b9d8994b58a627548f39012489": {
+   "since": "6.0.0",
+   "changes": []
+  },
+  "id-5c13343dfe904e0ba7a34c71363cd825": {
+   "since": "5.0.0",
+   "changes": [
+    "v6.0.0: definition changed"
+   ]
+  },
+  "id-6c7d444058934c0a8723498abb5338ba": {
+   "since": "6.0.0",
+   "changes": []
+  },
+  "id-9446553351e14ce0a8407eda277897d4": {
+   "since": "6.0.0",
+   "changes": []
+  },
+  "id-ebca37c958e94c7a8a4a435f03b42195": {
+   "since": "4.1.0",
+   "changes": [
+    "v5.0.0: renamed from Smart Devices",
+    "v5.0.0: definition changed",
+    "v6.0.0: definition changed"
+   ]
+  },
+  "id-b29e94d577e14a45aeba06e274b58b60": {
+   "since": "6.0.0",
+   "changes": [
+    "v7.0.0: definition changed"
+   ]
+  },
+  "id-c0a660d967494736b0d4655d476ca8d2": {
+   "since": "6.0.0",
+   "changes": [
+    "v7.0.0: definition changed"
+   ]
+  },
+  "id-c766e98758f84a0d9f80b0037be7307a": {
+   "since": "6.0.0",
+   "changes": [
+    "v7.0.0: definition changed"
+   ]
+  },
+  "id-dfac7d226a8144198ab0f66ee47a4490": {
+   "since": "6.0.0",
+   "changes": []
+  },
+  "id-12ca96deacf542b697ca1f121c149d21": {
+   "since": "6.0.0",
+   "changes": []
+  },
+  "id-5535b725677041c5a22db51cf173be09": {
+   "since": "6.0.0",
+   "changes": []
+  },
+  "id-557a75aff7104e04b7c0565f88aab4f4": {
+   "since": "5.0.0",
+   "changes": [
+    "v6.0.0: type Location to Facility",
+    "v6.0.0: definition changed"
+   ]
+  },
+  "id-5b1c25e16b5c46858f940c1a03e682c3": {
+   "since": "6.0.0",
+   "changes": []
+  },
+  "id-83a2493580874097ae18c8944fce7d96": {
+   "since": "6.0.0",
+   "changes": []
+  },
+  "id-bae03e33611d4ef6b90bb179016f3cad": {
+   "since": "6.0.0",
+   "changes": []
+  },
+  "id-dd2a016e3e8540728129c5bdabe4d535": {
+   "since": "6.0.0",
+   "changes": []
+  },
+  "id-2366507cf0b845189dbc48a224e53799": {
+   "since": "7.0.0",
+   "changes": []
+  },
+  "id-aa5e86cbb3094e97b3584668027f99b7": {
+   "since": "6.0.0",
+   "changes": []
+  },
+  "id-dcc5025275c84e8c85c99fac8f2ce178": {
+   "since": "6.0.0",
+   "changes": []
+  },
+  "id-12762f810bc344fbaf52bac01eaff198": {
+   "since": "7.0.0",
+   "changes": []
+  },
+  "id-3e34df91e88046ee9c0c7dad7e9c535b": {
+   "since": "6.0.0",
+   "changes": [
+    "v7.0.0: definition changed"
+   ]
+  },
+  "id-7c60d38f0f2440bb84f1613e03c9e869": {
+   "since": "7.0.0",
+   "changes": []
+  },
+  "id-b192c784692f4ce9a86434570ea453c5": {
+   "since": "7.0.0",
+   "changes": []
+  },
+  "id-f18631a167b9406aa5f1d71e471297f7": {
+   "since": "6.0.0",
+   "changes": []
+  },
+  "id-f6990653ca7a4dbfbb59f5ae0778017d": {
+   "since": "6.0.0",
+   "changes": [
+    "v6.0.1: definition changed"
+   ]
+  },
+  "id-00129fb16b844384b61f110fd3647e7a": {
+   "since": "7.0.0",
+   "changes": []
+  },
+  "id-033bbc70a7aa49218df6333f52275033": {
+   "since": "6.0.0",
+   "changes": []
+  },
+  "id-040ed01f24374125ae122104bd3afa06": {
+   "since": "7.0.0",
+   "changes": []
+  },
+  "id-07ded6f9a14d499bada875bf37e57475": {
+   "since": "7.0.0",
+   "changes": []
+  },
+  "id-09f468d88b9749afae67a687eab753c3": {
+   "since": "7.0.0",
+   "changes": []
+  },
+  "id-0cdd27c580544b12a6e98675470b7f01": {
+   "since": "7.0.0",
+   "changes": []
+  },
+  "id-0ceb37e4f5594ac3b65b99f50c24506e": {
+   "since": "7.0.0",
+   "changes": []
+  },
+  "id-13a0126b58f54b3e8eb6459c2bc127e2": {
+   "since": "7.0.0",
+   "changes": []
+  },
+  "id-1838c5ea20a54371a07af62043177680": {
+   "since": "6.0.0",
+   "changes": []
+  },
+  "id-1962771c2e3d4611a67aaf5460661d82": {
+   "since": "7.0.0",
+   "changes": []
+  },
+  "id-21dd9e280c174fde8bcf8d8c909f18ea": {
+   "since": "6.0.0",
+   "changes": []
+  },
+  "id-23a3105ce58749ab9548e5dadf8ad646": {
+   "since": "7.0.0",
+   "changes": []
+  },
+  "id-2a55ea6848c445cfa8f26514d6dbd774": {
+   "since": "7.0.0",
+   "changes": []
+  },
+  "id-2b2933d88e9b47e7b26763143cb321c4": {
+   "since": "7.0.0",
+   "changes": []
+  },
+  "id-2b4cb56c40f24765bb5c17fb41f07678": {
+   "since": "7.0.0",
+   "changes": []
+  },
+  "id-2b755a1f5f374a09a47feb0ef700024f": {
+   "since": "6.0.0",
+   "changes": []
+  },
+  "id-2e7a5abfb068442f97d35cf5cd7c61c9": {
+   "since": "7.0.0",
+   "changes": []
+  },
+  "id-2fd7b20c19dd49e68c12b48bb3bbc6b8": {
+   "since": "7.0.0",
+   "changes": []
+  },
+  "id-307af2300e8c467e9a32643346730ef2": {
+   "since": "6.0.0",
+   "changes": []
+  },
+  "id-32a903756f684ebaab5828b7e23d8d55": {
+   "since": "6.0.0",
+   "changes": []
+  },
+  "id-3611fc08f86b4c8da7b024004335ea01": {
+   "since": "6.0.0",
+   "changes": []
+  },
+  "id-380b03a608df487e9f3f6cbc87ab4fb7": {
+   "since": "6.0.0",
+   "changes": []
+  },
+  "id-39c9024dae7d42148c7e55747260e597": {
+   "since": "6.0.0",
+   "changes": []
+  },
+  "id-3ae3153751ad43ebaa07e565594ef362": {
+   "since": "6.0.0",
+   "changes": []
+  },
+  "id-3b92b4d5cbf84c4eb8f6b576b8c912c3": {
+   "since": "7.0.0",
+   "changes": []
+  },
+  "id-3db9a81eab574124a808e91142c92558": {
+   "since": "5.0.0",
+   "changes": [
+    "v6.0.0: definition changed"
+   ]
+  },
+  "id-3ec25224efee40a990fe04d76006fb80": {
+   "since": "7.0.0",
+   "changes": []
+  },
+  "id-3f7ed06c65914229828cfcda54b5a22a": {
+   "since": "6.0.0",
+   "changes": []
+  },
+  "id-405d92d7d1e54328816a55688b9eb007": {
+   "since": "7.0.0",
+   "changes": []
+  },
+  "id-4335255b3e6f40eea052b89c0c80c47c": {
+   "since": "7.0.0",
+   "changes": []
+  },
+  "id-453d170402cb419aa0db39ebb6884938": {
+   "since": "7.0.0",
+   "changes": []
+  },
+  "id-470d79c1d97d485d867c43a1f6f19555": {
+   "since": "7.0.0",
+   "changes": []
+  },
+  "id-47bc4e81f7f64ebcb0bd54a54b05031d": {
+   "since": "7.0.0",
+   "changes": []
+  },
+  "id-483b3017c94a48359998288e918cf5b4": {
+   "since": "7.0.0",
+   "changes": []
+  },
+  "id-49571e7d81774561a50be8e827a58ced": {
+   "since": "7.0.0",
+   "changes": []
+  },
+  "id-4c1ba57dc0b14881b8feaab9b7f2fccc": {
+   "since": "7.0.0",
+   "changes": []
+  },
+  "id-4cd1ed4106ae438581b9d533c4b80af2": {
+   "since": "7.0.0",
+   "changes": []
+  },
+  "id-4ef4966077b64ef6b171851ea162395b": {
+   "since": "6.0.0",
+   "changes": [
+    "v7.0.0: definition changed"
+   ]
+  },
+  "id-4f92f72cc6684133b6311a0711469db1": {
+   "since": "6.0.0",
+   "changes": []
+  },
+  "id-52d2c1131e5c4b72ba75762da0d09d57": {
+   "since": "6.0.0",
+   "changes": []
+  },
+  "id-542273a74e7949ab8017bc5cb594122f": {
+   "since": "6.0.0",
+   "changes": []
+  },
+  "id-55f2f5c5b31f4ed8b7efd8d77aa90903": {
+   "since": "7.0.0",
+   "changes": []
+  },
+  "id-5724e460fddd45cd8177f23b817b3b57": {
+   "since": "7.0.0",
+   "changes": []
+  },
+  "id-5ef984481a214977afb960e38baded88": {
+   "since": "7.0.0",
+   "changes": []
+  },
+  "id-60e5bc6b1a0b449b93b30cd8ea1dfdc8": {
+   "since": "6.0.0",
+   "changes": []
+  },
+  "id-62294f5f8bc84394a9ed549a3741e50a": {
+   "since": "7.0.0",
+   "changes": []
+  },
+  "id-62e019c4206d490eb897017f50d55ffb": {
+   "since": "6.0.0",
+   "changes": []
+  },
+  "id-6466522b0c1b4f4888287c8985ebf45f": {
+   "since": "7.0.0",
+   "changes": []
+  },
+  "id-6e19014533b444b2ad48d678b093eda0": {
+   "since": "6.0.0",
+   "changes": []
+  },
+  "id-706d0921755f42c58ef3c51c6918e25d": {
+   "since": "7.0.0",
+   "changes": []
+  },
+  "id-72f4bbda03054404bb7364b049b00878": {
+   "since": "5.0.0",
+   "changes": [
+    "v6.0.0: definition changed"
+   ]
+  },
+  "id-73bfa60d7dfb46e397337f43118bdb73": {
+   "since": "7.0.0",
+   "changes": []
+  },
+  "id-7630b56b24504bd4b3751b04b1dff072": {
+   "since": "6.0.0",
+   "changes": []
+  },
+  "id-7ad6adcbc9ef4080af2fa51057bad73a": {
+   "since": "6.0.0",
+   "changes": []
+  },
+  "id-7db252a1650a4c30b88e55924c810286": {
+   "since": "7.0.0",
+   "changes": []
+  },
+  "id-7e2e8a02ade4439e8722a0d30b6a6fa5": {
+   "since": "6.0.0",
+   "changes": []
+  },
+  "id-81a0bf9266e6461bbf786fb02bbb815e": {
+   "since": "5.0.0",
+   "changes": [
+    "v6.0.0: type Node to TechnologyService",
+    "v6.0.0: definition changed"
+   ]
+  },
+  "id-8345413207c0480ebd70620982117b64": {
+   "since": "7.0.0",
+   "changes": []
+  },
+  "id-889b8235bfc04fd5878b6dc32f9bd59c": {
+   "since": "7.0.0",
+   "changes": []
+  },
+  "id-8a193532d1d34e8da6944f6b8c44bd29": {
+   "since": "6.0.0",
+   "changes": []
+  },
+  "id-8a4306999823450eb3262809e21eeec4": {
+   "since": "7.0.0",
+   "changes": []
+  },
+  "id-8c09c3999f0240ee80cda4b553bdef51": {
+   "since": "6.0.0",
+   "changes": []
+  },
+  "id-96e465a75b5f46d881f2c9fd8dd9c4c7": {
+   "since": "7.0.0",
+   "changes": []
+  },
+  "id-96e7c9dc29ad4d898e53eb15c30fc79d": {
+   "since": "6.0.0",
+   "changes": []
+  },
+  "id-978aedcc4e9f4bc287669e2a2b5192b3": {
+   "since": "7.0.0",
+   "changes": []
+  },
+  "id-996dc783e5b54cafa3a5906322fff453": {
+   "since": "5.0.0",
+   "changes": [
+    "v6.0.0: type Node to TechnologyService",
+    "v6.0.0: definition changed"
+   ]
+  },
+  "id-a9c662794b2a4a4bb4f028ed1d6fe4dd": {
+   "since": "7.0.0",
+   "changes": []
+  },
+  "id-ab0b48f830544dc3bc8ad2f31bda10e2": {
+   "since": "5.0.0",
+   "changes": [
+    "v6.0.0: definition changed"
+   ]
+  },
+  "id-ac88dc47dc55439893ea254284ca3e24": {
+   "since": "7.0.0",
+   "changes": []
+  },
+  "id-afcec920dc3b4e3fb1c61d0428b49674": {
+   "since": "7.0.0",
+   "changes": []
+  },
+  "id-b92feeca536a4894aa77728e2d9c33c1": {
+   "since": "6.0.0",
+   "changes": []
+  },
+  "id-bbf0bb77456a4e6db7ea84c7f3862fb9": {
+   "since": "7.0.0",
+   "changes": []
+  },
+  "id-beec1f3cf5ae49018836b08934b9a6c0": {
+   "since": "6.0.0",
+   "changes": []
+  },
+  "id-c0a7d3dba9754c79bbbe360ce1751f96": {
+   "since": "7.0.0",
+   "changes": []
+  },
+  "id-c14bb2e0c66a4e21bbeca8eb3e315520": {
+   "since": "7.0.0",
+   "changes": []
+  },
+  "id-c2dc83203b284fbe8f930ccba3b11e7b": {
+   "since": "6.0.0",
+   "changes": []
+  },
+  "id-c3ecb4c9d07240cfa3714d5684584427": {
+   "since": "5.0.0",
+   "changes": [
+    "v6.0.0: definition changed",
+    "v6.1.0: renamed from Computing Hosting, Networking, and Data Hosting Infrastructure",
+    "v6.1.0: definition changed"
+   ]
+  },
+  "id-d683e707b5d045888bb7b18358b498cb": {
+   "since": "7.0.0",
+   "changes": []
+  },
+  "id-dc2d82deba7a4c87b9e8a1af5df8c758": {
+   "since": "6.0.0",
+   "changes": []
+  },
+  "id-dcc4277d6fa544acbd2cbdf5779b7d7d": {
+   "since": "7.0.0",
+   "changes": []
+  },
+  "id-df477d29fcc445f6aecbf6affcc9a3cc": {
+   "since": "6.0.0",
+   "changes": [
+    "v7.0.0: definition changed"
+   ]
+  },
+  "id-e22378d36cdf4cc8b2d676d6f4e0bad5": {
+   "since": "6.0.0",
+   "changes": []
+  },
+  "id-e4ecc7f8d27e43fe9d430855bee28a09": {
+   "since": "6.0.0",
+   "changes": []
+  },
+  "id-e743be093a554ed9adb89ca522f69449": {
+   "since": "6.0.0",
+   "changes": []
+  },
+  "id-e84c363a54c44e04b03183ef6e36381d": {
+   "since": "4.0.0",
+   "changes": [
+    "v7.0.0: type ApplicationService to TechnologyService",
+    "v7.0.0: definition changed"
+   ]
+  },
+  "id-ea6206e8bc2c43f9a2d69d7774429f00": {
+   "since": "6.0.0",
+   "changes": []
+  },
+  "id-eacd9267728347a283337097de818771": {
+   "since": "7.0.0",
+   "changes": []
+  },
+  "id-ec9da4b83b2d497d83dd7dd94c13d7ff": {
+   "since": "6.0.0",
+   "changes": []
+  },
+  "id-f21552bbfd1a4aab88445787f97199f3": {
+   "since": "7.0.0",
+   "changes": []
+  },
+  "id-f2286f492ceb4a3ab8329d323f28e9b0": {
+   "since": "7.0.0",
+   "changes": []
+  },
+  "id-f23f241a33bc4da5b9da099103f642e5": {
+   "since": "6.0.0",
+   "changes": []
+  },
+  "id-f5e8b24aadd6412b85c35664ede19365": {
+   "since": "6.0.0",
+   "changes": []
+  },
+  "id-fa2152bf62584318b6d37169284f4545": {
+   "since": "7.0.0",
+   "changes": []
+  },
+  "id-fa5e8c97e048476089bdd5eb74fabf58": {
+   "since": "5.0.0",
+   "changes": [
+    "v6.0.0: type CommunicationNetwork to TechnologyService",
+    "v6.0.0: definition changed"
+   ]
+  },
+  "id-fd15ecb6384945fe84b354ab02553570": {
+   "since": "7.0.0",
+   "changes": []
+  },
+  "id-3dce6398": {
+   "since": "2.0.0",
+   "changes": [
+    "v3.0.0: renamed from Key Sharing and reuse readiness ABBs",
+    "v3.1.0: renamed from Key Sharing and Reuse Enablers",
+    "v6.0.0: definition changed"
+   ]
+  },
+  "id-6d629f29e1f54474ab8b403c3d0e5a74": {
+   "since": "6.0.0",
+   "changes": [
+    "v6.0.1: definition changed"
+   ]
+  },
+  "id-6fd190d8-3a95-4f73-a972-d54211300c15": {
+   "since": "3.0.0",
+   "changes": [
+    "v3.1.0: renamed from Key Interoperability Agreement Enablers",
+    "v6.0.0: definition changed"
+   ]
+  },
+  "id-7576109f982b424486c95e4ea5cd96d3": {
+   "since": "5.0.0",
+   "changes": [
+    "v6.0.0: type ValueStream to Assessment",
+    "v6.0.0: definition changed"
+   ]
+  },
+  "id-b3807c8961b14f90a3f6808bba91f614": {
+   "since": "5.0.0",
+   "changes": [
+    "v6.0.0: type ValueStream to Assessment",
+    "v6.0.0: definition changed"
+   ]
+  },
+  "id-e117b1f4": {
+   "since": "2.0.0",
+   "changes": [
+    "v3.0.0: renamed from Key Exchange readiness ABBs",
+    "v3.1.0: renamed from Key Information Exchange Enablers",
+    "v6.0.0: definition changed"
+   ]
+  },
+  "id-05d4c3cab00745a0ad765b457248da7e": {
+   "since": "6.0.0",
+   "changes": []
+  },
+  "id-062b7d54c4fd4bf3ac7fb76c184f3e39": {
+   "since": "5.0.0",
+   "changes": [
+    "v6.0.0: definition changed"
+   ]
+  },
+  "id-3808ef797ad84a039df2cfb8c5ac01ec": {
+   "since": "6.0.0",
+   "changes": []
+  },
+  "id-6c34f2af93d541edba53df6ad58c1830": {
+   "since": "6.0.0",
+   "changes": []
+  },
+  "id-9141e7e5de4d4262964146e54c9339a9": {
+   "since": "6.0.0",
+   "changes": []
+  },
+  "id-95f82160a8df4211bdb8f6ff35a2dcf6": {
+   "since": "5.0.0",
+   "changes": [
+    "v6.0.0: type BusinessProcess to Constraint",
+    "v6.0.0: definition changed"
+   ]
+  },
+  "id-ab87979f7d474fe2b5f865d0b7c7de1e": {
+   "since": "6.0.0",
+   "changes": [
+    "v6.1.0: definition changed"
+   ]
+  },
+  "id-1942d1d56a7c4815b7a4f9e079817c65": {
+   "since": "6.0.0",
+   "changes": []
+  },
+  "id-0222d87b": {
+   "since": "2.0.0",
+   "changes": [
+    "v5.0.0: definition changed",
+    "v6.0.0: definition changed"
+   ]
+  },
+  "id-0755694f45e34a70809f622140a514f2": {
+   "since": "6.0.1",
+   "changes": []
+  },
+  "id-086f178265d74c8a99f11a79227b09bb": {
+   "since": "6.0.1",
+   "changes": []
+  },
+  "id-08e15794": {
+   "since": "2.0.0",
+   "changes": [
+    "v5.0.0: definition changed",
+    "v6.0.0: definition changed"
+   ]
+  },
+  "id-122da0dd17ad4909950cdbd440603b46": {
+   "since": "6.0.1",
+   "changes": []
+  },
+  "id-16bd3f16": {
+   "since": "2.0.0",
+   "changes": [
+    "v5.0.0: definition changed",
+    "v6.0.1: definition changed"
+   ]
+  },
+  "id-190c568c3db74fc8b9751f152dd9d830": {
+   "since": "6.0.1",
+   "changes": []
+  },
+  "id-194ac3d4871249f7a4fa738245375fee": {
+   "since": "6.0.1",
+   "changes": []
+  },
+  "id-22249dad9d07463f87b901c677fcea7d": {
+   "since": "6.0.0",
+   "changes": []
+  },
+  "id-2293cd3ac5f4424e890c5453798f028a": {
+   "since": "6.0.1",
+   "changes": []
+  },
+  "id-2812c66c7f1f487a83dba498a137a3f3": {
+   "since": "6.0.1",
+   "changes": []
+  },
+  "id-35b1b94f370741e7b615a638eaf224d6": {
+   "since": "6.0.1",
+   "changes": []
+  },
+  "id-379569f3749e429bbafe64ae96765fc1": {
+   "since": "6.0.1",
+   "changes": []
+  },
+  "id-3af2f04042fa49c0b07a0ccc048e54ad": {
+   "since": "6.0.1",
+   "changes": []
+  },
+  "id-3b0ae5ab295c4c7d8ccc0b0b9825265a": {
+   "since": "6.0.1",
+   "changes": []
+  },
+  "id-3b487c3db5e54a2d832509573439477f": {
+   "since": "6.0.1",
+   "changes": []
+  },
+  "id-3dc16a38b4b843bbb42185756776560f": {
+   "since": "6.0.1",
+   "changes": []
+  },
+  "id-4556e0fc515c4b8cad0ca5c6aedb5ee3": {
+   "since": "6.0.0",
+   "changes": []
+  },
+  "id-47d5c47979fa494b831b2d0184e40e66": {
+   "since": "6.0.1",
+   "changes": []
+  },
+  "id-4c06e402880640eebdb8bef43aa1aa65": {
+   "since": "6.0.1",
+   "changes": []
+  },
+  "id-4fb0027220f34075ac717a16ff6756d1": {
+   "since": "6.0.1",
+   "changes": []
+  },
+  "id-5b0b5e4fe6b54dc1b1540403e7da2e65": {
+   "since": "6.0.1",
+   "changes": [
+    "v7.0.0: definition changed"
+   ]
+  },
+  "id-5c50f7aa8c22495b84eab03d1cde160c": {
+   "since": "6.0.1",
+   "changes": []
+  },
+  "id-5f68d13f661b4d6eb2dc9f28a41ad3b7": {
+   "since": "6.0.1",
+   "changes": []
+  },
+  "id-62278508713d4c138bc66aaa7aca6e27": {
+   "since": "6.0.1",
+   "changes": []
+  },
+  "id-63d848f03f464ddca1e5352bae99b39c": {
+   "since": "6.0.1",
+   "changes": []
+  },
+  "id-67794c3fee67422fa0473377c70ab71b": {
+   "since": "6.0.1",
+   "changes": []
+  },
+  "id-68b2798f41304138925b183cc4d34e33": {
+   "since": "6.0.1",
+   "changes": []
+  },
+  "id-68cbacee899e4650984519008b505aa3": {
+   "since": "6.0.1",
+   "changes": []
+  },
+  "id-6b6f6db188704ddc8a6b4561ab096fe5": {
+   "since": "6.0.1",
+   "changes": []
+  },
+  "id-6cd0c887d6954c44aa4d9ce2080ea368": {
+   "since": "6.0.1",
+   "changes": []
+  },
+  "id-6e0c7595999744e0b47b06552ff00fbb": {
+   "since": "6.0.1",
+   "changes": []
+  },
+  "id-719a5bd20a9c4d3fac88b0ea6b3d3061": {
+   "since": "6.0.1",
+   "changes": []
+  },
+  "id-723fb7ab24274e7a92fffa3621393e99": {
+   "since": "5.0.0",
+   "changes": [
+    "v6.0.0: definition changed"
+   ]
+  },
+  "id-738435931d4842f2a3372b66465fa5d5": {
+   "since": "6.0.1",
+   "changes": []
+  },
+  "id-7508fd78fa224f8a99e81521b0c49f30": {
+   "since": "6.0.1",
+   "changes": []
+  },
+  "id-7c156051a8124c4bbf52c902a3f486ef": {
+   "since": "6.0.1",
+   "changes": []
+  },
+  "id-82a3f9b713274ae4b2515284dc53f8ea": {
+   "since": "6.0.1",
+   "changes": []
+  },
+  "id-840888b635534bb58b68327c9e787520": {
+   "since": "6.0.1",
+   "changes": []
+  },
+  "id-8544e32c772d4f238f63f88719c07f41": {
+   "since": "6.0.1",
+   "changes": []
+  },
+  "id-86364b1d422c4ffd82e537c54e54daa9": {
+   "since": "6.0.1",
+   "changes": []
+  },
+  "id-8ad8920965fd49f48034d69b0bdb56ea": {
+   "since": "6.0.1",
+   "changes": []
+  },
+  "id-910f0d0a8d8747fdae5343e30c3c2691": {
+   "since": "6.0.1",
+   "changes": []
+  },
+  "id-9277b718f7264ddfb8748bd53f58f1a5": {
+   "since": "6.0.1",
+   "changes": []
+  },
+  "id-94222918ef5440b7bab26a2abbc43c7a": {
+   "since": "6.0.1",
+   "changes": []
+  },
+  "id-95717c30d1ee44b2b1ec95428973d5bf": {
+   "since": "6.0.1",
+   "changes": [
+    "v7.0.0: definition changed"
+   ]
+  },
+  "id-9a17f7534ceb494e924f4ba2ff22c47c": {
+   "since": "6.0.1",
+   "changes": []
+  },
+  "id-9d687c45317c4620a8174a9b7a4ec048": {
+   "since": "6.0.1",
+   "changes": []
+  },
+  "id-9e64cbd167464222a0483ab768511828": {
+   "since": "6.0.1",
+   "changes": []
+  },
+  "id-a19628a313404c88b281627ff322a503": {
+   "since": "6.0.1",
+   "changes": []
+  },
+  "id-a5c946cf69054078a8e47f232b451cb6": {
+   "since": "6.0.1",
+   "changes": []
+  },
+  "id-aa0fc16198ae421387658ce1d87a7c15": {
+   "since": "6.0.1",
+   "changes": []
+  },
+  "id-aa9158fffe5e400d95750508ba9547d4": {
+   "since": "6.0.1",
+   "changes": []
+  },
+  "id-abbfdeb60e80484e8aa310f3deb637ae": {
+   "since": "6.0.1",
+   "changes": []
+  },
+  "id-b6c4ca98ad9d419f97217f230cd00114": {
+   "since": "6.0.1",
+   "changes": []
+  },
+  "id-b840944ee76e4b6d8dfcf193fbf125f2": {
+   "since": "6.0.1",
+   "changes": []
+  },
+  "id-b95d0d53036649fd80af77a8bba4f6f1": {
+   "since": "6.0.1",
+   "changes": []
+  },
+  "id-d2aa7d50ad78464496e680b6f220e04a": {
+   "since": "6.0.1",
+   "changes": []
+  },
+  "id-d4830f516a8d404f832f0c41bc91ce94": {
+   "since": "6.0.1",
+   "changes": []
+  },
+  "id-d90d9d00f2194ed2841b85ea15fad93d": {
+   "since": "6.0.1",
+   "changes": []
+  },
+  "id-dafa7768294a49dbbcc231cd9c5d9143": {
+   "since": "6.0.1",
+   "changes": []
+  },
+  "id-dba9b348df584142a1fa0d90d14da3a5": {
+   "since": "6.0.1",
+   "changes": []
+  },
+  "id-ddb51f98701943ac954ea11626cf0f92": {
+   "since": "6.0.1",
+   "changes": []
+  },
+  "id-dfeaf5e3d97c46bf977a49e747d9ead2": {
+   "since": "6.0.1",
+   "changes": []
+  },
+  "id-e02d644e510e445da4b2983708c66f5f": {
+   "since": "6.0.1",
+   "changes": []
+  },
+  "id-e282c7d43a7e4a15afa2dba80737f81f": {
+   "since": "6.0.1",
+   "changes": []
+  },
+  "id-e2ca4dafd9d54d13aaa28b94cec7ee7e": {
+   "since": "6.0.1",
+   "changes": []
+  },
+  "id-e5fc5190d15c44e091a5ec91c7da0dd7": {
+   "since": "6.0.1",
+   "changes": []
+  },
+  "id-eb4a3a7de2534af9b5415355e4a0c45f": {
+   "since": "6.0.1",
+   "changes": []
+  },
+  "id-ec070a4b8f1144ef9e99a6eb6444cd2c": {
+   "since": "6.0.1",
+   "changes": []
+  },
+  "id-ed6cf793e02d4fd5947249c7a1a9d927": {
+   "since": "5.0.0",
+   "changes": [
+    "v6.0.0: definition changed"
+   ]
+  },
+  "id-eeb5dcb4": {
+   "since": "2.0.0",
+   "changes": [
+    "v5.0.0: definition changed",
+    "v6.0.0: definition changed"
+   ]
+  },
+  "id-eff588a43d654632b85e7dc605e045d4": {
+   "since": "6.0.1",
+   "changes": []
+  },
+  "id-fbd07d70afdf43caa5fab66efef10990": {
+   "since": "6.0.1",
+   "changes": []
+  },
+  "id-fdf39d81fc5045c9ba388281aa4b3861": {
+   "since": "6.0.1",
+   "changes": []
+  },
+  "id-ff9eea3b11d64f168d3372dbbe61aabb": {
+   "since": "5.0.0",
+   "changes": [
+    "v6.0.0: definition changed"
+   ]
+  },
+  "id-be7515a0dc8a4351bf64aa4b253fbc43": {
+   "since": "6.0.0",
+   "changes": [
+    "v6.0.1: definition changed"
+   ]
+  },
+  "id-8a27ed035d43401e8b22fd1db2939c5a": {
+   "since": "6.0.0",
+   "changes": [
+    "v7.0.0: definition changed"
+   ]
+  },
+  "id-0fcbd31e": {
+   "since": "2.0.0",
+   "changes": [
+    "v3.0.0: definition changed",
+    "v3.1.0: renamed from Interoperability Principle",
+    "v3.1.0: definition changed",
+    "v5.0.0: definition changed",
+    "v6.0.0: definition changed"
+   ]
+  },
+  "id-14eadc28014140d4a0d87c9051fc1155": {
+   "since": "7.0.0",
+   "changes": []
+  },
+  "id-239314ca58b94e02ba5513d937e980ee": {
+   "since": "4.0.0",
+   "changes": [
+    "v5.0.0: definition changed",
+    "v6.0.1: definition changed",
+    "v6.1.0: definition changed",
+    "v7.0.0: renamed from Once Only",
+    "v7.0.0: definition changed"
+   ]
+  },
+  "id-23cbecc3971547a6ab0f48487663cde2": {
+   "since": "7.0.0",
+   "changes": []
+  },
+  "id-26bda8dc316643fcbc1e6c488d1b545f": {
+   "since": "7.0.0",
+   "changes": []
+  },
+  "id-2f2898b9c89e4032abe9eba08d639120": {
+   "since": "7.0.0",
+   "changes": []
+  },
+  "id-395f86fbbdbf4a7ca13b26017629fcd2": {
+   "since": "7.0.0",
+   "changes": []
+  },
+  "id-3aa3a1ab00b5415b83dcf6cf21c8b55b": {
+   "since": "6.0.1",
+   "changes": [
+    "v6.1.0: definition changed",
+    "v7.0.0: renamed from Digital Partnership",
+    "v7.0.0: definition changed"
+   ]
+  },
+  "id-40eed5d3780a4385a364dd8c6bdbded0": {
+   "since": "6.0.1",
+   "changes": [
+    "v6.1.0: definition changed",
+    "v7.0.0: renamed from Security by Design",
+    "v7.0.0: definition changed"
+   ]
+  },
+  "id-4319d52978cf4776af2d65b5bb6f73b9": {
+   "since": "7.0.0",
+   "changes": []
+  },
+  "id-4b820aa2e2fd4ffe881339b8b34f91d1": {
+   "since": "7.0.0",
+   "changes": []
+  },
+  "id-4ddecc498e594be9875137dfd988bf03": {
+   "since": "7.0.0",
+   "changes": []
+  },
+  "id-50ce3310281842aea331c8863313effa": {
+   "since": "5.0.0",
+   "changes": [
+    "v6.0.0: definition changed"
+   ]
+  },
+  "id-51563536a72a42989dae5afecc45a012": {
+   "since": "7.0.0",
+   "changes": []
+  },
+  "id-51d9f05d1d9d4ee48a908ffcb6692032": {
+   "since": "4.0.0",
+   "changes": [
+    "v5.0.0: definition changed",
+    "v6.0.1: definition changed",
+    "v6.1.0: definition changed",
+    "v7.0.0: renamed from Integrated Horizontal User Experience",
+    "v7.0.0: definition changed"
+   ]
+  },
+  "id-52f10b43df964f328f63b138c91f75c2": {
+   "since": "4.0.0",
+   "changes": [
+    "v5.0.0: definition changed",
+    "v6.0.1: definition changed",
+    "v6.1.0: definition changed",
+    "v7.0.0: renamed from Service Orientation",
+    "v7.0.0: definition changed"
+   ]
+  },
+  "id-5462cb8faf8944949d00eb361d8b8350": {
+   "since": "7.0.0",
+   "changes": []
+  },
+  "id-5720c7b2cb9347e8a9515ebb9b49d865": {
+   "since": "7.0.0",
+   "changes": []
+  },
+  "id-5e7e83625e3a435b87877cad587b5160": {
+   "since": "7.0.0",
+   "changes": []
+  },
+  "id-60f4eb05ac00465793e6a9d36a26d534": {
+   "since": "7.0.0",
+   "changes": []
+  },
+  "id-6abb12c9c1184bf88b80ae2ae5210856": {
+   "since": "4.0.0",
+   "changes": [
+    "v5.0.0: definition changed",
+    "v6.0.1: definition changed",
+    "v6.1.0: definition changed",
+    "v7.0.0: definition changed"
+   ]
+  },
+  "id-6d2d6f5c78f24cffa5a5f87bf114d4db": {
+   "since": "6.0.1",
+   "changes": [
+    "v6.1.0: definition changed",
+    "v7.0.0: definition changed"
+   ]
+  },
+  "id-6fbe7b035d1c484687d939057fe53722": {
+   "since": "6.0.1",
+   "changes": [
+    "v6.1.0: definition changed",
+    "v7.0.0: renamed from Administrative Simplification",
+    "v7.0.0: definition changed"
+   ]
+  },
+  "id-746818b8f3ea4854bd498696a5d22e4f": {
+   "since": "4.0.0",
+   "changes": [
+    "v5.0.0: definition changed",
+    "v6.0.1: definition changed",
+    "v6.1.0: definition changed",
+    "v7.0.0: definition changed"
+   ]
+  },
+  "id-79a83cbe60004dc1b8274e076357dd4b": {
+   "since": "7.0.0",
+   "changes": []
+  },
+  "id-7d69ad12-7c69-4321-bfd2-e0aa0cb188c7": {
+   "since": "4.0.0",
+   "changes": [
+    "v5.0.0: definition changed",
+    "v6.0.0: definition changed"
+   ]
+  },
+  "id-838b88d4f7c64a4698032b36c441a389": {
+   "since": "4.0.0",
+   "changes": [
+    "v5.0.0: definition changed",
+    "v6.0.1: definition changed",
+    "v6.1.0: definition changed",
+    "v7.0.0: definition changed"
+   ]
+  },
+  "id-8498a2d11e8940afa89d6c7743ec9abc": {
+   "since": "4.0.0",
+   "changes": [
+    "v5.0.0: definition changed",
+    "v6.0.1: definition changed",
+    "v6.1.0: definition changed",
+    "v7.0.0: renamed from Technology Neutrality",
+    "v7.0.0: definition changed"
+   ]
+  },
+  "id-85fe438fa7d24061a85bd216dfaff757": {
+   "since": "7.0.0",
+   "changes": []
+  },
+  "id-869a9f60470d4301aa4b9f325fa54a6e": {
+   "since": "7.0.0",
+   "changes": []
+  },
+  "id-87dc525c201944eea1bcf2d74420df08": {
+   "since": "7.0.0",
+   "changes": []
+  },
+  "id-8d20143818774b0fa986c4cf8c49114a": {
+   "since": "7.0.0",
+   "changes": []
+  },
+  "id-91b48fcce61a4fc88b9319f4e39d493b": {
+   "since": "7.0.0",
+   "changes": []
+  },
+  "id-987b10809b1d4d59accd13c914ea1235": {
+   "since": "7.0.0",
+   "changes": []
+  },
+  "id-9d94bf9dbfa64d7ab74fa57f0ca12de9": {
+   "since": "7.0.0",
+   "changes": []
+  },
+  "id-9e738db202e64ab082ed3d002a9f3e74": {
+   "since": "4.0.0",
+   "changes": [
+    "v5.0.0: definition changed",
+    "v6.0.1: definition changed",
+    "v6.1.0: definition changed",
+    "v7.0.0: renamed from Social participation",
+    "v7.0.0: definition changed"
+   ]
+  },
+  "id-a385f786d3e240ada90e614824920636": {
+   "since": "7.0.0",
+   "changes": []
+  },
+  "id-a81885c16ed445ce91b54b7b88df6ace": {
+   "since": "7.0.0",
+   "changes": []
+  },
+  "id-abe2ec3a44264d37a273caa021f490c4": {
+   "since": "7.0.0",
+   "changes": []
+  },
+  "id-ad569d625dd7446eaf6dad8d2a45df09": {
+   "since": "4.0.0",
+   "changes": [
+    "v5.0.0: definition changed",
+    "v6.0.1: definition changed",
+    "v6.1.0: definition changed",
+    "v7.0.0: renamed from Evidence based Public Policy",
+    "v7.0.0: definition changed"
+   ]
+  },
+  "id-ada0c763c6944372861750adf204dfa3": {
+   "since": "4.0.0",
+   "changes": [
+    "v5.0.0: definition changed",
+    "v6.0.1: definition changed",
+    "v6.1.0: definition changed",
+    "v7.0.0: definition changed"
+   ]
+  },
+  "id-b1e59d75fb29421598a49308975a95c7": {
+   "since": "7.0.0",
+   "changes": []
+  },
+  "id-ba44fcc6d4c24548b91f81a70ea78a69": {
+   "since": "7.0.0",
+   "changes": []
+  },
+  "id-bb74bbc5bfb0463884adffbb722287e4": {
+   "since": "4.0.0",
+   "changes": [
+    "v5.0.0: definition changed",
+    "v6.0.1: definition changed",
+    "v6.1.0: definition changed",
+    "v7.0.0: definition changed"
+   ]
+  },
+  "id-bda2a905a816416e86ca5912e829ec23": {
+   "since": "4.0.0",
+   "changes": [
+    "v5.0.0: definition changed",
+    "v6.0.1: definition changed",
+    "v6.1.0: definition changed",
+    "v7.0.0: definition changed"
+   ]
+  },
+  "id-c29facd309ae4efea7ccb80c43b8d5f6": {
+   "since": "7.0.0",
+   "changes": []
+  },
+  "id-c3df67b84ff64e10a78133d1de591d13": {
+   "since": "7.0.0",
+   "changes": []
+  },
+  "id-c5f33385f3b8426dac1729919f217bd0": {
+   "since": "7.0.0",
+   "changes": []
+  },
+  "id-c7fa5500780e4e25b226de2de91f012c": {
+   "since": "6.0.0",
+   "changes": [
+    "v6.0.1: definition changed",
+    "v6.1.0: definition changed",
+    "v7.0.0: definition changed"
+   ]
+  },
+  "id-e17d1bc6c31749d6ba654528e7f4eba7": {
+   "since": "6.0.0",
+   "changes": [
+    "v6.0.1: definition changed",
+    "v6.1.0: definition changed",
+    "v7.0.0: definition changed"
+   ]
+  },
+  "id-e58aa0854ee644fcbe93ed7352835ab0": {
+   "since": "4.0.0",
+   "changes": [
+    "v5.0.0: definition changed",
+    "v6.0.1: definition changed",
+    "v6.1.0: definition changed",
+    "v7.0.0: renamed from EU Legislation Compliance",
+    "v7.0.0: definition changed"
+   ]
+  },
+  "id-e7eaffb8bbd04dccbac281bf7ef2510d": {
+   "since": "2.0.0",
+   "changes": [
+    "v4.0.0: definition changed",
+    "v5.0.0: definition changed",
+    "v6.0.1: definition changed",
+    "v6.1.0: definition changed",
+    "v7.0.0: definition changed"
+   ]
+  },
+  "id-f4f551a1e80341cfa6a7ad7e2eff9a97": {
+   "since": "6.0.0",
+   "changes": [
+    "v6.0.1: definition changed",
+    "v6.1.0: definition changed",
+    "v7.0.0: definition changed"
+   ]
+  },
+  "id-f9592b9a02314ab6843c813488bcb8a7": {
+   "since": "7.0.0",
+   "changes": []
+  },
+  "id-fb1096f60f964958845440f486fe5a14": {
+   "since": "6.0.1",
+   "changes": [
+    "v6.1.0: definition changed",
+    "v7.0.0: renamed from EU Localisation Framework compliance",
+    "v7.0.0: definition changed"
+   ]
+  },
+  "id-fbfd249b29854134b60ac218ec19d9a7": {
+   "since": "7.0.0",
+   "changes": []
+  },
+  "id-00dad77276ec4d9aa08825da4857750e": {
+   "since": "6.0.1",
+   "changes": []
+  },
+  "id-0483bf912910407097aad08dc16c655b": {
+   "since": "5.0.0",
+   "changes": [
+    "v6.0.0: renamed from Detail-Level Architecture Requirement",
+    "v6.0.0: definition changed"
+   ]
+  },
+  "id-06d8b7c292b645a2aed6f993191560a8": {
+   "since": "1.0.0",
+   "changes": [
+    "v2.0.0: definition changed",
+    "v2.1.0: definition changed",
+    "v3.0.0: definition changed",
+    "v3.1.0: definition changed",
+    "v5.0.0: definition changed",
+    "v6.0.0: type BusinessObject to Requirement",
+    "v6.0.0: definition changed",
+    "v7.0.0: definition changed"
+   ]
+  },
+  "id-08be9d3240404f1999c00301125cae13": {
+   "since": "6.0.1",
+   "changes": []
+  },
+  "id-0ad84f46d1564bf58a2e0dbd02b066f2": {
+   "since": "6.0.0",
+   "changes": [
+    "v7.0.0: definition changed"
+   ]
+  },
+  "id-0f72b7c1218c4a31b6050d3205e024a5": {
+   "since": "6.0.1",
+   "changes": []
+  },
+  "id-1500ff26bdce4826a6a12aef287072e4": {
+   "since": "5.0.0",
+   "changes": [
+    "v6.0.0: definition changed"
+   ]
+  },
+  "id-176715abb6ae4961ba8c2bfafcafaf5a": {
+   "since": "7.0.0",
+   "changes": []
+  },
+  "id-1e8636f7706c48358a4a1f157ffe193d": {
+   "since": "6.0.1",
+   "changes": []
+  },
+  "id-21b6c0dc123c49848b83457c0a9fb0e9": {
+   "since": "6.0.1",
+   "changes": []
+  },
+  "id-222bdd4e6695478391700fd51ef7ad0f": {
+   "since": "6.0.1",
+   "changes": []
+  },
+  "id-238dd32d5a324b1e8f6bf27367109991": {
+   "since": "6.0.1",
+   "changes": []
+  },
+  "id-2b40ac3fb93a43ecbf216bccab57b8a9": {
+   "since": "5.0.0",
+   "changes": [
+    "v6.0.0: definition changed"
+   ]
+  },
+  "id-2da57bd8a48c46c8a4a1cdbb600ae042": {
+   "since": "5.0.0",
+   "changes": [
+    "v6.0.0: definition changed"
+   ]
+  },
+  "id-341d316a-aec0-47b6-9c2f-f8d9403fcf74": {
+   "since": "3.0.0",
+   "changes": [
+    "v3.1.0: definition changed",
+    "v5.0.0: definition changed",
+    "v6.0.0: definition changed"
+   ]
+  },
+  "id-3604d311ceba46f5ba268756b708da54": {
+   "since": "6.0.0",
+   "changes": []
+  },
+  "id-36395f86310444b898c52f58228e5cc7": {
+   "since": "6.0.1",
+   "changes": []
+  },
+  "id-3b233a9b113e4ae8ad613c24e247c7ea": {
+   "since": "6.0.1",
+   "changes": []
+  },
+  "id-3bbd229e84da404f88e88272cab203e1": {
+   "since": "6.0.0",
+   "changes": []
+  },
+  "id-421c3a074ca04388b16288e05a8c62c5": {
+   "since": "6.0.1",
+   "changes": []
+  },
+  "id-4239b48cde9a466587de2f8c723f6dd9": {
+   "since": "6.0.1",
+   "changes": []
+  },
+  "id-4966975f13a84d22b017b76873e5b206": {
+   "since": "6.0.1",
+   "changes": []
+  },
+  "id-4a6fa764ffe841fca6f910887d5f675e": {
+   "since": "6.0.1",
+   "changes": []
+  },
+  "id-53a976c3fced4af1b44a9737c670e085": {
+   "since": "5.0.0",
+   "changes": [
+    "v6.0.0: definition changed"
+   ]
+  },
+  "id-58525ff8a70449c0992b50e0ea3a228a": {
+   "since": "6.0.1",
+   "changes": []
+  },
+  "id-59d952d5f7074a5393ceab07ae9687cc": {
+   "since": "6.0.1",
+   "changes": []
+  },
+  "id-5ae1f3b2ad3648c99faebffc34d7a8f9": {
+   "since": "5.0.0",
+   "changes": [
+    "v6.0.0: type BusinessObject to Requirement",
+    "v6.0.0: definition changed"
+   ]
+  },
+  "id-5d7ffc23798a4079aa209a736e80342a": {
+   "since": "6.0.1",
+   "changes": []
+  },
+  "id-602e5e149516424c839a50d9697279d7": {
+   "since": "6.0.0",
+   "changes": [
+    "v6.0.1: definition changed"
+   ]
+  },
+  "id-65e929ed30f941d8aad20c73a122366d": {
+   "since": "6.0.1",
+   "changes": []
+  },
+  "id-67b93fa70d0742ea9428bd7b5c3f305f": {
+   "since": "6.0.1",
+   "changes": []
+  },
+  "id-6a408daa0a294039b2e06faaa25cc679": {
+   "since": "6.0.1",
+   "changes": []
+  },
+  "id-6af2510429fb4e559cb7efc00aafb16c": {
+   "since": "6.0.1",
+   "changes": []
+  },
+  "id-7bb9157c977b4fdd88f70f838a69ee57": {
+   "since": "6.0.1",
+   "changes": []
+  },
+  "id-88e92b9cb0894e47b57aa6e4726ef6d4": {
+   "since": "6.0.1",
+   "changes": []
+  },
+  "id-8f2caa9e81714021bb6fc398ec3bf871": {
+   "since": "6.0.1",
+   "changes": []
+  },
+  "id-8f4ef25919cc47efaa8aa7059fc94711": {
+   "since": "6.0.1",
+   "changes": []
+  },
+  "id-90e8a260b8b2472199c816d82330e4aa": {
+   "since": "6.0.1",
+   "changes": []
+  },
+  "id-9111d88444a64556a0169d1afc596d6c": {
+   "since": "6.0.1",
+   "changes": []
+  },
+  "id-93038b6470a249cdad6d53a32205c692": {
+   "since": "6.0.1",
+   "changes": []
+  },
+  "id-a2a8691d3cbd47069327e61bdd92d148": {
+   "since": "6.0.1",
+   "changes": []
+  },
+  "id-a4b966798e014142a9c982c82a0f26f3": {
+   "since": "6.0.1",
+   "changes": []
+  },
+  "id-a958624bb7754940bb58dba1b3a1dc03": {
+   "since": "6.0.1",
+   "changes": []
+  },
+  "id-a9ee5309c16846db97b7ddfc4d3e6b7c": {
+   "since": "6.0.1",
+   "changes": []
+  },
+  "id-b14ce7915f1845be839cf2659944c1cf": {
+   "since": "4.0.0",
+   "changes": [
+    "v5.0.0: definition changed",
+    "v6.0.1: type Principle to Requirement",
+    "v6.0.1: definition changed"
+   ]
+  },
+  "id-c2e1e7ae86f840ab8e2c273a35aaf1d4": {
+   "since": "6.0.0",
+   "changes": [
+    "v6.0.1: definition changed"
+   ]
+  },
+  "id-c32b1ce85d3d4696903c4f0052cb7a40": {
+   "since": "6.0.1",
+   "changes": []
+  },
+  "id-c362d5087c1145998842e84de30cd459": {
+   "since": "6.0.1",
+   "changes": []
+  },
+  "id-c3d242c235b9419482a76f2f5a51c796": {
+   "since": "6.0.1",
+   "changes": []
+  },
+  "id-d61491f4aa7e4af7b831737b24a87a14": {
+   "since": "6.0.1",
+   "changes": []
+  },
+  "id-e960a7360d594a7bb60283ae4544892b": {
+   "since": "6.0.1",
+   "changes": []
+  },
+  "id-ea5c1e25d5b245338ac04d4109b7e967": {
+   "since": "6.0.1",
+   "changes": []
+  },
+  "id-ea6e3cccd4734a23b2ab9d7cef056985": {
+   "since": "6.0.1",
+   "changes": []
+  },
+  "id-ed3e90e528254e17b88765f1341bde3e": {
+   "since": "5.0.0",
+   "changes": [
+    "v6.0.0: type BusinessObject to Requirement",
+    "v6.0.0: definition changed"
+   ]
+  },
+  "id-efc22885468e4b7993b5dc07fc048f8b": {
+   "since": "6.0.1",
+   "changes": []
+  },
+  "id-f63824b2372741b7b22b91f4bb67ff4f": {
+   "since": "6.0.1",
+   "changes": []
+  },
+  "id-f6f841fe234d47ee955c46e72390fb69": {
+   "since": "6.0.1",
+   "changes": []
+  },
+  "id-f8a3061e4fd7437ebe3f1cf486bfdfea": {
+   "since": "5.0.0",
+   "changes": [
+    "v6.0.0: renamed from Architecture Building Block",
+    "v6.0.0: definition changed"
+   ]
+  },
+  "id-f9c9463aac054da1b402db7798dbc5b2": {
+   "since": "1.0.0",
+   "changes": [
+    "v2.0.0: definition changed",
+    "v2.1.0: definition changed",
+    "v3.0.0: definition changed",
+    "v3.1.0: definition changed",
+    "v5.0.0: definition changed",
+    "v6.0.0: type BusinessObject to Requirement",
+    "v6.0.0: definition changed",
+    "v7.0.0: definition changed"
+   ]
+  },
+  "id-ff554c1649b74988badfcabe2678b1e0": {
+   "since": "6.0.1",
+   "changes": []
+  },
+  "id-935ae37d44404b1cbdc09ea9e7b86246": {
+   "since": "5.0.0",
+   "changes": [
+    "v6.0.0: definition changed"
+   ]
+  },
+  "id-aacbf99844774a21878593441c7bebf5": {
+   "since": "5.0.0",
+   "changes": [
+    "v6.0.0: definition changed"
+   ]
+  },
+  "id-bbe9895958bb4cd8aade64104bd1b157": {
+   "since": "5.0.0",
+   "changes": [
+    "v6.0.0: definition changed"
+   ]
+  },
+  "id-c5c2f3fc892e4c4983f2133cb39745d8": {
+   "since": "5.0.0",
+   "changes": [
+    "v6.0.0: definition changed"
+   ]
+  },
+  "id-c967ef45341d458b952190c1b4cd71e7": {
+   "since": "5.0.0",
+   "changes": [
+    "v6.0.0: definition changed"
+   ]
+  },
+  "id-0b945c8b03a740429f66fc9c0351cbfa": {
+   "since": "6.0.0",
+   "changes": []
+  },
+  "id-24f959c1db2c4aed8ee6372f2a0539d5": {
+   "since": "6.0.0",
+   "changes": []
+  },
+  "id-4483aec72fab48dbb9d7b4513d136046": {
+   "since": "6.0.0",
+   "changes": []
+  },
+  "id-6b508631a09745e08a9b4b0ca72005e8": {
+   "since": "6.0.0",
+   "changes": []
+  },
+  "id-75ed1b8bd0324ad5828ddecec2f93e9f": {
+   "since": "5.0.0",
+   "changes": [
+    "v6.0.0: definition changed"
+   ]
+  },
+  "id-0068d6aa6b214b7dab50025f9883fb79": {
+   "since": "5.0.0",
+   "changes": [
+    "v6.0.0: definition changed"
+   ]
+  },
+  "id-00954797d6b7440aa50a478b64632874": {
+   "since": "7.0.0",
+   "changes": []
+  },
+  "id-0c1f4531-ac3f-4748-bda6-eff56d7011ad": {
+   "since": "3.1.0",
+   "changes": [
+    "v6.0.0: definition changed"
+   ]
+  },
+  "id-11d9e979f306455b82da7a31571f8639": {
+   "since": "6.0.0",
+   "changes": []
+  },
+  "id-12408507ad7e417b88dc1c59afbcc22b": {
+   "since": "6.0.0",
+   "changes": []
+  },
+  "id-1317aa685ea84bb0a241ab89b83969ee": {
+   "since": "6.0.0",
+   "changes": []
+  },
+  "id-14fba24d38664ffb9c05a9490e42e268": {
+   "since": "4.1.0",
+   "changes": [
+    "v5.0.0: renamed from Infrastructure Translation Enablers",
+    "v6.0.0: definition changed"
+   ]
+  },
+  "id-16672059f1f446fe9d73cd3873a861c8": {
+   "since": "7.0.0",
+   "changes": []
+  },
+  "id-17b949e431f546f7b1ffea0b12fe6c3b": {
+   "since": "6.0.1",
+   "changes": []
+  },
+  "id-1aa06131fcd74cd6953109c75d2e7cb4": {
+   "since": "5.0.0",
+   "changes": [
+    "v6.0.0: definition changed"
+   ]
+  },
+  "id-1dd1e718d514473ea472f6aa3a6fd28d": {
+   "since": "4.1.0",
+   "changes": [
+    "v5.0.0: renamed from Infrastructure Privacy enablers",
+    "v6.0.0: definition changed"
+   ]
+  },
+  "id-1e9877c74137492e8bb0654660e4da7d": {
+   "since": "7.0.0",
+   "changes": []
+  },
+  "id-1ea8e77a3f20468caaf357489f531a79": {
+   "since": "7.0.0",
+   "changes": []
+  },
+  "id-20645d46a5574e57a0164c4279f4ace2": {
+   "since": "6.0.1",
+   "changes": []
+  },
+  "id-237098e71b014e6fbea43fbaa5433e6d": {
+   "since": "6.0.0",
+   "changes": []
+  },
+  "id-2cca9e2a-1713-4cf6-baa1-3a65f6d92c07": {
+   "since": "2.0.0",
+   "changes": [
+    "v3.0.0: type BusinessObject to Grouping",
+    "v3.0.0: definition changed",
+    "v3.1.0: renamed from Semantic content",
+    "v6.0.0: definition changed"
+   ]
+  },
+  "id-2ebf3aabf9ce482b975fc20f0ff14602": {
+   "since": "7.0.0",
+   "changes": []
+  },
+  "id-31666d32b4d249dfa3493f7c8555a744": {
+   "since": "2.0.0",
+   "changes": [
+    "v3.0.0: renamed from Key Interoperability readiness ABBs",
+    "v5.0.0: definition changed",
+    "v6.0.0: type Assessment to Grouping",
+    "v6.0.0: definition changed"
+   ]
+  },
+  "id-32f5f50aefd84a1f98bed2ec6db3b608": {
+   "since": "4.1.0",
+   "changes": [
+    "v5.0.0: renamed from Infrastructure Data Source Enablers",
+    "v6.0.0: definition changed"
+   ]
+  },
+  "id-33f3e40c3d7647cc947a00d52c753948": {
+   "since": "7.0.0",
+   "changes": []
+  },
+  "id-363195e3665443d7980fb33c5eb2a23d": {
+   "since": "6.0.0",
+   "changes": []
+  },
+  "id-39a0d3bc6f2244378e8aa007eb17788e": {
+   "since": "5.0.0",
+   "changes": [
+    "v6.0.0: definition changed"
+   ]
+  },
+  "id-3e69137d3af74761a260ea3c3596aa16": {
+   "since": "6.1.0",
+   "changes": []
+  },
+  "id-3e96f608156c446fa34f162ad56b8e73": {
+   "since": "6.0.0",
+   "changes": []
+  },
+  "id-4122b7be2cf04cd7807152a8b68971e1": {
+   "since": "6.0.0",
+   "changes": []
+  },
+  "id-42a1e1239dfa46aba77db9c824279cb2": {
+   "since": "4.1.0",
+   "changes": [
+    "v5.0.0: renamed from Infrastructure Discovery Enablers",
+    "v6.0.0: renamed from Discovery Enablers",
+    "v6.0.0: definition changed",
+    "v7.0.0: definition changed"
+   ]
+  },
+  "id-43a4ce7ab64749a4aa27a05cee9ead08": {
+   "since": "7.0.0",
+   "changes": []
+  },
+  "id-4716947471814e58b61ddb19f34eec0c": {
+   "since": "4.1.0",
+   "changes": [
+    "v5.0.0: renamed from Infrastructure Security Enablers",
+    "v6.0.0: definition changed"
+   ]
+  },
+  "id-4a996961412440af8d6832d6ba2ef244": {
+   "since": "6.0.0",
+   "changes": []
+  },
+  "id-4e3a7a824dd2445684e7b839ba3fe7c6": {
+   "since": "6.0.1",
+   "changes": [
+    "v7.0.0: renamed from Digital Public Service Strategy (Public Policy Cycle) Principle Catalogue"
+   ]
+  },
+  "id-527eec39-ee08-48bc-a71e-52bb730edffb": {
+   "since": "3.0.0",
+   "changes": [
+    "v3.1.0: renamed from Operational content",
+    "v6.0.0: definition changed"
+   ]
+  },
+  "id-5343d0b89ba543d19539d02d1c2703e0": {
+   "since": "6.1.0",
+   "changes": []
+  },
+  "id-58bf5bad-9002-4050-a472-4c0e64a149fb": {
+   "since": "3.0.0",
+   "changes": [
+    "v3.1.0: renamed from Legal interoperabiliity content",
+    "v6.0.0: definition changed"
+   ]
+  },
+  "id-59a1ce8b47bc4233beeda33db4aa732e": {
+   "since": "7.0.0",
+   "changes": []
+  },
+  "id-5b1315a6db5b4ed6842cf875fef60d50": {
+   "since": "6.0.0",
+   "changes": []
+  },
+  "id-5f6675816cc3463abe1cc9f3f31e4c02": {
+   "since": "6.0.0",
+   "changes": [
+    "v7.0.0: definition changed"
+   ]
+  },
+  "id-5fb9897cfe714c0e808c674d01cee103": {
+   "since": "7.0.0",
+   "changes": []
+  },
+  "id-6125e7f35462412790a16925db3b18e3": {
+   "since": "7.0.0",
+   "changes": []
+  },
+  "id-626c949013744e13aaed15981ffce886": {
+   "since": "6.0.0",
+   "changes": []
+  },
+  "id-643c94f3b9ca4067ac18d5ae7cb0571b": {
+   "since": "5.0.0",
+   "changes": [
+    "v6.0.0: definition changed"
+   ]
+  },
+  "id-656bb32d6f3f456b8a51754714649e53": {
+   "since": "7.0.0",
+   "changes": []
+  },
+  "id-68ed8fc1bd6f45e8af9093412c32ce2a": {
+   "since": "4.1.0",
+   "changes": [
+    "v5.0.0: renamed from Infrastructure Analytics Enablers",
+    "v6.0.0: definition changed"
+   ]
+  },
+  "id-6e1277764a8e4853a79a35f13ad5409d": {
+   "since": "5.0.0",
+   "changes": [
+    "v6.0.0: definition changed"
+   ]
+  },
+  "id-6f32400029fb443eb2a7dc301f09bf94": {
+   "since": "6.0.0",
+   "changes": [
+    "v6.1.0: definition changed",
+    "v7.0.0: definition changed"
+   ]
+  },
+  "id-6f5f749a2a344103bb9ab1a64cd454fe": {
+   "since": "6.0.1",
+   "changes": []
+  },
+  "id-71f901047e904a9ba14953e2846951e7": {
+   "since": "6.0.1",
+   "changes": []
+  },
+  "id-77cd5d71a9904e6181da8360eac795a0": {
+   "since": "6.0.0",
+   "changes": []
+  },
+  "id-77f448dae4e54df7aa29cf7c0c2f5710": {
+   "since": "5.0.0",
+   "changes": [
+    "v6.0.0: definition changed"
+   ]
+  },
+  "id-7c9ce57ff0af4a79b9747471df55c9a8": {
+   "since": "6.0.1",
+   "changes": []
+  },
+  "id-7e5ae3bb8b674c8c8a62320012cc0f25": {
+   "since": "6.0.1",
+   "changes": []
+  },
+  "id-85a6b4002cad496480ceee908225cbdd": {
+   "since": "6.0.0",
+   "changes": []
+  },
+  "id-89c4b0d04d094b9f8fc4a12f01b60afb": {
+   "since": "6.0.1",
+   "changes": []
+  },
+  "id-8a3617e4-ec70-432e-bcbe-07a5e5b23d21": {
+   "since": "3.1.0",
+   "changes": [
+    "v6.0.0: definition changed"
+   ]
+  },
+  "id-8b43bc0448914efcb69accd3c97c4e0b": {
+   "since": "6.0.1",
+   "changes": []
+  },
+  "id-8e907aae74414f6c9911332a97dd56e3": {
+   "since": "6.0.1",
+   "changes": []
+  },
+  "id-8f76853dd0a640c0a85be5e643f1663c": {
+   "since": "6.0.0",
+   "changes": [
+    "v6.1.0: definition changed",
+    "v7.0.0: definition changed"
+   ]
+  },
+  "id-92bb7eeed405465380a9b91eebf06d19": {
+   "since": "6.0.0",
+   "changes": []
+  },
+  "id-954a9420b048408d9e0f3cbb9a855554": {
+   "since": "4.1.0",
+   "changes": [
+    "v5.0.0: renamed from Detail-Level design of a digital public service/Documentation of an existing digital public service",
+    "v6.0.1: definition changed",
+    "v7.0.0: definition changed"
+   ]
+  },
+  "id-9552ba254a3242e3be920b119b86a04a": {
+   "since": "7.0.0",
+   "changes": []
+  },
+  "id-95d35f2d07354f148406634ffa9d4f79": {
+   "since": "6.0.1",
+   "changes": []
+  },
+  "id-98ebdd787df14291b67a9a7e5c3518bd": {
+   "since": "7.0.0",
+   "changes": []
+  },
+  "id-9c10cd7aeaa14bd386b1c1af515f7424": {
+   "since": "6.0.1",
+   "changes": []
+  },
+  "id-9d228ec2d4b64405b2b16aa64e98e91b": {
+   "since": "6.0.1",
+   "changes": []
+  },
+  "id-9db81dcaeb114df3bc532ac626aa5b95": {
+   "since": "7.0.0",
+   "changes": []
+  },
+  "id-a02eb74e-9757-4c34-ad63-650e60a31699": {
+   "since": "3.1.0",
+   "changes": [
+    "v6.0.0: definition changed"
+   ]
+  },
+  "id-a1f612b9b7e04fa291c288d18ad141ea": {
+   "since": "6.0.0",
+   "changes": []
+  },
+  "id-a7b95343007d41a8b65d15894b11fec2": {
+   "since": "7.0.0",
+   "changes": []
+  },
+  "id-ab9a2e3951014292909495f6eacf9fac": {
+   "since": "6.0.0",
+   "changes": [
+    "v6.0.1: definition changed",
+    "v6.1.0: definition changed",
+    "v7.0.0: definition changed"
+   ]
+  },
+  "id-ae81fe6142c14d0c93092c9262e2eb78": {
+   "since": "7.0.0",
+   "changes": []
+  },
+  "id-b2277944c9764e57a655b3e78dfba414": {
+   "since": "5.0.0",
+   "changes": [
+    "v6.0.0: definition changed"
+   ]
+  },
+  "id-b310cdeab8ef4078a069d4000f27acf3": {
+   "since": "6.0.0",
+   "changes": []
+  },
+  "id-b3ab06d875cb4419bfd9d8c4347c16b4": {
+   "since": "6.0.1",
+   "changes": []
+  },
+  "id-b5dd2f73b1b547728896d86988394c26": {
+   "since": "5.0.0",
+   "changes": [
+    "v6.0.0: definition changed"
+   ]
+  },
+  "id-b846c21cae4845f7980a096111bd7252": {
+   "since": "6.1.0",
+   "changes": []
+  },
+  "id-ba34869d-e954-4e54-a257-d972f103378d": {
+   "since": "3.1.0",
+   "changes": [
+    "v6.0.0: definition changed"
+   ]
+  },
+  "id-bb83a7385bde4e1c8742cb578d4ca300": {
+   "since": "6.0.1",
+   "changes": []
+  },
+  "id-bdc10e6925974eb5a21f23b8ac47879d": {
+   "since": "6.0.0",
+   "changes": [
+    "v7.0.0: renamed from Workflow Orchestration Infrastructure Enablers",
+    "v7.0.0: definition changed"
+   ]
+  },
+  "id-bdf558197c79449ab4e86c0c7a65cf7e": {
+   "since": "5.0.0",
+   "changes": [
+    "v6.0.0: definition changed",
+    "v7.0.0: definition changed"
+   ]
+  },
+  "id-bf0daaa7b3da489088da47c8c17c46a3": {
+   "since": "6.0.0",
+   "changes": [
+    "v6.1.0: definition changed",
+    "v7.0.0: definition changed"
+   ]
+  },
+  "id-bff932cb-3bc4-41fc-9882-e9d836e6d4aa": {
+   "since": "3.0.0",
+   "changes": [
+    "v3.1.0: renamed from Governance content",
+    "v6.0.0: definition changed"
+   ]
+  },
+  "id-c182e1bd11074d369817be35d9147adf": {
+   "since": "6.0.0",
+   "changes": [
+    "v6.0.1: definition changed",
+    "v6.1.0: definition changed",
+    "v7.0.0: definition changed"
+   ]
+  },
+  "id-c2279c0a5f404cec94e020c4d23c6a84": {
+   "since": "6.0.0",
+   "changes": []
+  },
+  "id-c2ce186a19e64db292aca68d014ce2ff": {
+   "since": "6.0.1",
+   "changes": []
+  },
+  "id-c32217f1849a49469098d47a4574854a": {
+   "since": "7.0.0",
+   "changes": []
+  },
+  "id-c3de2af78a0a4911ab7d774b18546cc1": {
+   "since": "6.0.1",
+   "changes": []
+  },
+  "id-c78e35c211b24584bca24d6ba33369b5": {
+   "since": "6.0.1",
+   "changes": []
+  },
+  "id-c7d465fd02ec4d068256249602ffb3c7": {
+   "since": "7.0.0",
+   "changes": []
+  },
+  "id-c807ca852c8f40ab8fef10e0cd02f493": {
+   "since": "6.0.0",
+   "changes": []
+  },
+  "id-c9982d66b8154a35b24f011a161754ef": {
+   "since": "6.1.0",
+   "changes": []
+  },
+  "id-d440c23a558647dea26d5305e92df1b2": {
+   "since": "7.0.0",
+   "changes": []
+  },
+  "id-d6ed4126fcd14e5c897314b08133019c": {
+   "since": "7.0.0",
+   "changes": []
+  },
+  "id-da6c1db3d6e144da93c8dde111c93b0e": {
+   "since": "4.1.0",
+   "changes": [
+    "v5.0.0: renamed from High-Level analysis of a target digital public service",
+    "v6.0.1: definition changed"
+   ]
+  },
+  "id-da74691bf70c48c5a0406e800d25dd09": {
+   "since": "7.0.0",
+   "changes": []
+  },
+  "id-dac27926-1996-406b-b828-59c076479ac1": {
+   "since": "3.0.0",
+   "changes": [
+    "v6.0.0: renamed from Application Presentation and Access Enablers",
+    "v6.0.0: definition changed"
+   ]
+  },
+  "id-dec3a27ac31c4a8cb5fbb1f65ddb043a": {
+   "since": "7.0.0",
+   "changes": []
+  },
+  "id-df184f4590184cd79cee0ae587b464cf": {
+   "since": "7.0.0",
+   "changes": []
+  },
+  "id-df6eb64addfe4e78a268ed53d4a083e6": {
+   "since": "6.0.1",
+   "changes": []
+  },
+  "id-e32ddbded41b483187fca863b9f85671": {
+   "since": "7.0.0",
+   "changes": []
+  },
+  "id-ea6b799e65724abd8e87d6bce58ce7a7": {
+   "since": "6.0.0",
+   "changes": []
+  },
+  "id-eb196d365a234baca712f6a72ac69c2a": {
+   "since": "7.0.0",
+   "changes": []
+  },
+  "id-ed885f488465453786d1a957b7f4db94": {
+   "since": "6.0.1",
+   "changes": []
+  },
+  "id-f1e562b0493d4373a124c34c1e1b4019": {
+   "since": "6.0.1",
+   "changes": []
+  },
+  "id-f3b6d59b06204822b3edf64abc693619": {
+   "since": "6.0.1",
+   "changes": []
+  },
+  "id-fb83eab06d814253b68d4c019b04c6d7": {
+   "since": "6.0.0",
+   "changes": []
+  },
+  "id-fcf0962254e8485b829b471ea77703d3": {
+   "since": "6.0.0",
+   "changes": []
+  },
+  "id-6795cbefa87e442499fa81a634ef9f6c": {
+   "since": "5.0.0",
+   "changes": []
+  },
+  "id-1178c39763f54946af6bb69c25db2d89": {
+   "since": "6.0.0",
+   "changes": []
+  }
+ }
+}

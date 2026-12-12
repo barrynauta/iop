@@ -1,0 +1,14 @@
+# Track own code, README and lineage; the EIRA models and everything else is downloaded
+# third-party material (repos, zips, PDFs, crawled pages) and stays local.
+/*
+!/.gitignore
+!/*.py
+!/README.md
+!/lineage.json
+!/itb/
+/itb/*
+!/itb/crawl.py
+!/egovera/
+/egovera/*
+!/egovera/models/
+/egovera/models/**/*.archimate
