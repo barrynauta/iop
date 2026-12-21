@@ -85,7 +85,7 @@ def to_text(f):
 
 
 def head(title, desc, src, tags):
-    return ["---", f'title: "{title}"', f'description: "{desc}"', "type: reference", "project: iop",
+    return ["---", f'title: "{title}"', f'description: "{desc}"', "type: reference", "class: kb:Document", "documentKind: reference", "project: iop",
             f"tags: [{tags}]", f'source_file: "_raw/eira/trasys-isa/{src}"', "generated: true", "---", "",
             f"# {title}", ""]
 
@@ -133,7 +133,7 @@ def main(raw, out):
         rows.append((title, name, n))
     idx = ["---", 'title: "Solution Architecture Templates (SATs) and TES material"',
            'description: "Index of recovered ISA material: EIRA Solution Architecture Templates (eID, eDelivery, eHI, Open Data, eProcurement, eInvoicing) and Trans-European Solutions documents and models."',
-           "type: reference", "project: iop", "tags: [eira, sat, tes]", "generated: true", "---", "",
+           "type: reference", "class: kb:Document", "documentKind: reference", "project: iop", "tags: [eira, sat, tes]", "generated: true", "---", "",
            "# Solution Architecture Templates (SATs) and TES material", "", "Also: the EIRA Support Series (interoperability, privacy and security, SAT design guidelines, change management, IT portfolio, TOGAF ADM), the Member State workshops (BE, CZ, DK, ES, LUX, PL) and the CoRA alignment.", "",
            "Recovered 29 Nov 2026 from the Trasys ISA archive (2015 to 2017). Originals, including kick-off decks, drafts, background information and the CarTool plugin sources, in `_raw/eira/trasys-isa/` (not indexed). Regenerate with `python3 ~/src/eira-catalog/extras.py ~/knowledge-base/_raw/eira/trasys-isa ~/knowledge-base/iop/EIRA/sats`.", "",
            "The SATs are old (EIRA v1.x era, ArchiMate 2.1); the TES offer and annex are Trasys commercial documents, keep them private.", ""]

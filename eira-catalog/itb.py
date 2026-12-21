@@ -52,7 +52,7 @@ def docs(out):
             url = f"https://www.itb.ec.europa.eu/docs/{s}/latest/{rel}.html"
             L = ["---", f"title: {q(f'ITB {s}: {title}')}",
                  f"description: {q(f'{label}, page: {title}. Converted from the Sphinx source for search.')}",
-                 "type: reference", "project: iop", f"tags: [itb, itb-docs, itb-{s}]", f"source_url: {q(url)}",
+                 "type: reference", "class: kb:Document", "documentKind: reference", "project: iop", f"tags: [itb, itb-docs, itb-{s}]", f"source_url: {q(url)}",
                  "generated: true", "---", "", f"# {title}", "", f"Part of: {label}. Online: {url}", "",
                  clean(rst2md(raw)), "", "---", "", NOTICE, ""]
             (d / f"{name}.md").write_text("\n".join(L))
@@ -86,7 +86,7 @@ def validator_rules(out):
             by_folder["/".join(top[:3])].append((rid.group(1) if rid else "", flag.group(1) if flag else "", m))
     L = ["---", 'title: "ITB EIRA validator: what it checks"',
          'description: "Rules of the EIRA validator on the Interoperability Test Bed: completeness and conformance checks for EIRA, eGovERA, ELAP and SAT models, per check type and version."',
-         "type: reference", "project: iop", "tags: [itb, eira, egovera, elap, validator, schematron]", "generated: true", "---", "",
+         "type: reference", "class: kb:Document", "documentKind: reference", "project: iop", "tags: [itb, eira, egovera, elap, validator, schematron]", "generated: true", "---", "",
          "# ITB EIRA validator: what it checks", "",
          "Online: https://www.itb.ec.europa.eu/eira/upload (API https://www.itb.ec.europa.eu/eira/api). Input: an ArchiMate Model Exchange File (XML export from Archi). "
          "Configuration and rules: github.com/ISAITB/validator-resources-eira (Schematron).", "", "## Check types", ""]
@@ -130,7 +130,7 @@ def readmes(out):
         if not f.exists():
             continue
         L = ["---", f"title: {q(title)}", f"description: {q(title + ', from github.com/ISAITB, converted for search.')}",
-             "type: reference", "project: iop", "tags: [itb, itb-repo]", "generated: true", "---", "",
+             "type: reference", "class: kb:Document", "documentKind: reference", "project: iop", "tags: [itb, itb-repo]", "generated: true", "---", "",
              f"# {title}", "", clean(f.read_text()), "", "---", "", NOTICE, ""]
         (out / f"{name}.md").write_text("\n".join(L))
         n += 1

@@ -114,7 +114,7 @@ def assessments(out):
         desc_spec = re.sub(r"\s+", " ", first(g, spec, DCT.description)) if spec else ""
         L = ["---", f"title: {q('CAMSS assessment: ' + (st or title) + (f' ({scen})' if scen else ''))}",
              f"description: {q(f'CAMSS {scen} assessment of {st or title}: average score {avg or chr(63)}, with the judgement per EIF criterion.')}",
-             "type: reference", "project: iop", "tags: [camss, camss-assessment, eif]",
+             "type: reference", "class: kb:Document", "documentKind: reference", "project: iop", "tags: [camss, camss-assessment, eif]",
              f"spec_acronym: {q(ac)}", f"assessment_version: {q(version)}", f"issued: {q(issued)}",
              "generated: true", "---", "", f"# CAMSS assessment: {st or title}", "",
              f"- Assessment: {title}", f"- Specification: {st}" + (f" ({ac})" if ac else ""),
@@ -133,7 +133,7 @@ def assessments(out):
     rows.sort(key=lambda r: r[0].lower())
     idx = ["---", 'title: "CAMSS assessments library"',
            f'description: "Index of {len(rows)} current CAMSS assessments (EIF scenario) of standards and specifications, with average score, date and version, from the CAMSS assessments dataset."',
-           "type: reference", "project: iop", "tags: [camss, camss-assessment]", "generated: true", "---", "",
+           "type: reference", "class: kb:Document", "documentKind: reference", "project: iop", "tags: [camss, camss-assessment]", "generated: true", "---", "",
            "# CAMSS assessments library", "",
            f"{len(rows)} current assessments ({len(all_a)} including earlier versions), from `camss_assessments_dataset` on github.com/isa-camss/camss-solutions.", "",
            "| Specification | Score | Issued | Version | Note |", "|---|---|---|---|---|"]
@@ -151,7 +151,7 @@ def elap(out):
     prins = [dict(zip(hdr, r)) for r in rows[hi + 1:] if r and r[3]]
     L = ["---", 'title: "ELAP v3.1.0: European Library of Architecture Principles"',
          f'description: "All {len(prins)} architecture principles of ELAP v3.1.0 with statement, rationale, implications, interoperability layers, source and associated EIRA building blocks."',
-         "type: reference", "project: iop", "tags: [camss, elap, architecture-principles, eira]", "generated: true", "---", "",
+         "type: reference", "class: kb:Document", "documentKind: reference", "project: iop", "tags: [camss, elap, architecture-principles, eira]", "generated: true", "---", "",
          "# ELAP v3.1.0: European Library of Architecture Principles", ""]
     for p in sorted(prins, key=lambda d: str(d["Principle name"]).strip().lower()):
         L += [f"## {str(p['Principle name']).strip()}", ""]
@@ -180,7 +180,7 @@ def docs(out):
         else:
             text = f.read_text()
         L = ["---", f"title: {q(title)}", f"description: {q('Text of ' + title + ', converted for search alongside the EIRA and eGovERA notes.')}",
-             "type: reference", "project: iop", "tags: [camss, camss-docs]", f"source_file: {q(rel)}",
+             "type: reference", "class: kb:Document", "documentKind: reference", "project: iop", "tags: [camss, camss-docs]", f"source_file: {q(rel)}",
              "generated: true", "---", "", f"# {title}", "", clean(text), "", "---", "", NOTICE, ""]
         (out / f"{name}.md").write_text("\n".join(L))
         n += 1

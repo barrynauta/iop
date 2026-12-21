@@ -63,7 +63,7 @@ def main(src, out):
             title = f"{RA} {v} {kind}"
             desc = f"Text of the {RA} {v} {kind}, converted from the release file {f.name} for search and comparison across {RA} versions."
             note = NOTE.get((v, f.name), "")
-            body = ["---", f'title: "{title}"', f'description: "{desc}"', "type: reference",
+            body = ["---", f'title: "{title}"', f'description: "{desc}"', "type: reference", "class: kb:Document", "documentKind: reference",
                     "project: iop", f"tags: [{RA_TAG}, {RA_TAG}-docs, {RA_TAG}-{v.replace('.', '-')}]",
                     f'eira_version: "{v[1:]}"', f'source_file: "{f.relative_to(src)}"',
                     "generated: true", "---", "", f"# {title}", ""]
@@ -74,7 +74,7 @@ def main(src, out):
             rows.append((v, kind, name, len(text)))
     idx = ["---", f'title: "{RA} documentation per version"',
            f'description: "Index of {RA} release documentation converted to markdown: release notes, overviews and online documentation, per {RA} version."',
-           "type: reference", "project: iop", f"tags: [{RA_TAG}, {RA_TAG}-docs]", "generated: true", "---", "",
+           "type: reference", "class: kb:Document", "documentKind: reference", "project: iop", f"tags: [{RA_TAG}, {RA_TAG}-docs]", "generated: true", "---", "",
            f"# {RA} documentation per version", "",
            "Originals in `~/src/eira-catalog/docs/<version>/`. Regenerate with `python3 docs.py docs ~/knowledge-base/iop/EIRA/docs`.", "",
            "| Version | Document | Note |", "|---|---|---|"]
