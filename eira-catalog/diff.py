@@ -157,7 +157,7 @@ def diff(va, A, Ar, Av, vb, B, Br, Bv, m):
     L = ["---",
          f'title: "{RA} changes v{va} to v{vb}"',
          f'description: "What changed in the {RA} model from v{va} to v{vb}: {len(added)} building blocks added, {len(removed)} removed, {len(renamed)} renamed, {len(redefined)} definitions changed."',
-         "type: reference", "project: iop", f"tags: [{RA_TAG}, {RA_TAG}-model, {RA_TAG}-history, changelog]",
+         "type: reference", "class: kb:Document", "documentKind: reference", "project: iop", f"tags: [{RA_TAG}, {RA_TAG}-model, {RA_TAG}-history, changelog]",
          "generated: true", "---", "",
          f"# {RA} changes v{va} to v{vb}", "",
          f"Elements {len(A)} to {len(B)}; views {len(Av)} to {len(Bv)}. "
@@ -236,7 +236,7 @@ def main(model_dir, out_dir):
     since = Counter(v["since"] for v in lineage.values())
     L = ["---", f'title: "{RA} version history"',
          f'description: "Changes in the {RA} model across {len(versions)} releases, v{versions[0]} to v{latest}: one changelog per release step, with counts of added, removed, renamed and redefined building blocks."',
-         "type: reference", "project: iop", f"tags: [{RA_TAG}, {RA_TAG}-model, {RA_TAG}-history]",
+         "type: reference", "class: kb:Document", "documentKind: reference", "project: iop", f"tags: [{RA_TAG}, {RA_TAG}-model, {RA_TAG}-history]",
          "generated: true", "---", "", f"# {RA} version history", "",
          f"Release models in `{model_dir}`. Regenerate with `diff.py` (see ~/src/eira-catalog/README.md), then `generate.py`.", "",
          "| Step | Elements | Added | Removed | Renamed | Type changed | Definition changed | Relations +/- | Views |",
