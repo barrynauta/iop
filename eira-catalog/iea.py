@@ -60,7 +60,7 @@ def clean(t):
 
 
 def head(title, desc, tags, extra=()):
-    return ["---", f"title: {q(title)}", f"description: {q(desc)}", "type: reference", "project: iop",
+    return ["---", f"title: {q(title)}", f"description: {q(desc)}", "type: reference", "class: kb:Document", "documentKind: reference", "project: iop",
             f"tags: [{tags}]", *extra, "generated: true", "---", "", f"# {title}", ""]
 
 
