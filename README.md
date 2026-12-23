@@ -1,5 +1,7 @@
 # iop
 
+[![License](https://img.shields.io/github/license/barrynauta/iop)](LICENSE) ![Python](https://img.shields.io/badge/Python-3-3776AB?logo=python&logoColor=white)
+
 Barry's own tooling for the European interoperability landscape (EIRA, eGovERA, CAMSS, EIF, ITB, Interoperable Europe Act).
 
 - `eira-catalog/`: scripts that turn the EIRA models and related sources into knowledge base notes (catalogue, version history, CAMSS, EIF, ITB, IEA), and `eira_mcp.py`, a local, read-only MCP server that gives an AI client the official EIRA model (search, get by PURI, views, version comparison). See `eira-catalog/README.md`.
